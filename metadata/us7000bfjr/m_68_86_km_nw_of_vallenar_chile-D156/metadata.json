@@ -2,6 +2,21 @@
   "event_id": "us7000bfjr",
   "job_id": "m_68_86_km_nw_of_vallenar_chile-D156",
   "event_title": "M 6.8 - 86 km NW of Vallenar, Chile",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0565,
+      0.0565
+    ],
+    "range": [
+      -0.1092,
+      0.1092
+    ],
+    "azimuth": [
+      -0.6565,
+      0.6565
+    ]
+  },
   "orbit": "descending",
   "track": "156",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_68_86_km_nw_of_vallenar_chile_us7000bfjr/S1-COSEIS_SAR-D-R-156-tops-20200908_20200827-100222-00072W_00030S-PP-420f-v1_0_0/S1-COSEIS_SAR-D-R-156-tops-20200908_20200827-100222-00072W_00030S-PP-420f-v1_0_0.nc",

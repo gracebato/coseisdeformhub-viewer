@@ -2,14 +2,29 @@
   "event_id": "us70006ara",
   "job_id": "m_62_43_km_wnw_of_sainyabuli_laos-D062",
   "event_title": "M 6.2 - 43 km WNW of Sainyabuli, Laos",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.179,
+      0.179
+    ],
+    "range": [
+      -0.8736,
+      0.8736
+    ],
+    "azimuth": [
+      -2.6314,
+      2.6314
+    ]
+  },
   "orbit": "descending",
   "track": "062",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_62_43_km_wnw_of_sainyabuli_laos_us70006ara/S1-COSEIS_SAR-D-R-062-tops-20191124_20191112-230758-00100E_00018N-PP-e2fd-v1_0_0/S1-COSEIS_SAR-D-R-062-tops-20191124_20191112-230758-00100E_00018N-PP-e2fd-v1_0_0.nc",
   "stats": {
-    "min": -0.09269272536039352,
-    "max": 0.23601557314395905,
-    "mean": 0.05858578870137041,
-    "std": 0.05336323900818758
+    "min": -0.03893542289733887,
+    "max": 0.22053703665733337,
+    "mean": 0.07957176119089127,
+    "std": 0.054424889385700226
   },
   "bounds": {
     "lon_min": 99.85615068499999,

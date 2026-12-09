@@ -2,14 +2,29 @@
   "event_id": "us6000nyau",
   "job_id": "m_62_40_km_wnw_of_tamarindo_costa_rica-A165",
   "event_title": "M 6.2 - 40 km WNW of Tamarindo, Costa Rica",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -1.9281,
+      1.9281
+    ],
+    "range": [
+      -1.4196,
+      1.4196
+    ],
+    "azimuth": [
+      -4.6048,
+      4.6048
+    ]
+  },
   "orbit": "ascending",
   "track": "165",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2024/m_62_40_km_wnw_of_tamarindo_costa_rica_us6000nyau/S1-COSEIS_SAR-A-R-165-tops-20241023_20241011-235709-00087W_00008N-PP-5362-v1_0_0/S1-COSEIS_SAR-A-R-165-tops-20241023_20241011-235709-00087W_00008N-PP-5362-v1_0_0.nc",
   "stats": {
-    "min": 0.977060079574585,
-    "max": 2.0184872150421143,
-    "mean": 1.3842289447784424,
-    "std": 0.19200119376182556
+    "min": 1.053470253944397,
+    "max": 1.969525694847107,
+    "mean": 1.396104335784912,
+    "std": 0.17247463762760162
   },
   "bounds": {
     "lon_min": -87.299127217,

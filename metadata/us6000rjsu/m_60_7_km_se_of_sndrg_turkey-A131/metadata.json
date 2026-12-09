@@ -2,6 +2,21 @@
   "event_id": "us6000rjsu",
   "job_id": "m_60_7_km_se_of_sndrg_turkey-A131",
   "event_title": "M 6.0 - 7 km SE of S\u0131nd\u0131rg\u0131, Turkey",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0811,
+      0.0811
+    ],
+    "range": [
+      -0.4368,
+      0.4368
+    ],
+    "azimuth": [
+      -1.7525,
+      1.7525
+    ]
+  },
   "orbit": "ascending",
   "track": "131",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_60_7_km_se_of_sndrg_turkey_us6000rjsu/S1-COSEIS_SAR-A-R-131-tops-20251028_20251022-160737-00026E_00037N-PP-0b42-v1_0_0/S1-COSEIS_SAR-A-R-131-tops-20251028_20251022-160737-00026E_00037N-PP-0b42-v1_0_0.nc",

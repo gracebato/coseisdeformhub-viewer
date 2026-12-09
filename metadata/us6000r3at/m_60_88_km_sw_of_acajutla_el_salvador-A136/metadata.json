@@ -2,14 +2,29 @@
   "event_id": "us6000r3at",
   "job_id": "m_60_88_km_sw_of_acajutla_el_salvador-A136",
   "event_title": "M 6.0 - 88 km SW of Acajutla, El Salvador",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.7904,
+      0.7904
+    ],
+    "range": [
+      -2.912,
+      2.912
+    ],
+    "azimuth": [
+      -9.4293,
+      9.4293
+    ]
+  },
   "orbit": "ascending",
   "track": "136",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_60_88_km_sw_of_acajutla_el_salvador_us6000r3at/S1-COSEIS_SAR-A-R-136-tops-20250830_20250818-001412-00092W_00011N-PP-d7d0-v1_0_0/S1-COSEIS_SAR-A-R-136-tops-20250830_20250818-001412-00092W_00011N-PP-d7d0-v1_0_0.nc",
   "stats": {
-    "min": 0.24527297914028168,
-    "max": 0.9242010712623596,
-    "mean": 0.6116507398113117,
-    "std": 0.12724050211015717
+    "min": 0.5627238750457764,
+    "max": 0.835952877998352,
+    "mean": 0.7029467821121216,
+    "std": 0.03646828234195709
   },
   "bounds": {
     "lon_min": -91.960793613,

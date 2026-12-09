@@ -2,6 +2,21 @@
   "event_id": "us700034xq",
   "job_id": "m_68_sulawesi_indonesia-D163",
   "event_title": "M 6.8 - Sulawesi, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.5546,
+      0.5546
+    ],
+    "range": [
+      -1.274,
+      1.274
+    ],
+    "azimuth": [
+      -3.2888,
+      3.2888
+    ]
+  },
   "orbit": "descending",
   "track": "163",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_68_sulawesi_indonesia_us700034xq/S1-COSEIS_SAR-D-R-163-tops-20190429_20190405-212645-00122E_00004S-PP-7922-v1_0_0/S1-COSEIS_SAR-D-R-163-tops-20190429_20190405-212645-00122E_00004S-PP-7922-v1_0_0.nc",

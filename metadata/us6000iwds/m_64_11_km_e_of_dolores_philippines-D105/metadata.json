@@ -2,6 +2,21 @@
   "event_id": "us6000iwds",
   "job_id": "m_64_11_km_e_of_dolores_philippines-D105",
   "event_title": "M 6.4 - 11 km E of Dolores, Philippines",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -1.2643,
+      1.2643
+    ],
+    "range": [
+      -0.7644,
+      0.7644
+    ],
+    "azimuth": [
+      -2.412,
+      2.412
+    ]
+  },
   "orbit": "descending",
   "track": "105",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2022/m_64_11_km_e_of_dolores_philippines_us6000iwds/S1-COSEIS_SAR-D-R-105-tops-20221030_20221018-215439-00118E_00016N-PP-8c38-v1_0_0/S1-COSEIS_SAR-D-R-105-tops-20221030_20221018-215439-00118E_00016N-PP-8c38-v1_0_0.nc",

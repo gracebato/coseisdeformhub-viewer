@@ -2,6 +2,21 @@
   "event_id": "us7000bcbv",
   "job_id": "m_60_4_km_ssw_of_jaco_costa_rica-A165",
   "event_title": "M 6.0 - 4 km SSW of Jac\u00f3, Costa Rica",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1936,
+      0.1936
+    ],
+    "range": [
+      -1.1284,
+      1.1284
+    ],
+    "azimuth": [
+      -3.0699,
+      3.0699
+    ]
+  },
   "orbit": "ascending",
   "track": "165",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_60_4_km_ssw_of_jaco_costa_rica_us7000bcbv/S1-COSEIS_SAR-A-R-165-tops-20200902_20200821-235643-00087W_00008N-PP-f129-v1_0_0/S1-COSEIS_SAR-A-R-165-tops-20200902_20200821-235643-00087W_00008N-PP-f129-v1_0_0.nc",

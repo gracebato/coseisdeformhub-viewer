@@ -2,6 +2,21 @@
   "event_id": "us20002ag9",
   "job_id": "m_67_126_km_ssw_of_kokopo_papua_new_guinea-D016",
   "event_title": "M 6.7 - 126 km SSW of Kokopo, Papua New Guinea",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1054,
+      0.1054
+    ],
+    "range": [
+      -2.0748,
+      2.0748
+    ],
+    "azimuth": [
+      -2.8496,
+      2.8496
+    ]
+  },
   "orbit": "descending",
   "track": "016",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2015/m_67_126_km_ssw_of_kokopo_papua_new_guinea_us20002ag9/S1-COSEIS_SAR-D-R-016-tops-20150510_20150428-193217-00150E_00008S-PP-dc3f-v1_0_0/S1-COSEIS_SAR-D-R-016-tops-20150510_20150428-193217-00150E_00008S-PP-dc3f-v1_0_0.nc",

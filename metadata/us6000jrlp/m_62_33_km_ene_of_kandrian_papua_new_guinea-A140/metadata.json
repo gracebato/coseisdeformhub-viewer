@@ -2,6 +2,21 @@
   "event_id": "us6000jrlp",
   "job_id": "m_62_33_km_ene_of_kandrian_papua_new_guinea-A140",
   "event_title": "M 6.2 - 33 km ENE of Kandrian, Papua New Guinea",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -1.3237,
+      1.3237
+    ],
+    "range": [
+      -1.6016,
+      1.6016
+    ],
+    "azimuth": [
+      -2.8489,
+      2.8489
+    ]
+  },
   "orbit": "ascending",
   "track": "140",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2023/m_62_33_km_ene_of_kandrian_papua_new_guinea_us6000jrlp/S1-COSEIS_SAR-A-R-140-tops-20230302_20230218-082248-00149E_00008S-PP-b121-v1_0_0/S1-COSEIS_SAR-A-R-140-tops-20230302_20230218-082248-00149E_00008S-PP-b121-v1_0_0.nc",

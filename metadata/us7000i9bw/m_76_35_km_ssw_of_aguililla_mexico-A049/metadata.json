@@ -2,6 +2,21 @@
   "event_id": "us7000i9bw",
   "job_id": "m_76_35_km_ssw_of_aguililla_mexico-A049",
   "event_title": "M 7.6 - 35 km SSW of Aguililla, Mexico",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -1.4706,
+      1.4706
+    ],
+    "range": [
+      -1.8928,
+      1.8928
+    ],
+    "azimuth": [
+      -6.1398,
+      6.1398
+    ]
+  },
   "orbit": "ascending",
   "track": "049",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2022/m_76_35_km_ssw_of_aguililla_mexico_us7000i9bw/S1-COSEIS_SAR-A-R-049-tops-20220921_20220828-010525-00106W_00017N-PP-3550-v1_0_0/S1-COSEIS_SAR-A-R-049-tops-20220921_20220828-010525-00106W_00017N-PP-3550-v1_0_0.nc",

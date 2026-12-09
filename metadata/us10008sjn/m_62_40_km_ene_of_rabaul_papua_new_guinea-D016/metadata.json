@@ -2,6 +2,21 @@
   "event_id": "us10008sjn",
   "job_id": "m_62_40_km_ene_of_rabaul_papua_new_guinea-D016",
   "event_title": "M 6.2 - 40 km ENE of Rabaul, Papua New Guinea",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -2.4924,
+      2.4924
+    ],
+    "range": [
+      -1.1284,
+      1.1284
+    ],
+    "azimuth": [
+      -2.6306,
+      2.6306
+    ]
+  },
   "orbit": "descending",
   "track": "016",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2017/m_62_40_km_ene_of_rabaul_papua_new_guinea_us10008sjn/S1-COSEIS_SAR-D-R-016-tops-20170523_20170511-193201-00151E_00006S-PP-79f6-v1_0_0/S1-COSEIS_SAR-D-R-016-tops-20170523_20170511-193201-00151E_00006S-PP-79f6-v1_0_0.nc",

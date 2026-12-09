@@ -2,6 +2,21 @@
   "event_id": "us10003ywp",
   "job_id": "m_65_19_km_ssw_of_lefkada_greece-A175",
   "event_title": "M 6.5 - 19 km SSW of Lefk\u00e1da, Greece",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0499,
+      0.0499
+    ],
+    "range": [
+      -0.2548,
+      0.2548
+    ],
+    "azimuth": [
+      -1.0953,
+      1.0953
+    ]
+  },
   "orbit": "ascending",
   "track": "175",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2015/m_65_19_km_ssw_of_lefkada_greece_us10003ywp/S1-COSEIS_SAR-A-R-175-tops-20151117_20151105-163153-00020E_00038N-PP-23b5-v1_0_0/S1-COSEIS_SAR-A-R-175-tops-20151117_20151105-163153-00020E_00038N-PP-23b5-v1_0_0.nc",

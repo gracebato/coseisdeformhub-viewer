@@ -2,6 +2,21 @@
   "event_id": "us6000jqcn",
   "job_id": "m_63_2_km_nnw_of_uzunba_turkey-A014",
   "event_title": "M 6.3 - 2 km NNW of Uzunba\u011f, Turkey",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1987,
+      0.1987
+    ],
+    "range": [
+      -0.364,
+      0.364
+    ],
+    "azimuth": [
+      -1.5338,
+      1.5338
+    ]
+  },
   "orbit": "ascending",
   "track": "014",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2023/m_63_2_km_nnw_of_uzunbag_turkey_us6000jqcn/S1-COSEIS_SAR-A-R-014-tops-20230221_20230209-153411-00035E_00035N-PP-1aa7-v1_0_0/S1-COSEIS_SAR-A-R-014-tops-20230221_20230209-153411-00035E_00035N-PP-1aa7-v1_0_0.nc",

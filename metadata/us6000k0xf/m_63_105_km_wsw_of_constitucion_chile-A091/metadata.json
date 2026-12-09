@@ -2,6 +2,21 @@
   "event_id": "us6000k0xf",
   "job_id": "m_63_105_km_wsw_of_constitucion_chile-A091",
   "event_title": "M 6.3 - 105 km WSW of Constituci\u00f3n, Chile",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0832,
+      0.0832
+    ],
+    "range": [
+      -0.3276,
+      0.3276
+    ],
+    "azimuth": [
+      -1.0925,
+      1.0925
+    ]
+  },
   "orbit": "ascending",
   "track": "091",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2023/m_63_105_km_wsw_of_constitucion_chile_us6000k0xf/S1-COSEIS_SAR-A-R-091-tops-20230403_20230322-233620-00074W_00037S-PP-9c5b-v1_0_0/S1-COSEIS_SAR-A-R-091-tops-20230403_20230322-233620-00074W_00037S-PP-9c5b-v1_0_0.nc",

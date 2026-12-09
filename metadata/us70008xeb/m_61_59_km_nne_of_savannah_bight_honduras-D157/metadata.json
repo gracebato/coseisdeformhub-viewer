@@ -2,6 +2,21 @@
   "event_id": "us70008xeb",
   "job_id": "m_61_59_km_nne_of_savannah_bight_honduras-D157",
   "event_title": "M 6.1 - 59 km NNE of Savannah Bight, Honduras",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.4582,
+      0.4582
+    ],
+    "range": [
+      -1.5652,
+      1.5652
+    ],
+    "azimuth": [
+      -4.3855,
+      4.3855
+    ]
+  },
   "orbit": "descending",
   "track": "157",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_61_59_km_nne_of_savannah_bight_honduras_us70008xeb/S1-COSEIS_SAR-D-R-157-tops-20200423_20200411-112936-00086W_00015N-PP-7d69-v1_0_0/S1-COSEIS_SAR-D-R-157-tops-20200423_20200411-112936-00086W_00015N-PP-7d69-v1_0_0.nc",

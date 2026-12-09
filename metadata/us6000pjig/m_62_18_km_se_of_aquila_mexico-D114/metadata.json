@@ -2,6 +2,21 @@
   "event_id": "us6000pjig",
   "job_id": "m_62_18_km_se_of_aquila_mexico-D114",
   "event_title": "M 6.2 - 18 km SE of Aquila, Mexico",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1039,
+      0.1039
+    ],
+    "range": [
+      -1.0192,
+      1.0192
+    ],
+    "azimuth": [
+      -3.509,
+      3.509
+    ]
+  },
   "orbit": "descending",
   "track": "114",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_62_18_km_se_of_aquila_mexico_us6000pjig/S1-COSEIS_SAR-D-R-114-tops-20250112_20241231-124302-00104W_00017N-PP-88eb-v1_0_0/S1-COSEIS_SAR-D-R-114-tops-20250112_20241231-124302-00104W_00017N-PP-88eb-v1_0_0.nc",

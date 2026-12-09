@@ -2,6 +2,21 @@
   "event_id": "us7000abmk",
   "job_id": "m_63_278_km_se_of_hotan_china-D165",
   "event_title": "M 6.3 - 278 km SE of Hotan, China",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0595,
+      0.0595
+    ],
+    "range": [
+      -0.4368,
+      0.4368
+    ],
+    "azimuth": [
+      -2.1911,
+      2.1911
+    ]
+  },
   "orbit": "descending",
   "track": "165",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_63_278_km_se_of_hotan_china_us7000abmk/S1-COSEIS_SAR-D-R-165-tops-20200629_20200617-003335-00080E_00033N-PP-f03c-v1_0_0/S1-COSEIS_SAR-D-R-165-tops-20200629_20200617-003335-00080E_00033N-PP-f03c-v1_0_0.nc",

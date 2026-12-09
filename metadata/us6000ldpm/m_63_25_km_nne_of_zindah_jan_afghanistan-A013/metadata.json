@@ -2,6 +2,21 @@
   "event_id": "us6000ldpm",
   "job_id": "m_63_25_km_nne_of_zindah_jan_afghanistan-A013",
   "event_title": "M 6.3 - 25 km NNE of Zindah J\u0101n, Afghanistan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0353,
+      0.0353
+    ],
+    "range": [
+      -0.182,
+      0.182
+    ],
+    "azimuth": [
+      -1.0957,
+      1.0957
+    ]
+  },
   "orbit": "ascending",
   "track": "013",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2023/m_63_25_km_nne_of_zindah_jan_afghanistan_us6000ldpm/S1-COSEIS_SAR-A-R-013-tops-20231007_20230925-135509-00060E_00033N-PP-07e0-v1_0_0/S1-COSEIS_SAR-A-R-013-tops-20231007_20230925-135509-00060E_00033N-PP-07e0-v1_0_0.nc",

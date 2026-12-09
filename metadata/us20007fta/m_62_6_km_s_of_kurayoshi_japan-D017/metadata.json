@@ -2,6 +2,21 @@
   "event_id": "us20007fta",
   "job_id": "m_62_6_km_s_of_kurayoshi_japan-D017",
   "event_title": "M 6.2 - 6 km S of Kurayoshi, Japan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1439,
+      0.1439
+    ],
+    "range": [
+      -1.3104,
+      1.3104
+    ],
+    "azimuth": [
+      -2.191,
+      2.191
+    ]
+  },
   "orbit": "descending",
   "track": "017",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2016/m_62_6_km_s_of_kurayoshi_japan_us20007fta/S1-COSEIS_SAR-D-R-017-tops-20161112_20161019-210002-00134E_00033N-PP-b05d-v1_0_0/S1-COSEIS_SAR-D-R-017-tops-20161112_20161019-210002-00134E_00033N-PP-b05d-v1_0_0.nc",

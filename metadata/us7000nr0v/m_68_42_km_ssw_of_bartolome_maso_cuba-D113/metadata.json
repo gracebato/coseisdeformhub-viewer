@@ -2,6 +2,21 @@
   "event_id": "us7000nr0v",
   "job_id": "m_68_42_km_ssw_of_bartolome_maso_cuba-D113",
   "event_title": "M 6.8 - 42 km SSW of Bartolom\u00e9 Mas\u00f3, Cuba",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3209,
+      0.3209
+    ],
+    "range": [
+      -15.2514,
+      15.2514
+    ],
+    "azimuth": [
+      -73.6699,
+      73.6699
+    ]
+  },
   "orbit": "descending",
   "track": "113",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2024/m_68_42_km_ssw_of_bartolome_maso_cuba_us7000nr0v/S1-COSEIS_SAR-D-R-113-tops-20241113_20241101-110403-00079W_00019N-PP-7b30-v1_0_0/S1-COSEIS_SAR-D-R-113-tops-20241113_20241101-110403-00079W_00019N-PP-7b30-v1_0_0.nc",

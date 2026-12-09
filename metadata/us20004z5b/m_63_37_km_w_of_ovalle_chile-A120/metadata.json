@@ -2,14 +2,29 @@
   "event_id": "us20004z5b",
   "job_id": "m_63_37_km_w_of_ovalle_chile-A120",
   "event_title": "M 6.3 - 37 km W of Ovalle, Chile",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1772,
+      0.1772
+    ],
+    "range": [
+      -0.1456,
+      0.1456
+    ],
+    "azimuth": [
+      -0.6561,
+      0.6561
+    ]
+  },
   "orbit": "ascending",
   "track": "120",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2016/m_63_37_km_w_of_ovalle_chile_us20004z5b/S1-COSEIS_SAR-A-R-120-tops-20160217_20160124-232033-00072W_00032S-PP-70ca-v1_0_0/S1-COSEIS_SAR-A-R-120-tops-20160217_20160124-232033-00072W_00032S-PP-70ca-v1_0_0.nc",
   "stats": {
-    "min": -0.08535273373126984,
-    "max": 0.21133610606193542,
-    "mean": 0.0541984997689724,
-    "std": 0.054791152477264404
+    "min": -0.08109275996685028,
+    "max": 0.21512074768543243,
+    "mean": 0.05800412967801094,
+    "std": 0.05480697751045227
   },
   "bounds": {
     "lon_min": -71.761905365,

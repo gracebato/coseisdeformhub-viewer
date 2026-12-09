@@ -2,6 +2,21 @@
   "event_id": "us20002ejl",
   "job_id": "m_73_nepal-A012",
   "event_title": "M 7.3 - Nepal",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3187,
+      0.3187
+    ],
+    "range": [
+      -1.9292,
+      1.9292
+    ],
+    "azimuth": [
+      -3.5072,
+      3.5072
+    ]
+  },
   "orbit": "ascending",
   "track": "012",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2015/m_73_nepal_us20002ejl/S1-COSEIS_SAR-A-R-012-tops-20150522_20150428-121333-00086E_00026N-PP-f06b-v1_0_0/S1-COSEIS_SAR-A-R-012-tops-20150522_20150428-121333-00086E_00026N-PP-f06b-v1_0_0.nc",

@@ -2,6 +2,21 @@
   "event_id": "us2000haxi",
   "job_id": "m_62_7_km_wnw_of_manay_philippines-D163",
   "event_title": "M 6.2 - 7 km WNW of Manay, Philippines",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.5173,
+      0.5173
+    ],
+    "range": [
+      -1.2012,
+      1.2012
+    ],
+    "azimuth": [
+      -3.2894,
+      3.2894
+    ]
+  },
   "orbit": "descending",
   "track": "163",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2018/m_62_7_km_wnw_of_manay_philippines_us2000haxi/S1-COSEIS_SAR-D-R-163-tops-20180913_20180901-212416-00124E_00006N-PP-2d4a-v1_0_0/S1-COSEIS_SAR-D-R-163-tops-20180913_20180901-212416-00124E_00006N-PP-2d4a-v1_0_0.nc",

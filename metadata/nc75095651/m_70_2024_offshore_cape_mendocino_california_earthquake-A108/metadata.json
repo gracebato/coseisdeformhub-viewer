@@ -2,6 +2,21 @@
   "event_id": "nc75095651",
   "job_id": "m_70_2024_offshore_cape_mendocino_california_earthquake-A108",
   "event_title": "M 7.0 - 2024 Offshore Cape Mendocino, California Earthquake",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2498,
+      0.2498
+    ],
+    "range": [
+      -1.092,
+      1.092
+    ],
+    "azimuth": [
+      -2.6284,
+      2.6284
+    ]
+  },
   "orbit": "ascending",
   "track": "108",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2024/m_70_2024_offshore_cape_mendocino_california_earthquake_nc75095651/S1-COSEIS_SAR-A-R-108-tops-20241207_20241125-021706-00127W_00039N-PP-a393-v1_0_0/S1-COSEIS_SAR-A-R-108-tops-20241207_20241125-021706-00127W_00039N-PP-a393-v1_0_0.nc",

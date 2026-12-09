@@ -2,6 +2,21 @@
   "event_id": "us10008mgu",
   "job_id": "m_63_48_km_nw_of_mosquito_lake_alaska-D145",
   "event_title": "M 6.3 - 48 km NW of Mosquito Lake, Alaska",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0234,
+      0.0234
+    ],
+    "range": [
+      -7.3891,
+      7.3891
+    ],
+    "azimuth": [
+      -29.9653,
+      29.9653
+    ]
+  },
   "orbit": "descending",
   "track": "145",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2017/m_63_48_km_nw_of_mosquito_lake_alaska_us10008mgu/S1-COSEIS_SAR-D-R-145-tops-20170502_20170420-153114-00140W_00060N-PP-7db9-v1_0_0/S1-COSEIS_SAR-D-R-145-tops-20170502_20170420-153114-00140W_00060N-PP-7db9-v1_0_0.nc",

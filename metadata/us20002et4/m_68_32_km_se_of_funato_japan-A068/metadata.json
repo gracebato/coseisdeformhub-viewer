@@ -2,6 +2,21 @@
   "event_id": "us20002et4",
   "job_id": "m_68_32_km_se_of_funato_japan-A068",
   "event_title": "M 6.8 - 32 km SE of \u014cfunato, Japan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0986,
+      0.0986
+    ],
+    "range": [
+      -2.0748,
+      2.0748
+    ],
+    "azimuth": [
+      -4.3811,
+      4.3811
+    ]
+  },
   "orbit": "ascending",
   "track": "068",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2015/m_68_32_km_se_of_ofunato_japan_us20002et4/S1-COSEIS_SAR-A-R-068-tops-20150526_20150502-082622-00141E_00038N-PP-6524-v1_0_0/S1-COSEIS_SAR-A-R-068-tops-20150526_20150502-082622-00141E_00038N-PP-6524-v1_0_0.nc",

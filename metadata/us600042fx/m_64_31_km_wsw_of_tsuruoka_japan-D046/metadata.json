@@ -2,6 +2,21 @@
   "event_id": "us600042fx",
   "job_id": "m_64_31_km_wsw_of_tsuruoka_japan-D046",
   "event_title": "M 6.4 - 31 km WSW of Tsuruoka, Japan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0774,
+      0.0774
+    ],
+    "range": [
+      -0.91,
+      0.91
+    ],
+    "azimuth": [
+      -2.4097,
+      2.4097
+    ]
+  },
   "orbit": "descending",
   "track": "046",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_64_31_km_wsw_of_tsuruoka_japan_us600042fx/S1-COSEIS_SAR-D-R-046-tops-20190620_20190608-204254-00139E_00036N-PP-d733-v1_0_0/S1-COSEIS_SAR-D-R-046-tops-20190620_20190608-204254-00139E_00036N-PP-d733-v1_0_0.nc",

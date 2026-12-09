@@ -2,14 +2,29 @@
   "event_id": "us2000dus5",
   "job_id": "m_60_43_km_ese_of_tarragona_philippines-D163",
   "event_title": "M 6.0 - 43 km ESE of Tarragona, Philippines",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3705,
+      0.3705
+    ],
+    "range": [
+      -1.0556,
+      1.0556
+    ],
+    "azimuth": [
+      -3.0701,
+      3.0701
+    ]
+  },
   "orbit": "descending",
   "track": "163",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2018/m_60_43_km_ese_of_tarragona_philippines_us2000dus5/S1-COSEIS_SAR-D-R-163-tops-20180410_20180329-212407-00124E_00006N-PP-6e7c-v1_0_0/S1-COSEIS_SAR-D-R-163-tops-20180410_20180329-212407-00124E_00006N-PP-6e7c-v1_0_0.nc",
   "stats": {
-    "min": -0.5023794770240784,
-    "max": 0.08574517071247101,
-    "mean": -0.2816507800234576,
-    "std": 0.04860091943500257
+    "min": -0.40828949213027954,
+    "max": -0.19868959486484528,
+    "mean": -0.30329206585884094,
+    "std": 0.03944312408566475
   },
   "bounds": {
     "lon_min": 124.198473181,

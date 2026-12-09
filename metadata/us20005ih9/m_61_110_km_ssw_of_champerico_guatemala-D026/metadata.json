@@ -2,6 +2,21 @@
   "event_id": "us20005ih9",
   "job_id": "m_61_110_km_ssw_of_champerico_guatemala-D026",
   "event_title": "M 6.1 - 110 km SSW of Champerico, Guatemala",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0687,
+      0.0687
+    ],
+    "range": [
+      -1.2376,
+      1.2376
+    ],
+    "azimuth": [
+      -3.7279,
+      3.7279
+    ]
+  },
   "orbit": "descending",
   "track": "026",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2016/m_61_110_km_ssw_of_champerico_guatemala_us20005ih9/S1-COSEIS_SAR-D-R-026-tops-20160423_20160330-115409-00092W_00013N-PP-cf79-v1_0_0/S1-COSEIS_SAR-D-R-026-tops-20160423_20160330-115409-00092W_00013N-PP-cf79-v1_0_0.nc",

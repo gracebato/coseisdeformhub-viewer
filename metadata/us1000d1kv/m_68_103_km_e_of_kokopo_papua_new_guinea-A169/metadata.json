@@ -2,6 +2,21 @@
   "event_id": "us1000d1kv",
   "job_id": "m_68_103_km_e_of_kokopo_papua_new_guinea-A169",
   "event_title": "M 6.8 - 103 km E of Kokopo, Papua New Guinea",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2637,
+      0.2637
+    ],
+    "range": [
+      -1.4196,
+      1.4196
+    ],
+    "azimuth": [
+      -2.8494,
+      2.8494
+    ]
+  },
   "orbit": "ascending",
   "track": "169",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2018/m_68_103_km_e_of_kokopo_papua_new_guinea_us1000d1kv/S1-COSEIS_SAR-A-R-169-tops-20180318_20180306-080627-00152E_00006S-PP-572c-v1_0_0/S1-COSEIS_SAR-A-R-169-tops-20180318_20180306-080627-00152E_00006S-PP-572c-v1_0_0.nc",

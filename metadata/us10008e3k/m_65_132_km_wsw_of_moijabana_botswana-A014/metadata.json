@@ -2,6 +2,21 @@
   "event_id": "us10008e3k",
   "job_id": "m_65_132_km_wsw_of_moijabana_botswana-A014",
   "event_title": "M 6.5 - 132 km WSW of Moijabana, Botswana",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.055,
+      0.055
+    ],
+    "range": [
+      -0.3276,
+      0.3276
+    ],
+    "azimuth": [
+      -1.9694,
+      1.9694
+    ]
+  },
   "orbit": "ascending",
   "track": "014",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2017/m_65_132_km_wsw_of_moijabana_botswana_us10008e3k/S1-COSEIS_SAR-A-R-014-tops-20170411_20170330-165507-00023E_00025S-PP-9fe9-v1_0_0/S1-COSEIS_SAR-A-R-014-tops-20170411_20170330-165507-00023E_00025S-PP-9fe9-v1_0_0.nc",

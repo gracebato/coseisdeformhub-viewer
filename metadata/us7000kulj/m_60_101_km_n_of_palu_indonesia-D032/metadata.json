@@ -2,6 +2,21 @@
   "event_id": "us7000kulj",
   "job_id": "m_60_101_km_n_of_palu_indonesia-D032",
   "event_title": "M 6.0 - 101 km N of Palu, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -1.4017,
+      1.4017
+    ],
+    "range": [
+      -1.0556,
+      1.0556
+    ],
+    "azimuth": [
+      -3.7273,
+      3.7273
+    ]
+  },
   "orbit": "descending",
   "track": "032",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2023/m_60_101_km_n_of_palu_indonesia_us7000kulj/S1-COSEIS_SAR-D-R-032-tops-20230914_20230902-215116-00117E_00000S-PP-772a-v1_0_0/S1-COSEIS_SAR-D-R-032-tops-20230914_20230902-215116-00117E_00000S-PP-772a-v1_0_0.nc",

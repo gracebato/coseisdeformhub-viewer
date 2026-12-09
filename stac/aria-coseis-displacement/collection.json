@@ -2,7 +2,7 @@
   "type": "Collection",
   "id": "aria-coseis-displacement",
   "stac_version": "1.1.0",
-  "description": "ARIA COSEIS coseismic displacement products (LOS displacement, wrapped phase, range/azimuth pixel offsets) derived from Sentinel-1 InSAR pairs spanning global M6+ earthquakes, 2014-present.",
+  "description": "ARIA COSEIS coseismic displacement products (LOS displacement, wrapped phase, range/azimuth pixel offsets) derived from Sentinel-1 InSAR pairs spanning global M6+ earthquakes, 2014-present. Sign conventions in the source NetCDF: losDisplacement and rangePixelOffsets are positive for ground motion toward the satellite; azimuthPixelOffsets are positive for motion opposite to the satellite flight direction (the viewer's azimuth images are negated, so + = along the flight direction).",
   "links": [
     {
       "rel": "root",
@@ -2302,17 +2302,7 @@
     },
     {
       "rel": "item",
-      "href": "./m_71_ridgecrest_earthquake_sequence-A166/m_71_ridgecrest_earthquake_sequence-A166.json",
-      "type": "application/geo+json"
-    },
-    {
-      "rel": "item",
       "href": "./m_71_ridgecrest_earthquake_sequence-D071/m_71_ridgecrest_earthquake_sequence-D071.json",
-      "type": "application/geo+json"
-    },
-    {
-      "rel": "item",
-      "href": "./m_71_ridgecrest_earthquake_sequence-D144/m_71_ridgecrest_earthquake_sequence-D144.json",
       "type": "application/geo+json"
     },
     {

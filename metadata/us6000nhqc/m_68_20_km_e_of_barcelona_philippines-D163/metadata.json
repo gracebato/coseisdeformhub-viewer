@@ -2,6 +2,21 @@
   "event_id": "us6000nhqc",
   "job_id": "m_68_20_km_e_of_barcelona_philippines-D163",
   "event_title": "M 6.8 - 20 km E of Barcelona, Philippines",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.4152,
+      0.4152
+    ],
+    "range": [
+      -1.1284,
+      1.1284
+    ],
+    "azimuth": [
+      -2.8509,
+      2.8509
+    ]
+  },
   "orbit": "descending",
   "track": "163",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2024/m_68_20_km_e_of_barcelona_philippines_us6000nhqc/S1-COSEIS_SAR-D-R-163-tops-20240812_20240731-212415-00125E_00007N-PP-04de-v1_0_0/S1-COSEIS_SAR-D-R-163-tops-20240812_20240731-212415-00125E_00007N-PP-04de-v1_0_0.nc",

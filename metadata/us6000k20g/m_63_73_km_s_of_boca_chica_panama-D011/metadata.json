@@ -2,6 +2,21 @@
   "event_id": "us6000k20g",
   "job_id": "m_63_73_km_s_of_boca_chica_panama-D011",
   "event_title": "M 6.3 - 73 km S of Boca Chica, Panama",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.325,
+      0.325
+    ],
+    "range": [
+      -1.5652,
+      1.5652
+    ],
+    "azimuth": [
+      -3.5086,
+      3.5086
+    ]
+  },
   "orbit": "descending",
   "track": "011",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2023/m_63_73_km_s_of_boca_chica_panama_us6000k20g/S1-COSEIS_SAR-D-R-011-tops-20230410_20230317-111533-00083W_00007N-PP-6d45-v1_0_0/S1-COSEIS_SAR-D-R-011-tops-20230410_20230317-111533-00083W_00007N-PP-6d45-v1_0_0.nc",

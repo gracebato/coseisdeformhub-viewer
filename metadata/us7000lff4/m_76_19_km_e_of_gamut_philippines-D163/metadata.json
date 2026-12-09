@@ -2,6 +2,21 @@
   "event_id": "us7000lff4",
   "job_id": "m_76_19_km_e_of_gamut_philippines-D163",
   "event_title": "M 7.6 - 19 km E of Gamut, Philippines",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -1.2786,
+      1.2786
+    ],
+    "range": [
+      -1.0556,
+      1.0556
+    ],
+    "azimuth": [
+      -3.0701,
+      3.0701
+    ]
+  },
   "orbit": "descending",
   "track": "163",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2023/m_76_19_km_e_of_gamut_philippines_us7000lff4/S1-COSEIS_SAR-D-R-163-tops-20231204_20231122-212419-00125E_00007N-PP-2ff5-v1_0_0/S1-COSEIS_SAR-D-R-163-tops-20231204_20231122-212419-00125E_00007N-PP-2ff5-v1_0_0.nc",

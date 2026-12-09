@@ -2,6 +2,21 @@
   "event_id": "us1000d937",
   "job_id": "m_67_140_km_e_of_kimbe_papua_new_guinea-A140",
   "event_title": "M 6.7 - 140 km E of Kimbe, Papua New Guinea",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3221,
+      0.3221
+    ],
+    "range": [
+      -1.2012,
+      1.2012
+    ],
+    "azimuth": [
+      -2.8489,
+      2.8489
+    ]
+  },
   "orbit": "ascending",
   "track": "140",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2018/m_67_140_km_e_of_kimbe_papua_new_guinea_us1000d937/S1-COSEIS_SAR-A-R-140-tops-20180328_20180304-082218-00149E_00008S-PP-343c-v1_0_0/S1-COSEIS_SAR-A-R-140-tops-20180328_20180304-082218-00149E_00008S-PP-343c-v1_0_0.nc",

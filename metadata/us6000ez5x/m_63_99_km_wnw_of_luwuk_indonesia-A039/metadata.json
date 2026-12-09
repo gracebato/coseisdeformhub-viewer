@@ -2,6 +2,21 @@
   "event_id": "us6000ez5x",
   "job_id": "m_63_99_km_wnw_of_luwuk_indonesia-A039",
   "event_title": "M 6.3 - 99 km WNW of Luwuk, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0904,
+      0.0904
+    ],
+    "range": [
+      -1.0556,
+      1.0556
+    ],
+    "azimuth": [
+      -2.8498,
+      2.8498
+    ]
+  },
   "orbit": "ascending",
   "track": "039",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2021/m_63_99_km_wnw_of_luwuk_indonesia_us6000ez5x/S1-COSEIS_SAR-A-R-039-tops-20210802_20210721-101042-00120E_00002S-PP-1c29-v1_0_0/S1-COSEIS_SAR-A-R-039-tops-20210802_20210721-101042-00120E_00002S-PP-1c29-v1_0_0.nc",

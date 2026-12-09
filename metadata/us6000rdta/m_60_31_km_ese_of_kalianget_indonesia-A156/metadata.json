@@ -2,6 +2,21 @@
   "event_id": "us6000rdta",
   "job_id": "m_60_31_km_ese_of_kalianget_indonesia-A156",
   "event_title": "M 6.0 - 31 km ESE of Kalianget, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3623,
+      0.3623
+    ],
+    "range": [
+      -0.8372,
+      0.8372
+    ],
+    "azimuth": [
+      -2.6296,
+      2.6296
+    ]
+  },
   "orbit": "ascending",
   "track": "156",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_60_31_km_ese_of_kalianget_indonesia_us6000rdta/S1-COSEIS_SAR-A-R-156-tops-20251006_20250924-104219-00114E_00008S-PP-375a-v1_0_0/S1-COSEIS_SAR-A-R-156-tops-20251006_20250924-104219-00114E_00008S-PP-375a-v1_0_0.nc",

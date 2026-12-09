@@ -2,14 +2,29 @@
   "event_id": "us6000u18k",
   "job_id": "m_77_10_km_wsw_of_pitaloza_arriba_panama-A121",
   "event_title": "M 7.7 - 10 km WSW of Pitaloza Arriba, Panama",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1706,
+      0.1706
+    ],
+    "range": [
+      -0.9828,
+      0.9828
+    ],
+    "azimuth": [
+      -3.0699,
+      3.0699
+    ]
+  },
   "orbit": "ascending",
   "track": "121",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_77_10_km_wsw_of_pitaloza_arriba_panama_us6000u18k/S1-COSEIS_SAR-A-R-121-tops-20261017_20261005-233056-00081W_00007N-PP-b6e2-v1_0_0/S1-COSEIS_SAR-A-R-121-tops-20261017_20261005-233056-00081W_00007N-PP-b6e2-v1_0_0.nc",
   "stats": {
-    "min": -0.33769139647483826,
-    "max": 0.2626512050628662,
-    "mean": -0.004865793821965344,
-    "std": 0.07569086775198296
+    "min": -0.19454817473888397,
+    "max": 0.25621742010116577,
+    "mean": -0.05798051506280899,
+    "std": 0.10570396482944489
   },
   "bounds": {
     "lon_min": -80.54273852300001,

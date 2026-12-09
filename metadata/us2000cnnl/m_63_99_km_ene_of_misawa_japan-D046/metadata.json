@@ -2,6 +2,21 @@
   "event_id": "us2000cnnl",
   "job_id": "m_63_99_km_ene_of_misawa_japan-D046",
   "event_title": "M 6.3 - 99 km ENE of Misawa, Japan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -1.2504,
+      1.2504
+    ],
+    "range": [
+      -1.456,
+      1.456
+    ],
+    "azimuth": [
+      -3.7231,
+      3.7231
+    ]
+  },
   "orbit": "descending",
   "track": "046",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2018/m_63_99_km_ene_of_misawa_japan_us2000cnnl/S1-COSEIS_SAR-D-R-046-tops-20180201_20180120-204154-00139E_00039N-PP-d175-v1_0_0/S1-COSEIS_SAR-D-R-046-tops-20180201_20180120-204154-00139E_00039N-PP-d175-v1_0_0.nc",

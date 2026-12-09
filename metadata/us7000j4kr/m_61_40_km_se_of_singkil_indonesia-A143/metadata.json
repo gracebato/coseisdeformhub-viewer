@@ -2,6 +2,21 @@
   "event_id": "us7000j4kr",
   "job_id": "m_61_40_km_se_of_singkil_indonesia-A143",
   "event_title": "M 6.1 - 40 km SE of Singkil, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2336,
+      0.2336
+    ],
+    "range": [
+      -1.456,
+      1.456
+    ],
+    "azimuth": [
+      -4.8238,
+      4.8238
+    ]
+  },
   "orbit": "ascending",
   "track": "143",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2023/m_61_40_km_se_of_singkil_indonesia_us7000j4kr/S1-COSEIS_SAR-A-R-143-tops-20230125_20230113-114250-00097E_00002N-PP-a87d-v1_0_0/S1-COSEIS_SAR-A-R-143-tops-20230125_20230113-114250-00097E_00002N-PP-a87d-v1_0_0.nc",

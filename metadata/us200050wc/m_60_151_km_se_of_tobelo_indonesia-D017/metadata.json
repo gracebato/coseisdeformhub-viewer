@@ -2,6 +2,21 @@
   "event_id": "us200050wc",
   "job_id": "m_60_151_km_se_of_tobelo_indonesia-D017",
   "event_title": "M 6.0 - 151 km SE of Tobelo, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -1.5255,
+      1.5255
+    ],
+    "range": [
+      -1.274,
+      1.274
+    ],
+    "azimuth": [
+      -2.8505,
+      2.8505
+    ]
+  },
   "orbit": "descending",
   "track": "017",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2016/m_60_151_km_se_of_tobelo_indonesia_us200050wc/S1-COSEIS_SAR-D-R-017-tops-20160222_20160129-210918-00127E_00001S-PP-d8a9-v1_0_0/S1-COSEIS_SAR-D-R-017-tops-20160222_20160129-210918-00127E_00001S-PP-d8a9-v1_0_0.nc",

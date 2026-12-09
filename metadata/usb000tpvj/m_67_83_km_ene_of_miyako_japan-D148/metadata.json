@@ -2,6 +2,21 @@
   "event_id": "usb000tpvj",
   "job_id": "m_67_83_km_ene_of_miyako_japan-D148",
   "event_title": "M 6.7 - 83 km ENE of Miyako, Japan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3007,
+      0.3007
+    ],
+    "range": [
+      -1.9292,
+      1.9292
+    ],
+    "azimuth": [
+      -4.5999,
+      4.5999
+    ]
+  },
   "orbit": "descending",
   "track": "148",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2015/m_67_83_km_ene_of_miyako_japan_usb000tpvj/S1-COSEIS_SAR-D-R-148-tops-20150224_20150212-203346-00141E_00038N-PP-617e-v1_0_0/S1-COSEIS_SAR-D-R-148-tops-20150224_20150212-203346-00141E_00038N-PP-617e-v1_0_0.nc",

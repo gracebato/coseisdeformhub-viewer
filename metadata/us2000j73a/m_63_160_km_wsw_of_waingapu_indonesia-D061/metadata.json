@@ -2,6 +2,21 @@
   "event_id": "us2000j73a",
   "job_id": "m_63_160_km_wsw_of_waingapu_indonesia-D061",
   "event_title": "M 6.3 - 160 km WSW of Waingapu, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1157,
+      0.1157
+    ],
+    "range": [
+      -0.8008,
+      0.8008
+    ],
+    "azimuth": [
+      -2.6295,
+      2.6295
+    ]
+  },
   "orbit": "descending",
   "track": "061",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_63_160_km_wsw_of_waingapu_indonesia_us2000j73a/S1-COSEIS_SAR-D-R-061-tops-20190128_20190116-213724-00118E_00012S-PP-fc7b-v1_0_0/S1-COSEIS_SAR-D-R-061-tops-20190128_20190116-213724-00118E_00012S-PP-fc7b-v1_0_0.nc",

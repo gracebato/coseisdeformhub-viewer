@@ -2,14 +2,29 @@
   "event_id": "us6000qw60",
   "job_id": "m_88_2025_kamchatka_peninsula_russia_earthquake-A111",
   "event_title": "M 8.8 - 2025 Kamchatka Peninsula, Russia Earthquake",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.9806,
+      0.9806
+    ],
+    "range": [
+      -1.2376,
+      1.2376
+    ],
+    "azimuth": [
+      -4.3771,
+      4.3771
+    ]
+  },
   "orbit": "ascending",
   "track": "111",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_88_2025_kamchatka_peninsula_russia_earthquake_us6000qw60/S1-COSEIS_SAR-A-R-111-tops-20250804_20250723-071639-00155E_00051N-PP-ba44-v1_0_0/S1-COSEIS_SAR-A-R-111-tops-20250804_20250723-071639-00155E_00051N-PP-ba44-v1_0_0.nc",
   "stats": {
-    "min": -0.30142784118652344,
-    "max": 1.0477136373519897,
-    "mean": 0.6876118779182434,
-    "std": 0.3223336935043335
+    "min": -0.30231377482414246,
+    "max": 1.023256540298462,
+    "mean": 0.6739769577980042,
+    "std": 0.31290751695632935
   },
   "bounds": {
     "lon_min": 155.393194759,

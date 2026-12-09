@@ -2,6 +2,21 @@
   "event_id": "us7000903m",
   "job_id": "m_63_31_km_se_of_funato_japan-A141",
   "event_title": "M 6.3 - 31 km SE of \u014cfunato, Japan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0293,
+      0.0293
+    ],
+    "range": [
+      -0.4368,
+      0.4368
+    ],
+    "azimuth": [
+      -1.9717,
+      1.9717
+    ]
+  },
   "orbit": "ascending",
   "track": "141",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_63_31_km_se_of_ofunato_japan_us7000903m/S1-COSEIS_SAR-A-R-141-tops-20200428_20200416-083408-00139E_00037N-PP-b056-v1_0_0/S1-COSEIS_SAR-A-R-141-tops-20200428_20200416-083408-00139E_00037N-PP-b056-v1_0_0.nc",

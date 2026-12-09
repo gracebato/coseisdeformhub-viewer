@@ -2,14 +2,29 @@
   "event_id": "us7000qsvj",
   "job_id": "m_60_37_km_wsw_of_asadabad_afghanistan-A071",
   "event_title": "M 6.0 - 35 km WSW of Asad\u0101b\u0101d, Afghanistan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0723,
+      0.0723
+    ],
+    "range": [
+      -0.1456,
+      0.1456
+    ],
+    "azimuth": [
+      -0.6575,
+      0.6575
+    ]
+  },
   "orbit": "ascending",
   "track": "071",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_60_35_km_wsw_of_asadabad_afghanistan_us7000qsvj/S1-COSEIS_SAR-A-R-071-tops-20250906_20250825-132200-00068E_00034N-PP-df16-v1_0_0/S1-COSEIS_SAR-A-R-071-tops-20250906_20250825-132200-00068E_00034N-PP-df16-v1_0_0.nc",
   "stats": {
-    "min": -0.10121035575866699,
-    "max": 0.3464418053627014,
-    "mean": 0.008130950132164888,
-    "std": 0.03415944004902859
+    "min": -0.09016904979944229,
+    "max": 0.33702102303504944,
+    "mean": 0.007978483103215694,
+    "std": 0.03402597829699516
   },
   "bounds": {
     "lon_min": 68.01809525899999,

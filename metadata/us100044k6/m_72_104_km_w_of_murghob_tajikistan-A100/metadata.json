@@ -2,6 +2,21 @@
   "event_id": "us100044k6",
   "job_id": "m_72_104_km_w_of_murghob_tajikistan-A100",
   "event_title": "M 7.2 - 104 km W of Murghob, Tajikistan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0906,
+      0.0906
+    ],
+    "range": [
+      -1.0192,
+      1.0192
+    ],
+    "azimuth": [
+      -2.6302,
+      2.6302
+    ]
+  },
   "orbit": "ascending",
   "track": "100",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2015/m_72_104_km_w_of_murghob_tajikistan_us100044k6/S1-COSEIS_SAR-A-R-100-tops-20151230_20151206-130558-00071E_00037N-PP-7fa9-v1_0_0/S1-COSEIS_SAR-A-R-100-tops-20151230_20151206-130558-00071E_00037N-PP-7fa9-v1_0_0.nc",

@@ -2,6 +2,21 @@
   "event_id": "us7000biqb",
   "job_id": "m_63_40_km_nw_of_ovalle_chile-A018",
   "event_title": "M 6.3 - 40 km NW of Ovalle, Chile",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3272,
+      0.3272
+    ],
+    "range": [
+      -0.182,
+      0.182
+    ],
+    "azimuth": [
+      -0.6558,
+      0.6558
+    ]
+  },
   "orbit": "ascending",
   "track": "018",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_63_40_km_nw_of_ovalle_chile_us7000biqb/S1-COSEIS_SAR-A-R-018-tops-20200916_20200904-232905-00073W_00032S-PP-157b-v1_0_0/S1-COSEIS_SAR-A-R-018-tops-20200916_20200904-232905-00073W_00032S-PP-157b-v1_0_0.nc",

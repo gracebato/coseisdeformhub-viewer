@@ -2,6 +2,21 @@
   "event_id": "us70007lwy",
   "job_id": "m_61_127_km_s_of_kokopo_papua_new_guinea-A067",
   "event_title": "M 6.1 - 127 km S of Kokopo, Papua New Guinea",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.498,
+      0.498
+    ],
+    "range": [
+      -1.3468,
+      1.3468
+    ],
+    "azimuth": [
+      -3.0684,
+      3.0684
+    ]
+  },
   "orbit": "ascending",
   "track": "067",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_61_127_km_s_of_kokopo_papua_new_guinea_us70007lwy/S1-COSEIS_SAR-A-R-067-tops-20200217_20200205-081427-00151E_00007S-PP-01bb-v1_0_0/S1-COSEIS_SAR-A-R-067-tops-20200217_20200205-081427-00151E_00007S-PP-01bb-v1_0_0.nc",

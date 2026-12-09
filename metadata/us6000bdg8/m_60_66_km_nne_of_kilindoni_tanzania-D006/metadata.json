@@ -2,6 +2,21 @@
   "event_id": "us6000bdg8",
   "job_id": "m_60_66_km_nne_of_kilindoni_tanzania-D006",
   "event_title": "M 6.0 - 66 km NNE of Kilindoni, Tanzania",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1385,
+      0.1385
+    ],
+    "range": [
+      -5.0959,
+      5.0959
+    ],
+    "azimuth": [
+      -24.1084,
+      24.1084
+    ]
+  },
   "orbit": "descending",
   "track": "006",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_60_66_km_nne_of_kilindoni_tanzania_us6000bdg8/S1-COSEIS_SAR-D-R-006-tops-20200817_20200805-030510-00037E_00009S-PP-499e-v1_0_0/S1-COSEIS_SAR-D-R-006-tops-20200817_20200805-030510-00037E_00009S-PP-499e-v1_0_0.nc",

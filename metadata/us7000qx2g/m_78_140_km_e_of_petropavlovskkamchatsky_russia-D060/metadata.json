@@ -2,6 +2,21 @@
   "event_id": "us7000qx2g",
   "job_id": "m_78_140_km_e_of_petropavlovskkamchatsky_russia-D060",
   "event_title": "M 7.8 - 140 km E of Petropavlovsk-Kamchatsky, Russia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3351,
+      0.3351
+    ],
+    "range": [
+      -6.6247,
+      6.6247
+    ],
+    "azimuth": [
+      -22.9759,
+      22.9759
+    ]
+  },
   "orbit": "descending",
   "track": "060",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_78_140_km_e_of_petropavlovskkamchatsky_russia_us7000qx2g/S1-COSEIS_SAR-D-R-060-tops-20250929_20250917-194129-00156E_00051N-PP-d28f-v1_0_0/S1-COSEIS_SAR-D-R-060-tops-20250929_20250917-194129-00156E_00051N-PP-d28f-v1_0_0.nc",

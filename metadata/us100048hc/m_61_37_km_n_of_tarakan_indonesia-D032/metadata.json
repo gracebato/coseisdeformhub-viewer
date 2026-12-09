@@ -2,14 +2,29 @@
   "event_id": "us100048hc",
   "job_id": "m_61_37_km_n_of_tarakan_indonesia-D032",
   "event_title": "M 6.1 - 37 km N of Tarakan, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -1.5069,
+      1.5069
+    ],
+    "range": [
+      -1.5288,
+      1.5288
+    ],
+    "azimuth": [
+      -4.1662,
+      4.1662
+    ]
+  },
   "orbit": "descending",
   "track": "032",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2015/m_61_37_km_n_of_tarakan_indonesia_us100048hc/S1-COSEIS_SAR-D-R-032-tops-20160106_20151213-214942-00117E_00002N-PP-daee-v1_0_0/S1-COSEIS_SAR-D-R-032-tops-20160106_20151213-214942-00117E_00002N-PP-daee-v1_0_0.nc",
   "stats": {
-    "min": -0.07386898249387741,
-    "max": 1.5802751779556274,
-    "mean": 0.8199763097604571,
-    "std": 0.341211099390901
+    "min": 0.724979043006897,
+    "max": 1.5346416234970093,
+    "mean": 1.1041207313537598,
+    "std": 0.29013991355895996
   },
   "bounds": {
     "lon_min": 117.373472521,

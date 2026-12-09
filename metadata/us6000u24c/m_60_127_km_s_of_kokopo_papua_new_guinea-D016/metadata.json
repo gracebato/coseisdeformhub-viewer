@@ -2,14 +2,29 @@
   "event_id": "us6000u24c",
   "job_id": "m_60_127_km_s_of_kokopo_papua_new_guinea-D016",
   "event_title": "M 6.0 - 127 km S of Kokopo, Papua New Guinea",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.5127,
+      0.5127
+    ],
+    "range": [
+      -1.1648,
+      1.1648
+    ],
+    "azimuth": [
+      -2.6304,
+      2.6304
+    ]
+  },
   "orbit": "descending",
   "track": "016",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_60_127_km_s_of_kokopo_papua_new_guinea_us6000u24c/S1-COSEIS_SAR-D-R-016-tops-20261022_20261010-193209-00150E_00008S-PP-df01-v1_0_0/S1-COSEIS_SAR-D-R-016-tops-20261022_20261010-193209-00150E_00008S-PP-df01-v1_0_0.nc",
   "stats": {
-    "min": -0.914691150188446,
-    "max": 0.09012307226657867,
-    "mean": -0.38333615913423114,
-    "std": 0.18234774239292273
+    "min": -0.5420991778373718,
+    "max": 0.030284881591796875,
+    "mean": -0.2579866945743561,
+    "std": 0.13944149017333984
   },
   "bounds": {
     "lon_min": 150.228750983,

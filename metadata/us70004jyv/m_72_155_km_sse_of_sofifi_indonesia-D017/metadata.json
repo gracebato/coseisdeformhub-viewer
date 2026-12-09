@@ -2,6 +2,21 @@
   "event_id": "us70004jyv",
   "job_id": "m_72_155_km_sse_of_sofifi_indonesia-D017",
   "event_title": "M 7.2 - 155 km SSE of Sofifi, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.5522,
+      0.5522
+    ],
+    "range": [
+      -1.0556,
+      1.0556
+    ],
+    "azimuth": [
+      -2.631,
+      2.631
+    ]
+  },
   "orbit": "descending",
   "track": "017",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_72_155_km_sse_of_sofifi_indonesia_us70004jyv/S1-COSEIS_SAR-D-R-017-tops-20190724_20190712-210959-00127E_00002S-PP-9fba-v1_0_0/S1-COSEIS_SAR-D-R-017-tops-20190724_20190712-210959-00127E_00002S-PP-9fba-v1_0_0.nc",

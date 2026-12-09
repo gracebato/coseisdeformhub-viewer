@@ -2,6 +2,21 @@
   "event_id": "us70005ulm",
   "job_id": "m_64_7_km_ene_of_columbio_philippines-D163",
   "event_title": "M 6.4 - 7 km ENE of Columbio, Philippines",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0482,
+      0.0482
+    ],
+    "range": [
+      -1.4924,
+      1.4924
+    ],
+    "azimuth": [
+      -4.386,
+      4.386
+    ]
+  },
   "orbit": "descending",
   "track": "163",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_64_7_km_ene_of_columbio_philippines_us70005ulm/S1-COSEIS_SAR-D-R-163-tops-20191026_20191014-212435-00124E_00006N-PP-25a0-v1_0_0/S1-COSEIS_SAR-D-R-163-tops-20191026_20191014-212435-00124E_00006N-PP-25a0-v1_0_0.nc",

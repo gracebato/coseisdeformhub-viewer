@@ -2,6 +2,21 @@
   "event_id": "us60006rem",
   "job_id": "m_60_56_km_sse_of_sola_vanuatu-D059",
   "event_title": "M 6.0 - 56 km SSE of Sola, Vanuatu",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.158,
+      0.158
+    ],
+    "range": [
+      -0.8372,
+      0.8372
+    ],
+    "azimuth": [
+      -2.1904,
+      2.1904
+    ]
+  },
   "orbit": "descending",
   "track": "059",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_60_56_km_sse_of_sola_vanuatu_us60006rem/S1-COSEIS_SAR-D-R-059-tops-20191224_20191212-182034-00167E_00016S-PP-3a72-v1_0_0/S1-COSEIS_SAR-D-R-059-tops-20191224_20191212-182034-00167E_00016S-PP-3a72-v1_0_0.nc",

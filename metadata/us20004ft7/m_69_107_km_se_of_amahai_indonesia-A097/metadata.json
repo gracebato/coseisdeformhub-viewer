@@ -2,6 +2,21 @@
   "event_id": "us20004ft7",
   "job_id": "m_69_107_km_se_of_amahai_indonesia-A097",
   "event_title": "M 6.9 - 107 km SE of Amahai, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.5131,
+      0.5131
+    ],
+    "range": [
+      -1.4924,
+      1.4924
+    ],
+    "azimuth": [
+      -3.5071,
+      3.5071
+    ]
+  },
   "orbit": "ascending",
   "track": "097",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2015/m_69_107_km_se_of_amahai_indonesia_us20004ft7/S1-COSEIS_SAR-A-R-097-tops-20151230_20151206-093655-00130E_00004S-PP-80d3-v1_0_0/S1-COSEIS_SAR-A-R-097-tops-20151230_20151206-093655-00130E_00004S-PP-80d3-v1_0_0.nc",

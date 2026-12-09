@@ -2,6 +2,21 @@
   "event_id": "us7000ft0f",
   "job_id": "m_60_181_km_sw_of_nabire_indonesia-A024",
   "event_title": "M 6.0 - 181 km SW of Nabire, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.6003,
+      0.6003
+    ],
+    "range": [
+      -1.1648,
+      1.1648
+    ],
+    "azimuth": [
+      -2.8492,
+      2.8492
+    ]
+  },
   "orbit": "ascending",
   "track": "024",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2021/m_60_181_km_sw_of_nabire_indonesia_us7000ft0f/S1-COSEIS_SAR-A-R-024-tops-20211111_20211030-092906-00132E_00006S-PP-05a2-v1_0_0/S1-COSEIS_SAR-A-R-024-tops-20211111_20211030-092906-00132E_00006S-PP-05a2-v1_0_0.nc",

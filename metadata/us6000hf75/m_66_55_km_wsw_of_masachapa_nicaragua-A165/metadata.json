@@ -2,14 +2,29 @@
   "event_id": "us6000hf75",
   "job_id": "m_66_55_km_wsw_of_masachapa_nicaragua-A165",
   "event_title": "M 6.6 - 55 km WSW of Masachapa, Nicaragua",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.4815,
+      0.4815
+    ],
+    "range": [
+      -2.2932,
+      2.2932
+    ],
+    "azimuth": [
+      -6.7977,
+      6.7977
+    ]
+  },
   "orbit": "ascending",
   "track": "165",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2022/m_66_55_km_wsw_of_masachapa_nicaragua_us6000hf75/S1-COSEIS_SAR-A-R-165-tops-20220425_20220401-235726-00088W_00010N-PP-f2b4-v1_0_0/S1-COSEIS_SAR-A-R-165-tops-20220425_20220401-235726-00088W_00010N-PP-f2b4-v1_0_0.nc",
   "stats": {
-    "min": -0.03584400936961174,
-    "max": 0.5606940984725952,
-    "mean": 0.3459860682487488,
-    "std": 0.09468596428632736
+    "min": -0.035276103764772415,
+    "max": 0.561075747013092,
+    "mean": 0.34582895040512085,
+    "std": 0.09482719749212265
   },
   "bounds": {
     "lon_min": -87.610238577,

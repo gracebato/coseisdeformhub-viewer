@@ -2,6 +2,21 @@
   "event_id": "us2000a65e",
   "job_id": "m_63_102_km_nnw_of_xinyuan_china-D063",
   "event_title": "M 6.3 - 102 km NNW of Xinyuan, China",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0458,
+      0.0458
+    ],
+    "range": [
+      -1.3468,
+      1.3468
+    ],
+    "azimuth": [
+      -3.9411,
+      3.9411
+    ]
+  },
   "orbit": "descending",
   "track": "063",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2017/m_63_102_km_nnw_of_xinyuan_china_us2000a65e/S1-COSEIS_SAR-D-R-063-tops-20170813_20170807-003849-00080E_00043N-PP-f694-v1_0_0/S1-COSEIS_SAR-D-R-063-tops-20170813_20170807-003849-00080E_00043N-PP-f694-v1_0_0.nc",

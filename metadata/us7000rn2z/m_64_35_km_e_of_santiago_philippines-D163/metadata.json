@@ -2,6 +2,21 @@
   "event_id": "us7000rn2z",
   "job_id": "m_64_35_km_e_of_santiago_philippines-D163",
   "event_title": "M 6.4 - 35 km E of Santiago, Philippines",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3455,
+      0.3455
+    ],
+    "range": [
+      -0.91,
+      0.91
+    ],
+    "azimuth": [
+      -2.6315,
+      2.6315
+    ]
+  },
   "orbit": "descending",
   "track": "163",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_64_35_km_e_of_santiago_philippines_us7000rn2z/S1-COSEIS_SAR-D-R-163-tops-20260110_20260104-212426-00124E_00006N-PP-7082-v1_0_0/S1-COSEIS_SAR-D-R-163-tops-20260110_20260104-212426-00124E_00006N-PP-7082-v1_0_0.nc",

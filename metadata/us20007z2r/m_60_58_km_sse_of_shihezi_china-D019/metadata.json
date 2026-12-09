@@ -2,14 +2,29 @@
   "event_id": "us20007z2r",
   "job_id": "m_60_58_km_sse_of_shihezi_china-D019",
   "event_title": "M 6.0 - 58 km SSE of Shihezi, China",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0559,
+      0.0559
+    ],
+    "range": [
+      -0.2184,
+      0.2184
+    ],
+    "azimuth": [
+      -1.0949,
+      1.0949
+    ]
+  },
   "orbit": "descending",
   "track": "019",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2016/m_60_58_km_sse_of_shihezi_china_us20007z2r/S1-COSEIS_SAR-D-R-019-tops-20161225_20161201-001426-00086E_00042N-PP-0275-v1_0_0/S1-COSEIS_SAR-D-R-019-tops-20161225_20161201-001426-00086E_00042N-PP-0275-v1_0_0.nc",
   "stats": {
-    "min": -0.07701581716537476,
-    "max": 0.1636800318956375,
-    "mean": 0.013094429858028889,
-    "std": 0.024165140464901924
+    "min": -0.060742221772670746,
+    "max": 0.14473214745521545,
+    "mean": 0.021355975419282913,
+    "std": 0.024151576682925224
   },
   "bounds": {
     "lon_min": 86.020873039,

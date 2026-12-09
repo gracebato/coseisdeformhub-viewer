@@ -2,14 +2,29 @@
   "event_id": "ak0219neiszm",
   "job_id": "m_82_2021_chignik_alaska_earthquake-D073",
   "event_title": "M 8.2 - 2021 Chignik, Alaska Earthquake",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2137,
+      0.2137
+    ],
+    "range": [
+      -0.9828,
+      0.9828
+    ],
+    "azimuth": [
+      -3.9373,
+      3.9373
+    ]
+  },
   "orbit": "descending",
   "track": "073",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2021/m_82_2021_chignik_alaska_earthquake_ak0219neiszm/S1-COSEIS_SAR-D-R-073-tops-20210729_20210717-170407-00164W_00055N-PP-0a9d-v1_0_0/S1-COSEIS_SAR-D-R-073-tops-20210729_20210717-170407-00164W_00055N-PP-0a9d-v1_0_0.nc",
   "stats": {
-    "min": -0.4069937765598297,
-    "max": 0.23951926827430725,
-    "mean": -0.0977704460568962,
-    "std": 0.09634794956794777
+    "min": -0.2587781846523285,
+    "max": -0.05633481964468956,
+    "mean": -0.1606106013059616,
+    "std": 0.030863365158438683
   },
   "bounds": {
     "lon_min": -164.021804773,

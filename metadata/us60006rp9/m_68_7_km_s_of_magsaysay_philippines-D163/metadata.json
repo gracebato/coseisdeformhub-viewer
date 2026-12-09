@@ -2,6 +2,21 @@
   "event_id": "us60006rp9",
   "job_id": "m_68_7_km_s_of_magsaysay_philippines-D163",
   "event_title": "M 6.8 - 7 km S of Magsaysay, Philippines",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3333,
+      0.3333
+    ],
+    "range": [
+      -1.1284,
+      1.1284
+    ],
+    "azimuth": [
+      -2.8509,
+      2.8509
+    ]
+  },
   "orbit": "descending",
   "track": "163",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_68_7_km_s_of_magsaysay_philippines_us60006rp9/S1-COSEIS_SAR-D-R-163-tops-20191219_20191213-212354-00124E_00006N-PP-f846-v1_0_0/S1-COSEIS_SAR-D-R-163-tops-20191219_20191213-212354-00124E_00006N-PP-f846-v1_0_0.nc",

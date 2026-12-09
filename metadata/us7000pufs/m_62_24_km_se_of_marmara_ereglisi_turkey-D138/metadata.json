@@ -2,6 +2,21 @@
   "event_id": "us7000pufs",
   "job_id": "m_62_24_km_se_of_marmara_ereglisi_turkey-D138",
   "event_title": "M 6.2 - 24 km SE of Marmara Ere\u011flisi, Turkey",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -1.0423,
+      1.0423
+    ],
+    "range": [
+      -1.2012,
+      1.2012
+    ],
+    "azimuth": [
+      -3.9417,
+      3.9417
+    ]
+  },
   "orbit": "descending",
   "track": "138",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_62_24_km_se_of_marmara_ereglisi_turkey_us7000pufs/S1-COSEIS_SAR-D-R-138-tops-20250502_20250420-040643-00028E_00039N-PP-ef59-v1_0_0/S1-COSEIS_SAR-D-R-138-tops-20250502_20250420-040643-00028E_00039N-PP-ef59-v1_0_0.nc",

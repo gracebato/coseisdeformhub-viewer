@@ -2,6 +2,21 @@
   "event_id": "us20008ixa",
   "job_id": "m_65_11_km_n_of_mabua_philippines-D061",
   "event_title": "M 6.5 - 11 km N of Mabua, Philippines",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.6296,
+      0.6296
+    ],
+    "range": [
+      -0.8372,
+      0.8372
+    ],
+    "azimuth": [
+      -2.6316,
+      2.6316
+    ]
+  },
   "orbit": "descending",
   "track": "061",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2017/m_65_11_km_n_of_mabua_philippines_us20008ixa/S1-COSEIS_SAR-D-R-061-tops-20170219_20170207-213131-00123E_00008N-PP-490c-v1_0_0/S1-COSEIS_SAR-D-R-061-tops-20170219_20170207-213131-00123E_00008N-PP-490c-v1_0_0.nc",

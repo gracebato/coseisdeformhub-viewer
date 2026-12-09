@@ -2,6 +2,21 @@
   "event_id": "us1000gc0k",
   "job_id": "m_61_19_km_nnw_of_golfito_costa_rica-A092",
   "event_title": "M 6.1 - 19 km NNW of Golfito, Costa Rica",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.7064,
+      0.7064
+    ],
+    "range": [
+      -1.092,
+      1.092
+    ],
+    "azimuth": [
+      -2.8506,
+      2.8506
+    ]
+  },
   "orbit": "ascending",
   "track": "092",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2018/m_61_19_km_nnw_of_golfito_costa_rica_us1000gc0k/S1-COSEIS_SAR-A-R-092-tops-20180827_20180815-234812-00085W_00007N-PP-fb2f-v1_0_0/S1-COSEIS_SAR-A-R-092-tops-20180827_20180815-234812-00085W_00007N-PP-fb2f-v1_0_0.nc",

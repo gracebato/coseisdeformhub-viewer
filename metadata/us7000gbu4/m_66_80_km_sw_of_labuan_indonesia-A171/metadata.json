@@ -2,6 +2,21 @@
   "event_id": "us7000gbu4",
   "job_id": "m_66_80_km_sw_of_labuan_indonesia-A171",
   "event_title": "M 6.6 - 80 km SW of Labuan, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2033,
+      0.2033
+    ],
+    "range": [
+      -1.5288,
+      1.5288
+    ],
+    "azimuth": [
+      -3.7254,
+      3.7254
+    ]
+  },
   "orbit": "ascending",
   "track": "171",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2022/m_66_80_km_sw_of_labuan_indonesia_us7000gbu4/S1-COSEIS_SAR-A-R-171-tops-20220120_20220108-112338-00104E_00008S-PP-d602-v1_0_0/S1-COSEIS_SAR-A-R-171-tops-20220120_20220108-112338-00104E_00008S-PP-d602-v1_0_0.nc",

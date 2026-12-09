@@ -2,6 +2,21 @@
   "event_id": "us20002926",
   "job_id": "m_78_67_km_nne_of_bharatpur_nepal-D121",
   "event_title": "M 7.8 - 67 km NNE of Bharatpur, Nepal",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2301,
+      0.2301
+    ],
+    "range": [
+      -1.9292,
+      1.9292
+    ],
+    "azimuth": [
+      -2.6323,
+      2.6323
+    ]
+  },
   "orbit": "descending",
   "track": "121",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2015/m_78_67_km_nne_of_bharatpur_nepal_us20002926/S1-COSEIS_SAR-D-R-121-tops-20150506_20150424-001058-00085E_00026N-PP-0ea4-v1_0_0/S1-COSEIS_SAR-D-R-121-tops-20150506_20150424-001058-00085E_00026N-PP-0ea4-v1_0_0.nc",

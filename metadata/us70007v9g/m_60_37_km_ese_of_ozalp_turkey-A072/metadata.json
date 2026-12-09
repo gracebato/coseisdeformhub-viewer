@@ -2,6 +2,21 @@
   "event_id": "us70007v9g",
   "job_id": "m_60_37_km_ese_of_ozalp_turkey-A072",
   "event_title": "M 6.0 - 37 km ESE of \u00d6zalp, Turkey",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0967,
+      0.0967
+    ],
+    "range": [
+      -3.2395,
+      3.2395
+    ],
+    "azimuth": [
+      -12.0509,
+      12.0509
+    ]
+  },
   "orbit": "ascending",
   "track": "072",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_60_37_km_ese_of_ozalp_turkey_us70007v9g/S1-COSEIS_SAR-A-R-072-tops-20200306_20200223-150050-00042E_00037N-PP-7ca8-v1_0_0/S1-COSEIS_SAR-A-R-072-tops-20200306_20200223-150050-00042E_00037N-PP-7ca8-v1_0_0.nc",

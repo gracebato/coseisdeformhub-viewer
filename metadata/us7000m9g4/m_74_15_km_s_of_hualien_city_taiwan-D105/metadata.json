@@ -2,6 +2,21 @@
   "event_id": "us7000m9g4",
   "job_id": "m_74_15_km_s_of_hualien_city_taiwan-D105",
   "event_title": "M 7.4 - 15 km S of Hualien City, Taiwan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -2.6852,
+      2.6852
+    ],
+    "range": [
+      -0.9828,
+      0.9828
+    ],
+    "azimuth": [
+      -2.4115,
+      2.4115
+    ]
+  },
   "orbit": "descending",
   "track": "105",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2024/m_74_15_km_s_of_hualien_city_taiwan_us7000m9g4/S1-COSEIS_SAR-D-R-105-tops-20240410_20240329-215258-00119E_00022N-PP-b13b-v1_0_0/S1-COSEIS_SAR-D-R-105-tops-20240410_20240329-215258-00119E_00022N-PP-b13b-v1_0_0.nc",

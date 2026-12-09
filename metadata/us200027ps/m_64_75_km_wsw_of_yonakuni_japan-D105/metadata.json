@@ -2,6 +2,21 @@
   "event_id": "us200027ps",
   "job_id": "m_64_75_km_wsw_of_yonakuni_japan-D105",
   "event_title": "M 6.4 - 75 km WSW of Yonakuni, Japan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.791,
+      0.791
+    ],
+    "range": [
+      -0.9828,
+      0.9828
+    ],
+    "azimuth": [
+      -2.4115,
+      2.4115
+    ]
+  },
   "orbit": "descending",
   "track": "105",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2015/m_64_75_km_wsw_of_yonakuni_japan_us200027ps/S1-COSEIS_SAR-D-R-105-tops-20150422_20150329-215202-00120E_00023N-PP-f6ba-v1_0_0/S1-COSEIS_SAR-D-R-105-tops-20150422_20150329-215202-00120E_00023N-PP-f6ba-v1_0_0.nc",

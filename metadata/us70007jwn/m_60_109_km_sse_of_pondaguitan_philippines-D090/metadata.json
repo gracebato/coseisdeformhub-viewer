@@ -2,6 +2,21 @@
   "event_id": "us70007jwn",
   "job_id": "m_60_109_km_sse_of_pondaguitan_philippines-D090",
   "event_title": "M 6.0 - 109 km SSE of Pondaguitan, Philippines",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.5605,
+      0.5605
+    ],
+    "range": [
+      -0.9828,
+      0.9828
+    ],
+    "azimuth": [
+      -2.8506,
+      2.8506
+    ]
+  },
   "orbit": "descending",
   "track": "090",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_60_109_km_sse_of_pondaguitan_philippines_us70007jwn/S1-COSEIS_SAR-D-R-090-tops-20200206_20200125-211657-00126E_00003N-PP-b93b-v1_0_0/S1-COSEIS_SAR-D-R-090-tops-20200206_20200125-211657-00126E_00003N-PP-b93b-v1_0_0.nc",

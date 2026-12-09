@@ -2,14 +2,29 @@
   "event_id": "us2000a5x1",
   "job_id": "m_65_168_km_sw_of_mawu_china-A055",
   "event_title": "M 6.5 - 168 km SW of Mawu, China",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2773,
+      0.2773
+    ],
+    "range": [
+      -0.9828,
+      0.9828
+    ],
+    "azimuth": [
+      -2.4108,
+      2.4108
+    ]
+  },
   "orbit": "ascending",
   "track": "055",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2017/m_65_168_km_sw_of_mawu_china_us2000a5x1/S1-COSEIS_SAR-A-R-055-tops-20170812_20170806-110035-00103E_00032N-PP-dc75-v1_0_0/S1-COSEIS_SAR-A-R-055-tops-20170812_20170806-110035-00103E_00032N-PP-dc75-v1_0_0.nc",
   "stats": {
-    "min": -0.3960796594619751,
-    "max": 0.2078104317188263,
-    "mean": -0.12862635958489518,
-    "std": 0.10472982905414743
+    "min": -0.3578154146671295,
+    "max": 0.19117173552513123,
+    "mean": -0.14647288620471954,
+    "std": 0.1071084663271904
   },
   "bounds": {
     "lon_min": 103.167362045,

@@ -2,6 +2,21 @@
   "event_id": "us600040ja",
   "job_id": "m_64_72_km_w_of_coquimbo_chile-A018",
   "event_title": "M 6.4 - 72 km W of Coquimbo, Chile",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2229,
+      0.2229
+    ],
+    "range": [
+      -0.1456,
+      0.1456
+    ],
+    "azimuth": [
+      -0.8744,
+      0.8744
+    ]
+  },
   "orbit": "ascending",
   "track": "018",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_64_72_km_w_of_coquimbo_chile_us600040ja/S1-COSEIS_SAR-A-R-018-tops-20190618_20190606-232853-00073W_00032S-PP-d328-v1_0_0/S1-COSEIS_SAR-A-R-018-tops-20190618_20190606-232853-00073W_00032S-PP-d328-v1_0_0.nc",

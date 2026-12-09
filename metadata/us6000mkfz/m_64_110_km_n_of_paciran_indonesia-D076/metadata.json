@@ -2,6 +2,21 @@
   "event_id": "us6000mkfz",
   "job_id": "m_64_110_km_n_of_paciran_indonesia-D076",
   "event_title": "M 6.4 - 110 km N of Paciran, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -2.3217,
+      2.3217
+    ],
+    "range": [
+      -0.5,
+      0.5
+    ],
+    "azimuth": [
+      -0.5,
+      0.5
+    ]
+  },
   "orbit": "descending",
   "track": "076",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2024/m_64_110_km_n_of_paciran_indonesia_us6000mkfz/S1-COSEIS_SAR-D-R-076-tops-20240327_20240315-221726-00110E_00006S-PP-9982-v1_0_0/S1-COSEIS_SAR-D-R-076-tops-20240327_20240315-221726-00110E_00006S-PP-9982-v1_0_0.nc",

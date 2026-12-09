@@ -2,6 +2,21 @@
   "event_id": "us20003j4u",
   "job_id": "m_67_95_km_sw_of_topolobampo_mexico-D129",
   "event_title": "M 6.7 - 95 km SW of Topolobampo, Mexico",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.075,
+      0.075
+    ],
+    "range": [
+      -6.5883,
+      6.5883
+    ],
+    "azimuth": [
+      -19.7286,
+      19.7286
+    ]
+  },
   "orbit": "descending",
   "track": "129",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2015/m_67_95_km_sw_of_topolobampo_mexico_us20003j4u/S1-COSEIS_SAR-D-R-129-tops-20150927_20150903-132141-00113W_00024N-PP-352a-v1_0_0/S1-COSEIS_SAR-D-R-129-tops-20150927_20150903-132141-00113W_00024N-PP-352a-v1_0_0.nc",

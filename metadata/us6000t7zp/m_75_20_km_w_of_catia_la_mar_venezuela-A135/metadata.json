@@ -2,14 +2,29 @@
   "event_id": "us6000t7zp",
   "job_id": "m_75_20_km_w_of_catia_la_mar_venezuela-A135",
   "event_title": "M 7.5 - 20 km W of Catia La Mar, Venezuela",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2022,
+      0.2022
+    ],
+    "range": [
+      -1.8564,
+      1.8564
+    ],
+    "azimuth": [
+      -6.5784,
+      6.5784
+    ]
+  },
   "orbit": "ascending",
   "track": "135",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_75_20_km_w_of_catia_la_mar_venezuela_us6000t7zp/S1-COSEIS_SAR-A-R-135-tops-20260625_20260613-223443-00067W_00010N-PP-e837-v1_0_0/S1-COSEIS_SAR-A-R-135-tops-20260625_20260613-223443-00067W_00010N-PP-e837-v1_0_0.nc",
   "stats": {
-    "min": -0.11968812346458435,
-    "max": 0.4206588566303253,
-    "mean": 0.11781352694146402,
-    "std": 0.09080392560629902
+    "min": -0.06127728521823883,
+    "max": 0.23614954948425293,
+    "mean": 0.03512533754110336,
+    "std": 0.05942771956324577
   },
   "bounds": {
     "lon_min": -66.692460065,

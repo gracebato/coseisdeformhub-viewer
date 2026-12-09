@@ -2,6 +2,21 @@
   "event_id": "us10007ghm",
   "job_id": "m_65_14_km_wnw_of_reuleuet_indonesia-D033",
   "event_title": "M 6.5 - 14 km WNW of Reuleuet, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3921,
+      0.3921
+    ],
+    "range": [
+      -1.092,
+      1.092
+    ],
+    "azimuth": [
+      -2.4121,
+      2.4121
+    ]
+  },
   "orbit": "descending",
   "track": "033",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2016/m_65_14_km_wnw_of_reuleuet_indonesia_us10007ghm/S1-COSEIS_SAR-D-R-033-tops-20161207_20161113-232800-00093E_00004N-PP-da11-v1_0_0/S1-COSEIS_SAR-D-R-033-tops-20161207_20161113-232800-00093E_00004N-PP-da11-v1_0_0.nc",

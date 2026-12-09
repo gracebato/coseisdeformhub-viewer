@@ -2,6 +2,21 @@
   "event_id": "us6000lfn5",
   "job_id": "m_63_34_km_nnw_of_herat_afghanistan-A115",
   "event_title": "M 6.3 - 34 km NNW of Her\u0101t, Afghanistan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0928,
+      0.0928
+    ],
+    "range": [
+      -0.4004,
+      0.4004
+    ],
+    "azimuth": [
+      -2.1916,
+      2.1916
+    ]
+  },
   "orbit": "ascending",
   "track": "115",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2023/m_63_34_km_nnw_of_herat_afghanistan_us6000lfn5/S1-COSEIS_SAR-A-R-115-tops-20231107_20231014-134658-00062E_00033N-PP-5871-v1_0_0/S1-COSEIS_SAR-A-R-115-tops-20231107_20231014-134658-00062E_00033N-PP-5871-v1_0_0.nc",

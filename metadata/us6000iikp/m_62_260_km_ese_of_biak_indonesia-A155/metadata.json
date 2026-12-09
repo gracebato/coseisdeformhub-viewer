@@ -2,6 +2,21 @@
   "event_id": "us6000iikp",
   "job_id": "m_62_260_km_ese_of_biak_indonesia-A155",
   "event_title": "M 6.2 - 260 km ESE of Biak, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3872,
+      0.3872
+    ],
+    "range": [
+      -1.4924,
+      1.4924
+    ],
+    "azimuth": [
+      -4.1654,
+      4.1654
+    ]
+  },
   "orbit": "ascending",
   "track": "155",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2022/m_62_260_km_ese_of_biak_indonesia_us6000iikp/S1-COSEIS_SAR-A-R-155-tops-20220916_20220904-090501-00137E_00004S-PP-f426-v1_0_0/S1-COSEIS_SAR-A-R-155-tops-20220916_20220904-090501-00137E_00004S-PP-f426-v1_0_0.nc",

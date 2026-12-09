@@ -2,14 +2,29 @@
   "event_id": "us6000qixr",
   "job_id": "m_63_15_km_ne_of_paratebueno_colombia-D171",
   "event_title": "M 6.3 - 15 km NE of Paratebueno, Colombia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.111,
+      0.111
+    ],
+    "range": [
+      -1.0556,
+      1.0556
+    ],
+    "azimuth": [
+      -3.5089,
+      3.5089
+    ]
+  },
   "orbit": "descending",
   "track": "171",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_63_15_km_ne_of_paratebueno_colombia_us6000qixr/S1-COSEIS_SAR-D-R-171-tops-20250609_20250603-103514-00074W_00003N-PP-c54f-v1_0_0/S1-COSEIS_SAR-D-R-171-tops-20250609_20250603-103514-00074W_00003N-PP-c54f-v1_0_0.nc",
   "stats": {
-    "min": -0.12515683472156525,
-    "max": 0.21149463951587677,
-    "mean": 0.047850964421497735,
-    "std": 0.029487500460113895
+    "min": -0.12005480378866196,
+    "max": 0.164250448346138,
+    "mean": 0.04823063313961029,
+    "std": 0.0294025968760252
   },
   "bounds": {
     "lon_min": -73.79801570500001,

@@ -2,6 +2,21 @@
   "event_id": "us7000qd1y",
   "job_id": "m_73_2025_sand_point_alaska_earthquake-A153",
   "event_title": "M 7.3 - 2025 Sand Point, Alaska Earthquake",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0514,
+      0.0514
+    ],
+    "range": [
+      -1.3104,
+      1.3104
+    ],
+    "azimuth": [
+      -4.1571,
+      4.1571
+    ]
+  },
   "orbit": "ascending",
   "track": "153",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_73_2025_sand_point_alaska_earthquake_us7000qd1y/S1-COSEIS_SAR-A-R-153-tops-20250720_20250708-042344-00163W_00055N-PP-f822-v1_0_0/S1-COSEIS_SAR-A-R-153-tops-20250720_20250708-042344-00163W_00055N-PP-f822-v1_0_0.nc",

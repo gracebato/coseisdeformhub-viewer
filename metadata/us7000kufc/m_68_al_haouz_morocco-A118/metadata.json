@@ -2,6 +2,21 @@
   "event_id": "us7000kufc",
   "job_id": "m_68_al_haouz_morocco-A118",
   "event_title": "M 6.8 - Al Haouz, Morocco",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0701,
+      0.0701
+    ],
+    "range": [
+      -0.2184,
+      0.2184
+    ],
+    "azimuth": [
+      -0.6576,
+      0.6576
+    ]
+  },
   "orbit": "ascending",
   "track": "118",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2023/m_68_al_haouz_morocco_us7000kufc/S1-COSEIS_SAR-A-R-118-tops-20231002_20230908-184201-00011W_00030N-PP-f8c2-v1_0_0/S1-COSEIS_SAR-A-R-118-tops-20231002_20230908-184201-00011W_00030N-PP-f8c2-v1_0_0.nc",

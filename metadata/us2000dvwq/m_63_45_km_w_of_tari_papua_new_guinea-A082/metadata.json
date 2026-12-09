@@ -2,6 +2,21 @@
   "event_id": "us2000dvwq",
   "job_id": "m_63_45_km_w_of_tari_papua_new_guinea-A082",
   "event_title": "M 6.3 - 45 km W of Tari, Papua New Guinea",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2412,
+      0.2412
+    ],
+    "range": [
+      -1.6016,
+      1.6016
+    ],
+    "azimuth": [
+      -4.3829,
+      4.3829
+    ]
+  },
   "orbit": "ascending",
   "track": "082",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2018/m_63_45_km_w_of_tari_papua_new_guinea_us2000dvwq/S1-COSEIS_SAR-A-R-082-tops-20180417_20180405-085512-00140E_00008S-PP-e6c0-v1_0_0/S1-COSEIS_SAR-A-R-082-tops-20180417_20180405-085512-00140E_00008S-PP-e6c0-v1_0_0.nc",

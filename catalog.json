@@ -10165,7 +10165,7 @@
           "event_id": "ci38457511",
           "name": "M 7.1 - Ridgecrest Earthquake Sequence",
           "relation": "foreshock",
-          "datasets": 3
+          "datasets": 2
         }
       ]
     },
@@ -10180,8 +10180,8 @@
         "lon": -117.599333
       },
       "bounds": {
-        "lon_min": -120.98458252100001,
-        "lon_max": -114.279024801,
+        "lon_min": -119.464860683,
+        "lon_max": -115.525968643,
         "lat_min": 33.843013341,
         "lat_max": 37.942182487000004
       },
@@ -10201,19 +10201,6 @@
           ]
         },
         {
-          "dataset_id": "m_71_ridgecrest_earthquake_sequence-A166",
-          "name": "Ascending Track 166",
-          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_71_ridgecrest_earthquake_sequence_ci38457511/S1-COSEIS_SAR-A-R-166-tops-20190717_20190705-014209-00118W_00035N-PP-002e-v1_0_0/S1-COSEIS_SAR-A-R-166-tops-20190717_20190705-014209-00118W_00035N-PP-002e-v1_0_0.nc",
-          "satellite": "Sentinel-1B_Sentinel-1B",
-          "track": "166",
-          "orbit_direction": "ascending",
-          "date_range": "20190717 - 20190705",
-          "description": "Ascending Track 166",
-          "contains_events": [
-            "ci38457511"
-          ]
-        },
-        {
           "dataset_id": "m_71_ridgecrest_earthquake_sequence-D071",
           "name": "Descending Track 071",
           "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_71_ridgecrest_earthquake_sequence_ci38457511/S1-COSEIS_SAR-D-R-071-tops-20190716_20190704-135200-00119W_00034N-PP-ef5b-v1_0_0/S1-COSEIS_SAR-D-R-071-tops-20190716_20190704-135200-00119W_00034N-PP-ef5b-v1_0_0.nc",
@@ -10222,20 +10209,6 @@
           "orbit_direction": "descending",
           "date_range": "20190716 - 20190704",
           "description": "Descending Track 071",
-          "contains_events": [
-            "ci38457511",
-            "ci38443183"
-          ]
-        },
-        {
-          "dataset_id": "m_71_ridgecrest_earthquake_sequence-D144",
-          "name": "Descending Track 144",
-          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_71_ridgecrest_earthquake_sequence_ci38457511/S1-COSEIS_SAR-D-R-144-tops-20190709_20190627-140013-00121W_00035N-PP-446a-v1_0_0/S1-COSEIS_SAR-D-R-144-tops-20190709_20190627-140013-00121W_00035N-PP-446a-v1_0_0.nc",
-          "satellite": "Sentinel-1A_Sentinel-1A",
-          "track": "144",
-          "orbit_direction": "descending",
-          "date_range": "20190709 - 20190627",
-          "description": "Descending Track 144",
           "contains_events": [
             "ci38457511",
             "ci38443183"
@@ -24306,5 +24279,5 @@
     }
   ],
   "total_events": 396,
-  "total_datasets": 1120
+  "total_datasets": 1118
 }

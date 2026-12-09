@@ -2,6 +2,21 @@
   "event_id": "us60004yps",
   "job_id": "m_68_96_km_sw_of_san_antonio_chile-A018",
   "event_title": "M 6.8 - 96 km SW of San Antonio, Chile",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0313,
+      0.0313
+    ],
+    "range": [
+      -0.2912,
+      0.2912
+    ],
+    "azimuth": [
+      -1.3115,
+      1.3115
+    ]
+  },
   "orbit": "ascending",
   "track": "018",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_68_96_km_sw_of_san_antonio_chile_us60004yps/S1-COSEIS_SAR-A-R-018-tops-20190805_20190724-232819-00073W_00035S-PP-6b20-v1_0_0/S1-COSEIS_SAR-A-R-018-tops-20190805_20190724-232819-00073W_00035S-PP-6b20-v1_0_0.nc",

@@ -2,6 +2,21 @@
   "event_id": "us7000bj6y",
   "job_id": "m_62_72_km_nne_of_portvila_vanuatu-A154",
   "event_title": "M 6.2 - 72 km NNE of Port-Vila, Vanuatu",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3003,
+      0.3003
+    ],
+    "range": [
+      -1.3104,
+      1.3104
+    ],
+    "azimuth": [
+      -4.1602,
+      4.1602
+    ]
+  },
   "orbit": "ascending",
   "track": "154",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_62_72_km_nne_of_portvila_vanuatu_us7000bj6y/S1-COSEIS_SAR-A-R-154-tops-20200914_20200902-072209-00165E_00018S-PP-001f-v1_0_0/S1-COSEIS_SAR-A-R-154-tops-20200914_20200902-072209-00165E_00018S-PP-001f-v1_0_0.nc",

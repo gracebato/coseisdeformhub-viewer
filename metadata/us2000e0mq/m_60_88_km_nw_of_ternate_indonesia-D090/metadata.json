@@ -2,6 +2,21 @@
   "event_id": "us2000e0mq",
   "job_id": "m_60_88_km_nw_of_ternate_indonesia-D090",
   "event_title": "M 6.0 - 88 km NW of Ternate, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.9105,
+      0.9105
+    ],
+    "range": [
+      -1.1648,
+      1.1648
+    ],
+    "azimuth": [
+      -2.412,
+      2.412
+    ]
+  },
   "orbit": "descending",
   "track": "090",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2018/m_60_88_km_nw_of_ternate_indonesia_us2000e0mq/S1-COSEIS_SAR-D-R-090-tops-20180417_20180405-211723-00125E_00000N-PP-799b-v1_0_0/S1-COSEIS_SAR-D-R-090-tops-20180417_20180405-211723-00125E_00000N-PP-799b-v1_0_0.nc",

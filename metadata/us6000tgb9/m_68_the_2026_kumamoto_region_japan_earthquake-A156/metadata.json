@@ -2,14 +2,29 @@
   "event_id": "us6000tgb9",
   "job_id": "m_68_the_2026_kumamoto_region_japan_earthquake-A156",
   "event_title": "M 6.8 - The 2026 Kumamoto Region, Japan Earthquake",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1749,
+      0.1749
+    ],
+    "range": [
+      -0.6552,
+      0.6552
+    ],
+    "azimuth": [
+      -1.9723,
+      1.9723
+    ]
+  },
   "orbit": "ascending",
   "track": "156",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_68_the_2026_kumamoto_region_japan_earthquake_us6000tgb9/S1-COSEIS_SAR-A-R-156-tops-20260803_20260722-091332-00130E_00032N-PP-6a3b-v1_0_0/S1-COSEIS_SAR-A-R-156-tops-20260803_20260722-091332-00130E_00032N-PP-6a3b-v1_0_0.nc",
   "stats": {
-    "min": -0.5003930330276489,
-    "max": 0.11384129524230957,
-    "mean": -0.0854330537078308,
-    "std": 0.07901489751361611
+    "min": -0.2857401371002197,
+    "max": 0.10231345891952515,
+    "mean": -0.043081168085336685,
+    "std": 0.0477374829351902
   },
   "bounds": {
     "lon_min": 130.207639855,

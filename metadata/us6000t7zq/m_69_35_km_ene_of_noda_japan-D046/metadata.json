@@ -2,14 +2,29 @@
   "event_id": "us6000t7zq",
   "job_id": "m_69_35_km_ene_of_noda_japan-D046",
   "event_title": "M 6.9 - 35 km ENE of Noda, Japan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3365,
+      0.3365
+    ],
+    "range": [
+      -1.1284,
+      1.1284
+    ],
+    "azimuth": [
+      -3.0663,
+      3.0663
+    ]
+  },
   "orbit": "descending",
   "track": "046",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_69_35_km_ene_of_noda_japan_us6000t7zq/S1-COSEIS_SAR-D-R-046-tops-20260626_20260619-204139-00139E_00039N-PP-8647-v1_0_0/S1-COSEIS_SAR-D-R-046-tops-20260626_20260619-204139-00139E_00039N-PP-8647-v1_0_0.nc",
   "stats": {
-    "min": -0.6331681609153748,
-    "max": 0.8744617104530334,
-    "mean": 0.06266410137221824,
-    "std": 0.25596826449718907
+    "min": -0.3983689844608307,
+    "max": 0.3824652433395386,
+    "mean": -0.03769519180059433,
+    "std": 0.15248490869998932
   },
   "bounds": {
     "lon_min": 138.885695153,

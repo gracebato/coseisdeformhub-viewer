@@ -2,6 +2,21 @@
   "event_id": "us200066x9",
   "job_id": "m_64_92_km_e_of_kyzyleshme_kyrgyzstan-D107",
   "event_title": "M 6.4 - 92 km E of Kyzyl-Eshme, Kyrgyzstan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0427,
+      0.0427
+    ],
+    "range": [
+      -0.728,
+      0.728
+    ],
+    "azimuth": [
+      -3.0675,
+      3.0675
+    ]
+  },
   "orbit": "descending",
   "track": "107",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2016/m_64_92_km_e_of_kyzyleshme_kyrgyzstan_us200066x9/S1-COSEIS_SAR-D-R-107-tops-20160710_20160616-010532-00073E_00038N-PP-0e5b-v1_0_0/S1-COSEIS_SAR-D-R-107-tops-20160710_20160616-010532-00073E_00038N-PP-0e5b-v1_0_0.nc",

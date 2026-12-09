@@ -2,6 +2,21 @@
   "event_id": "us10006g7d",
   "job_id": "m_62_5_km_wnw_of_accumoli_italy-D022",
   "event_title": "M 6.2 - 5 km WNW of Accumoli, Italy",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -1.6011,
+      1.6011
+    ],
+    "range": [
+      -3.7127,
+      3.7127
+    ],
+    "azimuth": [
+      -1.7517,
+      1.7517
+    ]
+  },
   "orbit": "descending",
   "track": "022",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2016/m_62_5_km_wnw_of_accumoli_italy_us10006g7d/S1-COSEIS_SAR-D-R-022-tops-20160827_20160821-051048-00012E_00042N-PP-7089-v1_0_0/S1-COSEIS_SAR-D-R-022-tops-20160827_20160821-051048-00012E_00042N-PP-7089-v1_0_0.nc",

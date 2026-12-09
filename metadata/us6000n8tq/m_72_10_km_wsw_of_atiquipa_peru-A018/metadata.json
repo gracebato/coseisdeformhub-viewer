@@ -2,6 +2,21 @@
   "event_id": "us6000n8tq",
   "job_id": "m_72_10_km_wsw_of_atiquipa_peru-A018",
   "event_title": "M 7.2 - 10 km WSW of Atiquipa, Peru",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.5925,
+      0.5925
+    ],
+    "range": [
+      -0.1456,
+      0.1456
+    ],
+    "azimuth": [
+      -0.8758,
+      0.8758
+    ]
+  },
   "orbit": "ascending",
   "track": "018",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2024/m_72_10_km_wsw_of_atiquipa_peru_us6000n8tq/S1-COSEIS_SAR-A-R-018-tops-20240709_20240615-233315-00077W_00019S-PP-d5e3-v1_0_0/S1-COSEIS_SAR-A-R-018-tops-20240709_20240615-233315-00077W_00019S-PP-d5e3-v1_0_0.nc",

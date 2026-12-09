@@ -2,6 +2,21 @@
   "event_id": "us1000hib5",
   "job_id": "m_61_85_km_sw_of_acajutla_el_salvador-D026",
   "event_title": "M 6.1 - 85 km SW of Acajutla, El Salvador",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0394,
+      0.0394
+    ],
+    "range": [
+      -2.1476,
+      2.1476
+    ],
+    "azimuth": [
+      -8.333,
+      8.333
+    ]
+  },
   "orbit": "descending",
   "track": "026",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2018/m_61_85_km_sw_of_acajutla_el_salvador_us1000hib5/S1-COSEIS_SAR-D-R-026-tops-20181109_20181028-115400-00092W_00012N-PP-b326-v1_0_0/S1-COSEIS_SAR-D-R-026-tops-20181109_20181028-115400-00092W_00012N-PP-b326-v1_0_0.nc",

@@ -2,6 +2,21 @@
   "event_id": "us7000ipe4",
   "job_id": "m_62_near_the_coast_of_biobio_chile-A164",
   "event_title": "M 6.2 - Near the coast of Bio-Bio, Chile",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0791,
+      0.0791
+    ],
+    "range": [
+      -0.9464,
+      0.9464
+    ],
+    "azimuth": [
+      -2.8393,
+      2.8393
+    ]
+  },
   "orbit": "ascending",
   "track": "164",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2022/m_62_near_the_coast_of_biobio_chile_us7000ipe4/S1-COSEIS_SAR-A-R-164-tops-20221115_20221103-234354-00075W_00039S-PP-1a30-v1_0_0/S1-COSEIS_SAR-A-R-164-tops-20221115_20221103-234354-00075W_00039S-PP-1a30-v1_0_0.nc",

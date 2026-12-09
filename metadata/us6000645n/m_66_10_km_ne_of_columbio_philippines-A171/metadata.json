@@ -2,6 +2,21 @@
   "event_id": "us6000645n",
   "job_id": "m_66_10_km_ne_of_columbio_philippines-A171",
   "event_title": "M 6.6 - 10 km NE of Columbio, Philippines",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2722,
+      0.2722
+    ],
+    "range": [
+      -0.9828,
+      0.9828
+    ],
+    "azimuth": [
+      -2.8505,
+      2.8505
+    ]
+  },
   "orbit": "ascending",
   "track": "171",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_66_10_km_ne_of_columbio_philippines_us6000645n/S1-COSEIS_SAR-A-R-171-tops-20191102_20191021-094744-00125E_00005N-PP-db03-v1_0_0/S1-COSEIS_SAR-A-R-171-tops-20191102_20191021-094744-00125E_00005N-PP-db03-v1_0_0.nc",

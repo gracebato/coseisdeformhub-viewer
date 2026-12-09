@@ -2,6 +2,21 @@
   "event_id": "us200063cy",
   "job_id": "m_61_nicaragua-D055",
   "event_title": "M 6.1 - Nicaragua",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0904,
+      0.0904
+    ],
+    "range": [
+      -1.7108,
+      1.7108
+    ],
+    "azimuth": [
+      -5.4827,
+      5.4827
+    ]
+  },
   "orbit": "descending",
   "track": "055",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2016/m_61_nicaragua_us200063cy/S1-COSEIS_SAR-D-R-055-tops-20160612_20160519-113808-00089W_00011N-PP-8594-v1_0_0/S1-COSEIS_SAR-D-R-055-tops-20160612_20160519-113808-00089W_00011N-PP-8594-v1_0_0.nc",

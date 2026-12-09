@@ -2,6 +2,21 @@
   "event_id": "us700034zz",
   "job_id": "m_60_94_km_wsw_of_kandrian_papua_new_guinea-D162",
   "event_title": "M 6.0 - 94 km WSW of Kandrian, Papua New Guinea",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.276,
+      0.276
+    ],
+    "range": [
+      -1.274,
+      1.274
+    ],
+    "azimuth": [
+      -3.2877,
+      3.2877
+    ]
+  },
   "orbit": "descending",
   "track": "162",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_60_94_km_wsw_of_kandrian_papua_new_guinea_us700034zz/S1-COSEIS_SAR-D-R-162-tops-20190417_20190405-194922-00146E_00009S-PP-11c7-v1_0_0/S1-COSEIS_SAR-D-R-162-tops-20190417_20190405-194922-00146E_00009S-PP-11c7-v1_0_0.nc",

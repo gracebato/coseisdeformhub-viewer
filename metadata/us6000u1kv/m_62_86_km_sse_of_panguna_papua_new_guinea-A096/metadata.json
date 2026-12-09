@@ -2,14 +2,29 @@
   "event_id": "us6000u1kv",
   "job_id": "m_62_86_km_sse_of_panguna_papua_new_guinea-A096",
   "event_title": "M 6.2 - 86 km SSE of Panguna, Papua New Guinea",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.4381,
+      0.4381
+    ],
+    "range": [
+      -1.092,
+      1.092
+    ],
+    "azimuth": [
+      -2.6296,
+      2.6296
+    ]
+  },
   "orbit": "ascending",
   "track": "096",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_62_86_km_sse_of_panguna_papua_new_guinea_us6000u1kv/S1-COSEIS_SAR-A-R-096-tops-20261022_20261010-075639-00155E_00009S-PP-2fd0-v1_0_0/S1-COSEIS_SAR-A-R-096-tops-20261022_20261010-075639-00155E_00009S-PP-2fd0-v1_0_0.nc",
   "stats": {
-    "min": -0.5358443856239319,
-    "max": 0.24625162780284882,
-    "mean": -0.12442816864063758,
-    "std": 0.15294650228472673
+    "min": -0.48580023646354675,
+    "max": 0.112653449177742,
+    "mean": -0.23514334857463837,
+    "std": 0.1809484213590622
   },
   "bounds": {
     "lon_min": 155.004584137,

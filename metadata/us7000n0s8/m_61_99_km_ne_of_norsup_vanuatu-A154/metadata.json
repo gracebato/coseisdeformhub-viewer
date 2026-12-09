@@ -2,6 +2,21 @@
   "event_id": "us7000n0s8",
   "job_id": "m_61_99_km_ne_of_norsup_vanuatu-A154",
   "event_title": "M 6.1 - 99 km NE of Norsup, Vanuatu",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -1.266,
+      1.266
+    ],
+    "range": [
+      -1.1648,
+      1.1648
+    ],
+    "azimuth": [
+      -2.6276,
+      2.6276
+    ]
+  },
   "orbit": "ascending",
   "track": "154",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2024/m_61_99_km_ne_of_norsup_vanuatu_us7000n0s8/S1-COSEIS_SAR-A-R-154-tops-20240731_20240719-072231-00165E_00018S-PP-4b32-v1_0_0/S1-COSEIS_SAR-A-R-154-tops-20240731_20240719-072231-00165E_00018S-PP-4b32-v1_0_0.nc",

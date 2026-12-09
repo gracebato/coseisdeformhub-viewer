@@ -2,14 +2,29 @@
   "event_id": "us6000nith",
   "job_id": "m_71_2024_hyuganada_sea_japan_earthquake-D163",
   "event_title": "M 7.1 - 2024 Hyuganada Sea, Japan Earthquake",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2959,
+      0.2959
+    ],
+    "range": [
+      -0.5824,
+      0.5824
+    ],
+    "azimuth": [
+      -1.9723,
+      1.9723
+    ]
+  },
   "orbit": "descending",
   "track": "163",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2024/m_71_2024_hyuganada_sea_japan_earthquake_us6000nith/S1-COSEIS_SAR-D-R-163-tops-20240812_20240731-211752-00129E_00030N-PP-1f77-v1_0_0/S1-COSEIS_SAR-D-R-163-tops-20240812_20240731-211752-00129E_00030N-PP-1f77-v1_0_0.nc",
   "stats": {
-    "min": 0.11288455128669739,
-    "max": 0.4417094886302948,
-    "mean": 0.23358166217803955,
-    "std": 0.03039051964879036
+    "min": 0.024323441088199615,
+    "max": 0.45385223627090454,
+    "mean": 0.24499674141407013,
+    "std": 0.031264811754226685
   },
   "bounds": {
     "lon_min": 129.011806365,
