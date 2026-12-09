@@ -9,7 +9,7 @@
 cd "$(dirname "$0")"
 
 PYTHON=${DEFORMHUB_PYTHON:-python}
-LOG=data/pngs/_run_full.log
+LOG=${DEFORMHUB_LOG:-data/pngs/_run_full.log}
 mkdir -p data/pngs
 
 while true; do

@@ -34,8 +34,8 @@ HERE = Path(__file__).parent
 DEFAULT_CATALOG = HERE.parent / 'catalog.json'  # the viewer's own catalog
 CACHE_DIR = HERE / 'data' / 'cache'
 OUTPUT_DIR = HERE / 'data' / 'pngs'
-LOG_PATH = OUTPUT_DIR / '_generation_log.jsonl'
-WATERMASK_TMP_DIR = CACHE_DIR / '_watermask_tmp'
+LOG_PATH = OUTPUT_DIR / '_generation_log.jsonl'  # per-shard name when --shard is used
+WATERMASK_TMP_DIR = CACHE_DIR / f'_watermask_tmp_{os.getpid()}'  # per process: parallel shards
 EXCLUDED_JOBS_PATH = HERE / 'excluded_jobs.json'
 
 # Bump when the rendering changes so already-generated jobs get redone.
@@ -127,9 +127,9 @@ def already_done(job_dir):
         return False
 
 
-def log_result(record):
-    LOG_PATH.parent.mkdir(parents=True, exist_ok=True)
-    with open(LOG_PATH, 'a') as f:
+def log_result(record, log_path=LOG_PATH):
+    log_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(log_path, 'a') as f:
         f.write(json.dumps(record) + '\n')
 
 
@@ -444,6 +444,9 @@ def main():
     parser.add_argument('--limit', type=int, default=None, help='Process at most N jobs')
     parser.add_argument('--start', type=int, default=0, help='Skip the first N jobs')
     parser.add_argument('--only-job-id', default=None, help='Process only this job_id')
+    parser.add_argument('--shard', default=None, metavar='I/N',
+                        help='Process only every Nth job starting at I (0-based), e.g. 0/6 ... 5/6, '
+                             'to split a run across N parallel processes')
     parser.add_argument('--event-id', action='append', default=None,
                         help='Process only jobs of this event_id (repeatable)')
     parser.add_argument('--keep-nc', action='store_true', help='Do not delete downloaded .nc files')
@@ -468,6 +471,15 @@ def main():
             skipped = before - len(jobs)
             if skipped:
                 print(f"Skipping {skipped} permanently-excluded job(s) (see {EXCLUDED_JOBS_PATH.name})")
+
+    log_path = LOG_PATH
+    if args.shard:
+        i, n = (int(x) for x in args.shard.split('/'))
+        if not 0 <= i < n:
+            parser.error('--shard must be I/N with 0 <= I < N')
+        jobs = jobs[i::n]
+        log_path = OUTPUT_DIR / f'_generation_log_shard{i}of{n}.jsonl'
+        print(f"Shard {i}/{n}: {len(jobs)} jobs")
 
     jobs = jobs[args.start:]
     if args.limit:
@@ -510,7 +522,7 @@ def main():
             record['status'] = 'error'
             record['error'] = err
             print(f"  FAILED in {elapsed:.1f}s: {err}")
-        log_result(record)
+        log_result(record, log_path)
 
     print(f"\nDone: {done} ok, {skipped} skipped, {failed} failed, total {total}")
 

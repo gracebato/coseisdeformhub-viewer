@@ -45,13 +45,21 @@ DEFORMHUB_PYTHON="$(pixi run which python)" nohup ./watchdog.sh > /dev/null 2>&1
 tail -f data/pngs/_run_full.log
 ```
 
-Useful options: `--event-id ID` (repeatable), `--only-job-id DATASET_ID`,
+Or split it across N parallel processes (each takes every Nth dataset and has
+its own logs, `data/pngs/_run_shard<I>of<N>.log`); size N to the machine's RAM:
+
+```bash
+DEFORMHUB_PYTHON="$(pixi run which python)" ./run_parallel.sh 6
+tail -f data/pngs/_run_shard*of6.log
+```
+
+Useful options: `--event-id ID` (repeatable), `--shard I/N`, `--only-job-id DATASET_ID`,
 `--start N` / `--limit N`, `--catalog PATH`.
 
 Afterwards:
-- `grep -c "not found locally" data/pngs/_run_full.log` should be 0 when
+- `grep -c "not found locally" data/pngs/_run_*.log` should be 0 when
   `DEFORMHUB_NC_ROOT` is set.
-- Failures: `grep '"status": "error"' data/pngs/_generation_log.jsonl`; run the
+- Failures: `grep '"status": "error"' data/pngs/_generation_log*.jsonl`; run the
   generator again to retry them.
 
 ## Upload
