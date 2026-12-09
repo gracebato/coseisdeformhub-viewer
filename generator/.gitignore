@@ -1,0 +1,4 @@
+# Generated PNGs, downloaded .nc files, run logs (the logs contain local paths)
+data/
+# pixi environment
+.pixi/

@@ -1,0 +1,5 @@
+{
+  "m_69_18_km_ssw_of_leilani_estates_hawaii-A051": "Near-zero connectedComponents coverage (~0.003% of pixels) in the source NetCDF; wrapped/wrapped_overlay PNGs render essentially blank (wrapped_overlay 100% transparent). Confirmed reproducible on a fresh download -- a source data/coherence issue, not a generation bug. Removed from catalog.json, S3, and the STAC catalog on 2026-08-25.",
+  "m_71_ridgecrest_earthquake_sequence-A166": "Hidden from the viewer at user request (2026-12-08); .nc stays on aria-share.",
+  "m_71_ridgecrest_earthquake_sequence-D144": "Hidden from the viewer at user request (2026-12-08); .nc stays on aria-share."
+}
