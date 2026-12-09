@@ -73,6 +73,22 @@ pixi run python sync_to_s3.py --bucket <bucket> --profile <profile>
 
 Log files (`_*`) are never uploaded; they contain local paths.
 
+Files are uploaded with `Cache-Control: max-age=3600`, so browsers pick up
+regenerated PNGs within an hour. To make everyone see them right away, bump
+`imageVersion` in `../assets/coseisdeformhub_viewer.html` in the same PR that
+updates `../metadata/`; it changes every PNG URL (`?v=<n>`), so no cached copy
+is reused.
+
+Files uploaded before the cache-control flag was added have no such header. To
+set it on them once without re-uploading:
+
+```bash
+aws s3 cp s3://<bucket>/COSEIS-ONE_STOP_SHOP/deformhub-viewer/pngs/ \
+  s3://<bucket>/COSEIS-ONE_STOP_SHOP/deformhub-viewer/pngs/ --recursive \
+  --metadata-directive REPLACE --cache-control max-age=3600 \
+  --exclude '*' --include '*.png' --content-type image/png --profile <profile>
+```
+
 ## Conventions baked into the PNGs
 
 - **LOS displacement and range offsets:** positive = ground motion toward the

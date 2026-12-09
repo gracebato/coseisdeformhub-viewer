@@ -51,6 +51,8 @@ def main():
         '--exclude', '_*',  # internal log files: _generation_log.jsonl, _run_full.log, etc.
         '--exclude', '.DS_Store',
         '--exclude', '*/.DS_Store',
+        # Browsers re-check within an hour, so regenerated PNGs show up without a hard refresh.
+        '--cache-control', 'max-age=3600',
     ]
     if args.profile:
         sync_cmd += ['--profile', args.profile]
