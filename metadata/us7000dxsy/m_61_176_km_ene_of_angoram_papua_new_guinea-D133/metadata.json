@@ -2,6 +2,21 @@
   "event_id": "us7000dxsy",
   "job_id": "m_61_176_km_ene_of_angoram_papua_new_guinea-D133",
   "event_title": "M 6.1 - 176 km ENE of Angoram, Papua New Guinea",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.7681,
+      0.7681
+    ],
+    "range": [
+      -9.4274,
+      9.4274
+    ],
+    "azimuth": [
+      -42.7457,
+      42.7457
+    ]
+  },
   "orbit": "descending",
   "track": "133",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2021/m_61_176_km_ene_of_angoram_papua_new_guinea_us7000dxsy/S1-COSEIS_SAR-D-R-133-tops-20210428_20210416-200516-00143E_00005S-PP-5f21-v1_0_0/S1-COSEIS_SAR-D-R-133-tops-20210428_20210416-200516-00143E_00005S-PP-5f21-v1_0_0.nc",

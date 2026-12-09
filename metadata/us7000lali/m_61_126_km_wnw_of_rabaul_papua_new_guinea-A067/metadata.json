@@ -2,6 +2,21 @@
   "event_id": "us7000lali",
   "job_id": "m_61_126_km_wnw_of_rabaul_papua_new_guinea-A067",
   "event_title": "M 6.1 - 126 km WNW of Rabaul, Papua New Guinea",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -1.6247,
+      1.6247
+    ],
+    "range": [
+      -1.1284,
+      1.1284
+    ],
+    "azimuth": [
+      -2.8496,
+      2.8496
+    ]
+  },
   "orbit": "ascending",
   "track": "067",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2023/m_61_126_km_wnw_of_rabaul_papua_new_guinea_us7000lali/S1-COSEIS_SAR-A-R-067-tops-20231116_20231104-081530-00150E_00005S-PP-7735-v1_0_0/S1-COSEIS_SAR-A-R-067-tops-20231116_20231104-081530-00150E_00005S-PP-7735-v1_0_0.nc",

@@ -2,6 +2,21 @@
   "event_id": "us1000876f",
   "job_id": "m_63_31_km_nw_of_kandrian_papua_new_guinea-A038",
   "event_title": "M 6.3 - 31 km NW of Kandrian, Papua New Guinea",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.88,
+      0.88
+    ],
+    "range": [
+      -1.274,
+      1.274
+    ],
+    "azimuth": [
+      -2.6301,
+      2.6301
+    ]
+  },
   "orbit": "ascending",
   "track": "038",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2017/m_63_31_km_nw_of_kandrian_papua_new_guinea_us1000876f/S1-COSEIS_SAR-A-R-038-tops-20170314_20170302-083021-00147E_00008S-PP-c067-v1_0_0/S1-COSEIS_SAR-A-R-038-tops-20170314_20170302-083021-00147E_00008S-PP-c067-v1_0_0.nc",

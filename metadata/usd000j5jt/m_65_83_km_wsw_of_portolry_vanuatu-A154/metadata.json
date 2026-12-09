@@ -2,6 +2,21 @@
   "event_id": "usd000j5jt",
   "job_id": "m_65_83_km_wsw_of_portolry_vanuatu-A154",
   "event_title": "M 6.5 - 83 km WSW of Port-Olry, Vanuatu",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -2.1167,
+      2.1167
+    ],
+    "range": [
+      -1.3832,
+      1.3832
+    ],
+    "azimuth": [
+      -3.0661,
+      3.0661
+    ]
+  },
   "orbit": "ascending",
   "track": "154",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2023/m_65_83_km_wsw_of_portolry_vanuatu_usd000j5jt/S1-COSEIS_SAR-A-R-154-tops-20230303_20230219-072241-00165E_00016S-PP-2e35-v1_0_0/S1-COSEIS_SAR-A-R-154-tops-20230303_20230219-072241-00165E_00016S-PP-2e35-v1_0_0.nc",

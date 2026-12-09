@@ -2,6 +2,21 @@
   "event_id": "us6000nps8",
   "job_id": "m_62_59_km_nne_of_angoram_papua_new_guinea-D133",
   "event_title": "M 6.2 - 59 km NNE of Angoram, Papua New Guinea",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -2.2114,
+      2.2114
+    ],
+    "range": [
+      -8.8815,
+      8.8815
+    ],
+    "azimuth": [
+      -38.3615,
+      38.3615
+    ]
+  },
   "orbit": "descending",
   "track": "133",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2024/m_62_59_km_nne_of_angoram_papua_new_guinea_us6000nps8/S1-COSEIS_SAR-D-R-133-tops-20240915_20240903-200531-00143E_00005S-PP-d41c-v1_0_0/S1-COSEIS_SAR-D-R-133-tops-20240915_20240903-200531-00143E_00005S-PP-d41c-v1_0_0.nc",

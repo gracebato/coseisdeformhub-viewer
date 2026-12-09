@@ -2,14 +2,29 @@
   "event_id": "us7000rkjm",
   "job_id": "m_60_2025_taitung_taiwan_earthquake-A069",
   "event_title": "M 6.0 - 2025 Taitung, Taiwan Earthquake",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3301,
+      0.3301
+    ],
+    "range": [
+      -1.638,
+      1.638
+    ],
+    "azimuth": [
+      -2.1924,
+      2.1924
+    ]
+  },
   "orbit": "ascending",
   "track": "069",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_60_2025_taitung_taiwan_earthquake_us7000rkjm/S1-COSEIS_SAR-A-R-069-tops-20260104_20251211-100116-00120E_00021N-PP-f679-v1_0_0/S1-COSEIS_SAR-A-R-069-tops-20260104_20251211-100116-00120E_00021N-PP-f679-v1_0_0.nc",
   "stats": {
-    "min": -0.2258271425962448,
-    "max": 0.4545174241065979,
-    "mean": 0.15025501948480402,
-    "std": 0.10286418699130219
+    "min": -0.014838103204965591,
+    "max": 0.39200496673583984,
+    "mean": 0.1785915195941925,
+    "std": 0.07365576922893524
   },
   "bounds": {
     "lon_min": 119.744861707,

@@ -2,14 +2,29 @@
   "event_id": "us1000bjnz",
   "job_id": "m_61_55_km_nne_of_kerman_iran-D166",
   "event_title": "M 6.1 - 55 km NNE of Kerman, Iran",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0336,
+      0.0336
+    ],
+    "range": [
+      -0.1456,
+      0.1456
+    ],
+    "azimuth": [
+      -0.6573,
+      0.6573
+    ]
+  },
   "orbit": "descending",
   "track": "166",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2017/m_61_55_km_nne_of_kerman_iran_us1000bjnz/S1-COSEIS_SAR-D-R-166-tops-20171206_20171130-021314-00055E_00030N-PP-314f-v1_0_0/S1-COSEIS_SAR-D-R-166-tops-20171206_20171130-021314-00055E_00030N-PP-314f-v1_0_0.nc",
   "stats": {
     "min": -0.12475895881652832,
-    "max": 0.18458811938762665,
-    "mean": -0.01848698546417766,
-    "std": 0.009535210735082462
+    "max": 0.1843571662902832,
+    "mean": -0.018488729372620583,
+    "std": 0.009521983563899994
   },
   "bounds": {
     "lon_min": 54.924484072999995,

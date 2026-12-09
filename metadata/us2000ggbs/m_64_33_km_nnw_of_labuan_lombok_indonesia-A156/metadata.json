@@ -2,6 +2,21 @@
   "event_id": "us2000ggbs",
   "job_id": "m_64_33_km_nnw_of_labuan_lombok_indonesia-A156",
   "event_title": "M 6.4 - 33 km NNW of Labuan Lombok, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.7195,
+      0.7195
+    ],
+    "range": [
+      -0.7644,
+      0.7644
+    ],
+    "azimuth": [
+      -2.1911,
+      2.1911
+    ]
+  },
   "orbit": "ascending",
   "track": "156",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2018/m_64_33_km_nnw_of_labuan_lombok_indonesia_us2000ggbs/S1-COSEIS_SAR-A-R-156-tops-20180802_20180727-104104-00114E_00010S-PP-93ed-v1_0_0/S1-COSEIS_SAR-A-R-156-tops-20180802_20180727-104104-00114E_00010S-PP-93ed-v1_0_0.nc",

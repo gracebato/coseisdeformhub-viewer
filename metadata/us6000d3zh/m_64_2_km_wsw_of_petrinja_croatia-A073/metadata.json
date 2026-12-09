@@ -2,6 +2,21 @@
   "event_id": "us6000d3zh",
   "job_id": "m_64_2_km_wsw_of_petrinja_croatia-A073",
   "event_title": "M 6.4 - 2 km WSW of Petrinja, Croatia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1011,
+      0.1011
+    ],
+    "range": [
+      -0.5824,
+      0.5824
+    ],
+    "azimuth": [
+      -2.6276,
+      2.6276
+    ]
+  },
   "orbit": "ascending",
   "track": "073",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_64_2_km_wsw_of_petrinja_croatia_us6000d3zh/S1-COSEIS_SAR-A-R-073-tops-20201231_20201225-164142-00016E_00045N-PP-da9d-v1_0_0/S1-COSEIS_SAR-A-R-073-tops-20201231_20201225-164142-00016E_00045N-PP-da9d-v1_0_0.nc",

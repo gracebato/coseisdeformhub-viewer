@@ -2,6 +2,21 @@
   "event_id": "us2000h8ty",
   "job_id": "m_66_27_km_ese_of_chitose_japan-D046",
   "event_title": "M 6.6 - 27 km ESE of Chitose, Japan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.4516,
+      0.4516
+    ],
+    "range": [
+      -1.3832,
+      1.3832
+    ],
+    "azimuth": [
+      -3.7228,
+      3.7228
+    ]
+  },
   "orbit": "descending",
   "track": "046",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2018/m_66_27_km_ese_of_chitose_japan_us2000h8ty/S1-COSEIS_SAR-D-R-046-tops-20180905_20180824-204137-00139E_00041N-PP-8535-v1_0_0/S1-COSEIS_SAR-D-R-046-tops-20180905_20180824-204137-00139E_00041N-PP-8535-v1_0_0.nc",

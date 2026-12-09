@@ -2,6 +2,21 @@
   "event_id": "us70006wuf",
   "job_id": "m_64_chukotskiy_avtonomnyy_okrug_russia-A154",
   "event_title": "M 6.4 - Chukotskiy Avtonomnyy Okrug, Russia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0844,
+      0.0844
+    ],
+    "range": [
+      -4.4771,
+      4.4771
+    ],
+    "azimuth": [
+      -10.7158,
+      10.7158
+    ]
+  },
   "orbit": "ascending",
   "track": "154",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_64_chukotskiy_avtonomnyy_okrug_russia_us70006wuf/S1-COSEIS_SAR-A-R-154-tops-20200118_20200106-060510-00170E_00061N-PP-111c-v1_0_0/S1-COSEIS_SAR-A-R-154-tops-20200118_20200106-060510-00170E_00061N-PP-111c-v1_0_0.nc",

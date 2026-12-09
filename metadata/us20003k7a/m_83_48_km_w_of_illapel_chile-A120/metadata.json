@@ -2,14 +2,29 @@
   "event_id": "us20003k7a",
   "job_id": "m_83_48_km_w_of_illapel_chile-A120",
   "event_title": "M 8.3 - 48 km W of Illapel, Chile",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.316,
+      0.316
+    ],
+    "range": [
+      -0.4368,
+      0.4368
+    ],
+    "azimuth": [
+      -2.6238,
+      2.6238
+    ]
+  },
   "orbit": "ascending",
   "track": "120",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2015/m_83_48_km_w_of_illapel_chile_us20003k7a/S1-COSEIS_SAR-A-R-120-tops-20150926_20150902-232028-00072W_00033S-PP-ecb3-v1_0_0/S1-COSEIS_SAR-A-R-120-tops-20150926_20150902-232028-00072W_00033S-PP-ecb3-v1_0_0.nc",
   "stats": {
-    "min": -0.040423065423965454,
-    "max": 0.4107651114463806,
-    "mean": 0.17489732801914215,
-    "std": 0.06460783630609512
+    "min": -0.08802658319473267,
+    "max": 0.3975982069969177,
+    "mean": 0.16049912571907043,
+    "std": 0.06468711793422699
   },
   "bounds": {
     "lon_min": -71.857460997,

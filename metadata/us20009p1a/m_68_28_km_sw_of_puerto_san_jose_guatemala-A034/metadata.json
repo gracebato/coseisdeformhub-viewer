@@ -2,6 +2,21 @@
   "event_id": "us20009p1a",
   "job_id": "m_68_28_km_sw_of_puerto_san_jose_guatemala-A034",
   "event_title": "M 6.8 - 28 km SW of Puerto San Jos\u00e9, Guatemala",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.9747,
+      0.9747
+    ],
+    "range": [
+      -6.8795,
+      6.8795
+    ],
+    "azimuth": [
+      -21.9282,
+      21.9282
+    ]
+  },
   "orbit": "ascending",
   "track": "034",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2017/m_68_28_km_sw_of_puerto_san_jose_guatemala_us20009p1a/S1-COSEIS_SAR-A-R-034-tops-20170630_20170618-002206-00094W_00011N-PP-8b56-v1_0_0/S1-COSEIS_SAR-A-R-034-tops-20170630_20170618-002206-00094W_00011N-PP-8b56-v1_0_0.nc",

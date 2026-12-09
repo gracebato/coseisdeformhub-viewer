@@ -2,6 +2,21 @@
   "event_id": "us6000q41n",
   "job_id": "m_69_184_km_ese_of_kimbe_papua_new_guinea-D016",
   "event_title": "M 6.9 - 184 km ESE of Kimbe, Papua New Guinea",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -2.1382,
+      2.1382
+    ],
+    "range": [
+      -1.092,
+      1.092
+    ],
+    "azimuth": [
+      -2.6304,
+      2.6304
+    ]
+  },
   "orbit": "descending",
   "track": "016",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_69_184_km_ese_of_kimbe_papua_new_guinea_us6000q41n/S1-COSEIS_SAR-D-R-016-tops-20250411_20250330-193259-00150E_00008S-PP-24c8-v1_0_0/S1-COSEIS_SAR-D-R-016-tops-20250411_20250330-193259-00150E_00008S-PP-24c8-v1_0_0.nc",

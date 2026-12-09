@@ -2,6 +2,21 @@
   "event_id": "us10002n4w",
   "job_id": "m_64_57_km_wnw_of_zangguy_china-A056",
   "event_title": "M 6.4 - 57 km WNW of Zangguy, China",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.5154,
+      0.5154
+    ],
+    "range": [
+      -1.4924,
+      1.4924
+    ],
+    "azimuth": [
+      -5.7005,
+      5.7005
+    ]
+  },
   "orbit": "ascending",
   "track": "056",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2015/m_64_57_km_wnw_of_zangguy_china_us10002n4w/S1-COSEIS_SAR-A-R-056-tops-20150724_20150630-124056-00078E_00035N-PP-dcb5-v1_0_0/S1-COSEIS_SAR-A-R-056-tops-20150724_20150630-124056-00078E_00035N-PP-dcb5-v1_0_0.nc",

@@ -2,6 +2,21 @@
   "event_id": "us7000g9nb",
   "job_id": "m_61_near_the_coast_of_nicaragua-D055",
   "event_title": "M 6.1 - near the coast of Nicaragua",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0452,
+      0.0452
+    ],
+    "range": [
+      -0.91,
+      0.91
+    ],
+    "azimuth": [
+      -3.7281,
+      3.7281
+    ]
+  },
   "orbit": "descending",
   "track": "055",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2022/m_61_near_the_coast_of_nicaragua_us7000g9nb/S1-COSEIS_SAR-D-R-055-tops-20220112_20211231-113904-00089W_00011N-PP-c621-v1_0_0/S1-COSEIS_SAR-D-R-055-tops-20220112_20211231-113904-00089W_00011N-PP-c621-v1_0_0.nc",

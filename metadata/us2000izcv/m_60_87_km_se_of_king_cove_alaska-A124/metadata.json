@@ -2,14 +2,29 @@
   "event_id": "us2000izcv",
   "job_id": "m_60_87_km_se_of_king_cove_alaska-A124",
   "event_title": "M 6.0 - 87 km SE of King Cove, Alaska",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1285,
+      0.1285
+    ],
+    "range": [
+      -14.7782,
+      14.7782
+    ],
+    "azimuth": [
+      -59.0766,
+      59.0766
+    ]
+  },
   "orbit": "ascending",
   "track": "124",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2018/m_60_87_km_se_of_king_cove_alaska_us2000izcv/S1-COSEIS_SAR-A-R-124-tops-20190103_20181222-043959-00166W_00054N-PP-f2ba-v1_0_0/S1-COSEIS_SAR-A-R-124-tops-20190103_20181222-043959-00166W_00054N-PP-f2ba-v1_0_0.nc",
   "stats": {
-    "min": -0.4941098093986511,
-    "max": 0.09619259834289551,
-    "mean": -0.12016105124927512,
-    "std": 0.07696766415912365
+    "min": -0.1722877025604248,
+    "max": 0.005486637353897095,
+    "mean": -0.09189321100711823,
+    "std": 0.03144778311252594
   },
   "bounds": {
     "lon_min": -166.042360345,

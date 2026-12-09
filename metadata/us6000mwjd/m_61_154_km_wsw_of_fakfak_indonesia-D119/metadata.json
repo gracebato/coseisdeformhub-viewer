@@ -2,6 +2,21 @@
   "event_id": "us6000mwjd",
   "job_id": "m_61_154_km_wsw_of_fakfak_indonesia-D119",
   "event_title": "M 6.1 - 154 km WSW of Fakfak, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -3.1772,
+      3.1772
+    ],
+    "range": [
+      -1.092,
+      1.092
+    ],
+    "azimuth": [
+      -2.6307,
+      2.6307
+    ]
+  },
   "orbit": "descending",
   "track": "119",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2024/m_61_154_km_wsw_of_fakfak_indonesia_us6000mwjd/S1-COSEIS_SAR-D-R-119-tops-20240505_20240423-210258-00128E_00005S-PP-2ed2-v1_0_0/S1-COSEIS_SAR-D-R-119-tops-20240505_20240423-210258-00128E_00005S-PP-2ed2-v1_0_0.nc",

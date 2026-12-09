@@ -2,14 +2,29 @@
   "event_id": "us20004y6h",
   "job_id": "m_64_25_km_se_of_yujing_taiwan-A069",
   "event_title": "M 6.4 - 25 km SE of Yujing, Taiwan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.4042,
+      0.4042
+    ],
+    "range": [
+      -0.8736,
+      0.8736
+    ],
+    "azimuth": [
+      -2.4117,
+      2.4117
+    ]
+  },
   "orbit": "ascending",
   "track": "069",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2016/m_64_25_km_se_of_yujing_taiwan_us20004y6h/S1-COSEIS_SAR-A-R-069-tops-20160214_20160202-100042-00120E_00022N-PP-8adf-v1_0_0/S1-COSEIS_SAR-A-R-069-tops-20160214_20160202-100042-00120E_00022N-PP-8adf-v1_0_0.nc",
   "stats": {
-    "min": -0.09794686734676361,
-    "max": 0.4736744165420532,
-    "mean": 0.17868413031101227,
-    "std": 0.11209910362958908
+    "min": -0.09778101742267609,
+    "max": 0.47098493576049805,
+    "mean": 0.17705382406711578,
+    "std": 0.11253945529460907
   },
   "bounds": {
     "lon_min": 119.851528459,

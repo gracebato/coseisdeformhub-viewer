@@ -2,6 +2,21 @@
   "event_id": "us6000c9hg",
   "job_id": "m_76_2020_sand_point_alaska_earthquake-D073",
   "event_title": "M 7.6 - 2020 Sand Point, Alaska Earthquake",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.055,
+      0.055
+    ],
+    "range": [
+      -0.6188,
+      0.6188
+    ],
+    "azimuth": [
+      -2.6251,
+      2.6251
+    ]
+  },
   "orbit": "descending",
   "track": "073",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_76_2020_sand_point_alaska_earthquake_us6000c9hg/S1-COSEIS_SAR-D-R-073-tops-20201026_20201014-170426-00164W_00053N-PP-5d97-v1_0_0/S1-COSEIS_SAR-D-R-073-tops-20201026_20201014-170426-00164W_00053N-PP-5d97-v1_0_0.nc",

@@ -2,6 +2,21 @@
   "event_id": "nc73584926",
   "job_id": "m_60_antelope_valley_ca-A137",
   "event_title": "M 6.0 - Antelope Valley, CA",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0973,
+      0.0973
+    ],
+    "range": [
+      -0.364,
+      0.364
+    ],
+    "azimuth": [
+      -1.5336,
+      1.5336
+    ]
+  },
   "orbit": "ascending",
   "track": "137",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2021/m_60_antelope_valley_ca_nc73584926/S1-COSEIS_SAR-A-R-137-tops-20210710_20210628-020001-00122W_00037N-PP-ff5d-v1_0_0/S1-COSEIS_SAR-A-R-137-tops-20210710_20210628-020001-00122W_00037N-PP-ff5d-v1_0_0.nc",

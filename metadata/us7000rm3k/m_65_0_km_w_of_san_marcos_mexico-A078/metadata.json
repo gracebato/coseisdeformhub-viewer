@@ -2,6 +2,21 @@
   "event_id": "us7000rm3k",
   "job_id": "m_65_0_km_w_of_san_marcos_mexico-A078",
   "event_title": "M 6.5 - 0 km W of San Marcos, Mexico",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.8391,
+      0.8391
+    ],
+    "range": [
+      -0.5824,
+      0.5824
+    ],
+    "azimuth": [
+      -1.7542,
+      1.7542
+    ]
+  },
   "orbit": "ascending",
   "track": "078",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_65_0_km_w_of_san_marcos_mexico_us7000rm3k/S1-COSEIS_SAR-A-R-078-tops-20260105_20251230-004818-00101W_00016N-PP-cf81-v1_0_0/S1-COSEIS_SAR-A-R-078-tops-20260105_20251230-004818-00101W_00016N-PP-cf81-v1_0_0.nc",

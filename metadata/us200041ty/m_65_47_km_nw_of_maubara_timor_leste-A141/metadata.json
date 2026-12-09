@@ -2,14 +2,29 @@
   "event_id": "us200041ty",
   "job_id": "m_65_47_km_nw_of_maubara_timor_leste-A141",
   "event_title": "M 6.5 - 47 km NW of Maubara, Timor Leste",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0698,
+      0.0698
+    ],
+    "range": [
+      -0.9828,
+      0.9828
+    ],
+    "azimuth": [
+      -2.1911,
+      2.1911
+    ]
+  },
   "orbit": "ascending",
   "track": "141",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2015/m_65_47_km_nw_of_maubara_timor_leste_us200041ty/S1-COSEIS_SAR-A-R-141-tops-20151115_20151022-100007-00125E_00010S-PP-de76-v1_0_0/S1-COSEIS_SAR-A-R-141-tops-20151115_20151022-100007-00125E_00010S-PP-de76-v1_0_0.nc",
   "stats": {
-    "min": -0.2903159260749817,
-    "max": 0.3275772035121918,
-    "mean": 0.013266105158148508,
-    "std": 0.06507183100963064
+    "min": -0.17761291563510895,
+    "max": 0.12292160838842392,
+    "mean": 0.020682742819190025,
+    "std": 0.02112838812172413
   },
   "bounds": {
     "lon_min": 124.689028329,

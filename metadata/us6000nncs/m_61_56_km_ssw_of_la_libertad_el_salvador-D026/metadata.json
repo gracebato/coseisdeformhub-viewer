@@ -2,6 +2,21 @@
   "event_id": "us6000nncs",
   "job_id": "m_61_56_km_ssw_of_la_libertad_el_salvador-D026",
   "event_title": "M 6.1 - 56 km SSW of La Libertad, El Salvador",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0936,
+      0.0936
+    ],
+    "range": [
+      -4.6591,
+      4.6591
+    ],
+    "azimuth": [
+      -18.2056,
+      18.2056
+    ]
+  },
   "orbit": "descending",
   "track": "026",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2024/m_61_56_km_ssw_of_la_libertad_el_salvador_us6000nncs/S1-COSEIS_SAR-D-R-026-tops-20240920_20240815-115505-00092W_00013N-PP-9c95-v1_0_0/S1-COSEIS_SAR-D-R-026-tops-20240920_20240815-115505-00092W_00013N-PP-9c95-v1_0_0.nc",

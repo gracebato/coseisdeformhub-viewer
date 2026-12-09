@@ -2,14 +2,29 @@
   "event_id": "us100041t7",
   "job_id": "m_62_65_km_n_of_taltal_chile-D156",
   "event_title": "M 6.2 - 65 km N of Taltal, Chile",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0756,
+      0.0756
+    ],
+    "range": [
+      -0.1092,
+      0.1092
+    ],
+    "azimuth": [
+      -2.408,
+      2.408
+    ]
+  },
   "orbit": "descending",
   "track": "156",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2015/m_62_65_km_n_of_taltal_chile_us100041t7/S1-COSEIS_SAR-D-R-156-tops-20151128_20151104-100153-00071W_00026S-PP-a4dd-v1_0_0/S1-COSEIS_SAR-D-R-156-tops-20151128_20151104-100153-00071W_00026S-PP-a4dd-v1_0_0.nc",
   "stats": {
-    "min": -0.0311427004635334,
-    "max": 0.08032231777906418,
-    "mean": 0.019544154405593872,
-    "std": 0.016481705009937286
+    "min": -0.016694379970431328,
+    "max": 0.09492845833301544,
+    "mean": 0.03411073237657547,
+    "std": 0.016484981402754784
   },
   "bounds": {
     "lon_min": -70.626627479,

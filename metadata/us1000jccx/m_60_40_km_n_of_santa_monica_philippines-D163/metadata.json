@@ -2,6 +2,21 @@
   "event_id": "us1000jccx",
   "job_id": "m_60_40_km_n_of_santa_monica_philippines-D163",
   "event_title": "M 6.0 - 40 km N of Santa Monica, Philippines",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1415,
+      0.1415
+    ],
+    "range": [
+      -1.0556,
+      1.0556
+    ],
+    "azimuth": [
+      -3.0702,
+      3.0702
+    ]
+  },
   "orbit": "descending",
   "track": "163",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_60_40_km_n_of_santa_monica_philippines_us1000jccx/S1-COSEIS_SAR-D-R-163-tops-20190312_20190228-212321-00125E_00009N-PP-c8ef-v1_0_0/S1-COSEIS_SAR-D-R-163-tops-20190312_20190228-212321-00125E_00009N-PP-c8ef-v1_0_0.nc",

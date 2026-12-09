@@ -2,6 +2,21 @@
   "event_id": "us7000lsze",
   "job_id": "m_70_128_km_wnw_of_aykol_china-A056",
   "event_title": "M 7.0 - 128 km WNW of Aykol, China",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0891,
+      0.0891
+    ],
+    "range": [
+      -0.2548,
+      0.2548
+    ],
+    "azimuth": [
+      -1.0953,
+      1.0953
+    ]
+  },
   "orbit": "ascending",
   "track": "056",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2024/m_70_128_km_wnw_of_aykol_china_us7000lsze/S1-COSEIS_SAR-A-R-056-tops-20240126_20240114-124250-00077E_00040N-PP-c6a4-v1_0_0/S1-COSEIS_SAR-A-R-056-tops-20240126_20240114-124250-00077E_00040N-PP-c6a4-v1_0_0.nc",

@@ -2,6 +2,21 @@
   "event_id": "us6000r01m",
   "job_id": "m_63_195_km_wnw_of_abepura_indonesia-D002",
   "event_title": "M 6.3 - 195 km WNW of Abepura, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.5269,
+      0.5269
+    ],
+    "range": [
+      -1.274,
+      1.274
+    ],
+    "azimuth": [
+      -3.5077,
+      3.5077
+    ]
+  },
   "orbit": "descending",
   "track": "002",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_63_195_km_wnw_of_abepura_indonesia_us6000r01m/S1-COSEIS_SAR-D-R-002-tops-20250820_20250808-202930-00137E_00003S-PP-7599-v1_0_0/S1-COSEIS_SAR-D-R-002-tops-20250820_20250808-202930-00137E_00003S-PP-7599-v1_0_0.nc",

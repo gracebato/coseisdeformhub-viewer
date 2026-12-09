@@ -2,6 +2,21 @@
   "event_id": "us2000atjv",
   "job_id": "m_61_7_km_nne_of_ixtepec_mexico-A034",
   "event_title": "M 6.1 - 7 km NNE of Ixtepec, Mexico",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.7899,
+      0.7899
+    ],
+    "range": [
+      -2.0748,
+      2.0748
+    ],
+    "azimuth": [
+      -5.9206,
+      5.9206
+    ]
+  },
   "orbit": "ascending",
   "track": "034",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2017/m_61_7_km_nne_of_ixtepec_mexico_us2000atjv/S1-COSEIS_SAR-A-R-034-tops-20170928_20170916-002233-00095W_00015N-PP-63f6-v1_0_0/S1-COSEIS_SAR-A-R-034-tops-20170928_20170916-002233-00095W_00015N-PP-63f6-v1_0_0.nc",

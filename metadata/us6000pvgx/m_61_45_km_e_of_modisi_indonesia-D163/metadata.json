@@ -2,6 +2,21 @@
   "event_id": "us6000pvgx",
   "job_id": "m_61_45_km_e_of_modisi_indonesia-D163",
   "event_title": "M 6.1 - 45 km E of Modisi, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.4674,
+      0.4674
+    ],
+    "range": [
+      -1.0556,
+      1.0556
+    ],
+    "azimuth": [
+      -2.6311,
+      2.6311
+    ]
+  },
   "orbit": "descending",
   "track": "163",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_61_45_km_e_of_modisi_indonesia_us6000pvgx/S1-COSEIS_SAR-D-R-163-tops-20250304_20250220-212627-00123E_00001S-PP-d790-v1_0_0/S1-COSEIS_SAR-D-R-163-tops-20250304_20250220-212627-00123E_00001S-PP-d790-v1_0_0.nc",

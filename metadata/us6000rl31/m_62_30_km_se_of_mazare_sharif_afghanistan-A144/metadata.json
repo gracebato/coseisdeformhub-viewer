@@ -2,14 +2,29 @@
   "event_id": "us6000rl31",
   "job_id": "m_62_30_km_se_of_mazare_sharif_afghanistan-A144",
   "event_title": "M 6.2 - 30 km SE of Maz\u0101r-e Shar\u012bf, Afghanistan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0228,
+      0.0228
+    ],
+    "range": [
+      -0.364,
+      0.364
+    ],
+    "azimuth": [
+      -1.9728,
+      1.9728
+    ]
+  },
   "orbit": "ascending",
   "track": "144",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_62_30_km_se_of_mazare_sharif_afghanistan_us6000rl31/S1-COSEIS_SAR-A-R-144-tops-20251110_20251029-133046-00065E_00035N-PP-9396-v1_0_0/S1-COSEIS_SAR-A-R-144-tops-20251110_20251029-133046-00065E_00035N-PP-9396-v1_0_0.nc",
   "stats": {
-    "min": -0.06861639022827148,
-    "max": 0.03667531535029411,
-    "mean": -0.015505372546613216,
-    "std": 0.009059631265699863
+    "min": -0.04780515655875206,
+    "max": 0.05765971541404724,
+    "mean": 0.005558764096349478,
+    "std": 0.009053168818354607
   },
   "bounds": {
     "lon_min": 65.307262157,

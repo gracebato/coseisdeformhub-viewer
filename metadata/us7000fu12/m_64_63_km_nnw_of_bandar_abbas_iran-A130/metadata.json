@@ -2,6 +2,21 @@
   "event_id": "us7000fu12",
   "job_id": "m_64_63_km_nnw_of_bandar_abbas_iran-A130",
   "event_title": "M 6.4 - 63 km NNW of Bandar Abbas, Iran",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3302,
+      0.3302
+    ],
+    "range": [
+      -0.1092,
+      0.1092
+    ],
+    "azimuth": [
+      -0.6576,
+      0.6576
+    ]
+  },
   "orbit": "ascending",
   "track": "130",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2021/m_64_63_km_nnw_of_bandar_abbas_iran_us7000fu12/S1-COSEIS_SAR-A-R-130-tops-20211118_20211106-142555-00053E_00026N-PP-b08b-v1_0_0/S1-COSEIS_SAR-A-R-130-tops-20211118_20211106-142555-00053E_00026N-PP-b08b-v1_0_0.nc",

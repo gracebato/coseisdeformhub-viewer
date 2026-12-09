@@ -2,6 +2,21 @@
   "event_id": "nc73821036",
   "job_id": "m_64_15km_wsw_of_ferndale_ca-D013",
   "event_title": "M 6.4 - 15km WSW of Ferndale, CA",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2639,
+      0.2639
+    ],
+    "range": [
+      -1.2012,
+      1.2012
+    ],
+    "azimuth": [
+      -2.8472,
+      2.8472
+    ]
+  },
   "orbit": "descending",
   "track": "013",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2022/m_64_15km_wsw_of_ferndale_ca_nc73821036/S1-COSEIS_SAR-D-R-013-tops-20221223_20221211-142407-00126W_00039N-PP-2c4c-v1_0_0/S1-COSEIS_SAR-D-R-013-tops-20221223_20221211-142407-00126W_00039N-PP-2c4c-v1_0_0.nc",

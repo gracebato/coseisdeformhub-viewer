@@ -2,6 +2,21 @@
   "event_id": "us10006qas",
   "job_id": "m_60_52_km_nnw_of_jayapura_indonesia-A155",
   "event_title": "M 6.0 - 52 km NNW of Jayapura, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0695,
+      0.0695
+    ],
+    "range": [
+      -1.9656,
+      1.9656
+    ],
+    "azimuth": [
+      -5.9198,
+      5.9198
+    ]
+  },
   "orbit": "ascending",
   "track": "155",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2016/m_60_52_km_nnw_of_jayapura_indonesia_us10006qas/S1-COSEIS_SAR-A-R-155-tops-20161005_20160818-090416-00138E_00004S-PP-3560-v1_0_0/S1-COSEIS_SAR-A-R-155-tops-20161005_20160818-090416-00138E_00004S-PP-3560-v1_0_0.nc",

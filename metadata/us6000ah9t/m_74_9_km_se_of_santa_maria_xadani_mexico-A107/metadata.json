@@ -2,6 +2,21 @@
   "event_id": "us6000ah9t",
   "job_id": "m_74_9_km_se_of_santa_maria_xadani_mexico-A107",
   "event_title": "M 7.4 - 9 km SE of Santa Mar\u00eda Xadani, Mexico",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.5346,
+      0.5346
+    ],
+    "range": [
+      -0.9828,
+      0.9828
+    ],
+    "azimuth": [
+      -3.07,
+      3.07
+    ]
+  },
   "orbit": "ascending",
   "track": "107",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_74_9_km_se_of_santa_maria_xadani_mexico_us6000ah9t/S1-COSEIS_SAR-A-R-107-tops-20200625_20200619-003041-00097W_00015N-PP-35f2-v1_0_0/S1-COSEIS_SAR-A-R-107-tops-20200625_20200619-003041-00097W_00015N-PP-35f2-v1_0_0.nc",

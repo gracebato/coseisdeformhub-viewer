@@ -2,6 +2,21 @@
   "event_id": "us6000i5rd",
   "job_id": "m_70_11_km_ne_of_bantay_philippines-D032",
   "event_title": "M 7.0 - 11 km NE of Bantay, Philippines",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3417,
+      0.3417
+    ],
+    "range": [
+      -1.0192,
+      1.0192
+    ],
+    "azimuth": [
+      -2.8507,
+      2.8507
+    ]
+  },
   "orbit": "descending",
   "track": "032",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2022/m_70_11_km_ne_of_bantay_philippines_us6000i5rd/S1-COSEIS_SAR-D-R-032-tops-20220802_20220721-214634-00120E_00016N-PP-9c70-v1_0_0/S1-COSEIS_SAR-D-R-032-tops-20220802_20220721-214634-00120E_00016N-PP-9c70-v1_0_0.nc",

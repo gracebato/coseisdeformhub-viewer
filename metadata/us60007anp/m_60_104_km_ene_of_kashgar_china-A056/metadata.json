@@ -2,14 +2,29 @@
   "event_id": "us60007anp",
   "job_id": "m_60_104_km_ene_of_kashgar_china-A056",
   "event_title": "M 6.0 - 104 km ENE of Kashgar, China",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.035,
+      0.035
+    ],
+    "range": [
+      -0.1092,
+      0.1092
+    ],
+    "azimuth": [
+      -0.6573,
+      0.6573
+    ]
+  },
   "orbit": "ascending",
   "track": "056",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_60_104_km_ene_of_kashgar_china_us60007anp/S1-COSEIS_SAR-A-R-056-tops-20200123_20200111-124204-00077E_00038N-PP-29a6-v1_0_0/S1-COSEIS_SAR-A-R-056-tops-20200123_20200111-124204-00077E_00038N-PP-29a6-v1_0_0.nc",
   "stats": {
-    "min": -0.16056305170059204,
-    "max": 0.056368548423051834,
-    "mean": -0.027752308174967766,
-    "std": 0.00947924517095089
+    "min": -0.1508188396692276,
+    "max": 0.06618320196866989,
+    "mean": -0.01798587664961815,
+    "std": 0.009474084712564945
   },
   "bounds": {
     "lon_min": 76.868928473,

@@ -2,6 +2,21 @@
   "event_id": "us1000778i",
   "job_id": "m_78_53_km_nne_of_amberley_new_zealand-A154",
   "event_title": "M 7.8 - 53 km NNE of Amberley, New Zealand",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -1.1305,
+      1.1305
+    ],
+    "range": [
+      -1.7472,
+      1.7472
+    ],
+    "azimuth": [
+      -3.2746,
+      3.2746
+    ]
+  },
   "orbit": "ascending",
   "track": "154",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2016/m_78_53_km_nne_of_amberley_new_zealand_us1000778i/S1-COSEIS_SAR-A-R-154-tops-20161116_20161110-071404-00173E_00043S-PP-3d48-v1_0_0/S1-COSEIS_SAR-A-R-154-tops-20161116_20161110-071404-00173E_00043S-PP-3d48-v1_0_0.nc",

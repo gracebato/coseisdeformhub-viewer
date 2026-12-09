@@ -2,14 +2,29 @@
   "event_id": "us6000sg0y",
   "job_id": "m_62_71_km_w_of_vallenar_chile-A120",
   "event_title": "M 6.2 - 71 km W of Vallenar, Chile",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0927,
+      0.0927
+    ],
+    "range": [
+      -0.1092,
+      0.1092
+    ],
+    "azimuth": [
+      -0.6563,
+      0.6563
+    ]
+  },
   "orbit": "ascending",
   "track": "120",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_62_71_km_w_of_vallenar_chile_us6000sg0y/S1-COSEIS_SAR-A-R-120-tops-20260314_20260308-232032-00072W_00030S-PP-ce6c-v1_0_0/S1-COSEIS_SAR-A-R-120-tops-20260314_20260308-232032-00072W_00030S-PP-ce6c-v1_0_0.nc",
   "stats": {
-    "min": -0.1944696456193924,
-    "max": 0.018620740622282028,
-    "mean": -0.0552128404378891,
-    "std": 0.02442406862974167
+    "min": -0.14064231514930725,
+    "max": 0.022899847477674484,
+    "mean": -0.05170551687479019,
+    "std": 0.024445554241538048
   },
   "bounds": {
     "lon_min": -72.051350041,

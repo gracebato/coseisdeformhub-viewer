@@ -2,6 +2,21 @@
   "event_id": "us7000d18q",
   "job_id": "m_64_26_km_sw_of_pocito_argentina-D083",
   "event_title": "M 6.4 - 26 km SW of Pocito, Argentina",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1869,
+      0.1869
+    ],
+    "range": [
+      -0.1092,
+      0.1092
+    ],
+    "azimuth": [
+      -0.656,
+      0.656
+    ]
+  },
   "orbit": "descending",
   "track": "083",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2021/m_64_26_km_sw_of_pocito_argentina_us7000d18q/S1-COSEIS_SAR-D-R-083-tops-20210119_20210113-095549-00071W_00033S-PP-68dd-v1_0_0/S1-COSEIS_SAR-D-R-083-tops-20210119_20210113-095549-00071W_00033S-PP-68dd-v1_0_0.nc",

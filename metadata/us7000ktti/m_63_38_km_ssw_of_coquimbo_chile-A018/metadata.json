@@ -2,6 +2,21 @@
   "event_id": "us7000ktti",
   "job_id": "m_63_38_km_ssw_of_coquimbo_chile-A018",
   "event_title": "M 6.3 - 38 km SSW of Coquimbo, Chile",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1303,
+      0.1303
+    ],
+    "range": [
+      -0.4004,
+      0.4004
+    ],
+    "azimuth": [
+      -1.7488,
+      1.7488
+    ]
+  },
   "orbit": "ascending",
   "track": "018",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2023/m_63_38_km_ssw_of_coquimbo_chile_us7000ktti/S1-COSEIS_SAR-A-R-018-tops-20230913_20230901-232922-00073W_00032S-PP-1940-v1_0_0/S1-COSEIS_SAR-A-R-018-tops-20230913_20230901-232922-00073W_00032S-PP-1940-v1_0_0.nc",

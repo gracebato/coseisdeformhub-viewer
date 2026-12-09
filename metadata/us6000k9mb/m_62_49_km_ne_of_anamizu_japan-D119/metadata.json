@@ -2,6 +2,21 @@
   "event_id": "us6000k9mb",
   "job_id": "m_62_49_km_ne_of_anamizu_japan-D119",
   "event_title": "M 6.2 - 49 km NE of Anamizu, Japan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.4343,
+      0.4343
+    ],
+    "range": [
+      -1.274,
+      1.274
+    ],
+    "azimuth": [
+      -3.067,
+      3.067
+    ]
+  },
   "orbit": "descending",
   "track": "119",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2023/m_62_49_km_ne_of_anamizu_japan_us6000k9mb/S1-COSEIS_SAR-D-R-119-tops-20230511_20230429-205147-00136E_00035N-PP-8dde-v1_0_0/S1-COSEIS_SAR-D-R-119-tops-20230511_20230429-205147-00136E_00035N-PP-8dde-v1_0_0.nc",

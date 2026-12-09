@@ -2,14 +2,29 @@
   "event_id": "us100095nr",
   "job_id": "m_60_35_km_nnw_of_bahia_de_caraquez_ecuador-A091",
   "event_title": "M 6.0 - 35 km NNW of Bah\u00eda de Car\u00e1quez, Ecuador",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2215,
+      0.2215
+    ],
+    "range": [
+      -3.3487,
+      3.3487
+    ],
+    "azimuth": [
+      -12.0562,
+      12.0562
+    ]
+  },
   "orbit": "ascending",
   "track": "091",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2017/m_60_35_km_nnw_of_bahia_de_caraquez_ecuador_us100095nr/S1-COSEIS_SAR-A-R-091-tops-20170721_20170615-234422-00083W_00003S-PP-2070-v1_0_0/S1-COSEIS_SAR-A-R-091-tops-20170721_20170615-234422-00083W_00003S-PP-2070-v1_0_0.nc",
   "stats": {
-    "min": -0.6106725335121155,
-    "max": 0.16627933084964752,
-    "mean": -0.18687281039580986,
-    "std": 0.11393869990127832
+    "min": -0.25805824995040894,
+    "max": -0.023167725652456284,
+    "mean": -0.11394058167934418,
+    "std": 0.05935924872756004
   },
   "bounds": {
     "lon_min": -82.59829492300001,

@@ -2,6 +2,21 @@
   "event_id": "us7000mcpi",
   "job_id": "m_63_18_km_w_of_uwajima_japan-D090",
   "event_title": "M 6.3 - 18 km W of Uwajima, Japan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -2.8707,
+      2.8707
+    ],
+    "range": [
+      -1.456,
+      1.456
+    ],
+    "azimuth": [
+      -2.8485,
+      2.8485
+    ]
+  },
   "orbit": "descending",
   "track": "090",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2024/m_63_18_km_w_of_uwajima_japan_us7000mcpi/S1-COSEIS_SAR-D-R-090-tops-20240421_20240409-210915-00131E_00032N-PP-a3aa-v1_0_0/S1-COSEIS_SAR-D-R-090-tops-20240421_20240409-210915-00131E_00032N-PP-a3aa-v1_0_0.nc",

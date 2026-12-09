@@ -2,6 +2,21 @@
   "event_id": "us700038c1",
   "job_id": "m_61_8_km_ne_of_hualien_city_taiwan-A069",
   "event_title": "M 6.1 - 8 km NE of Hualien City, Taiwan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1213,
+      0.1213
+    ],
+    "range": [
+      -0.7644,
+      0.7644
+    ],
+    "azimuth": [
+      -2.1924,
+      2.1924
+    ]
+  },
   "orbit": "ascending",
   "track": "069",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_61_8_km_ne_of_hualien_city_taiwan_us700038c1/S1-COSEIS_SAR-A-R-069-tops-20190423_20190417-100104-00120E_00023N-PP-ef27-v1_0_0/S1-COSEIS_SAR-A-R-069-tops-20190423_20190417-100104-00120E_00023N-PP-ef27-v1_0_0.nc",

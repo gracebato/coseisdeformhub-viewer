@@ -2,6 +2,21 @@
   "event_id": "us6000kvmq",
   "job_id": "m_64_96_km_ene_of_portolry_vanuatu-A154",
   "event_title": "M 6.4 - 96 km ENE of Port-Olry, Vanuatu",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2738,
+      0.2738
+    ],
+    "range": [
+      -1.0556,
+      1.0556
+    ],
+    "azimuth": [
+      -2.6281,
+      2.6281
+    ]
+  },
   "orbit": "ascending",
   "track": "154",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2023/m_64_96_km_ene_of_portolry_vanuatu_us6000kvmq/S1-COSEIS_SAR-A-R-154-tops-20230806_20230725-072248-00165E_00016S-PP-a82f-v1_0_0/S1-COSEIS_SAR-A-R-154-tops-20230806_20230725-072248-00165E_00016S-PP-a82f-v1_0_0.nc",

@@ -2,14 +2,29 @@
   "event_id": "us2000bmcg",
   "job_id": "m_73_29_km_s_of_alabja_iraq-A072",
   "event_title": "M 7.3 - 29 km S of \u1e28alabja, Iraq",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3508,
+      0.3508
+    ],
+    "range": [
+      -0.3276,
+      0.3276
+    ],
+    "azimuth": [
+      -0.8765,
+      0.8765
+    ]
+  },
   "orbit": "ascending",
   "track": "072",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2017/m_73_29_km_s_of_halabja_iraq_us2000bmcg/S1-COSEIS_SAR-A-R-072-tops-20171117_20171111-145939-00043E_00034N-PP-bf7d-v1_0_0/S1-COSEIS_SAR-A-R-072-tops-20171117_20171111-145939-00043E_00034N-PP-bf7d-v1_0_0.nc",
   "stats": {
-    "min": -0.26907891035079956,
-    "max": 0.8828898668289185,
-    "mean": 0.01874019391834736,
-    "std": 0.09047087281942368
+    "min": -0.27854692935943604,
+    "max": 0.8853309154510498,
+    "mean": 0.021203570067882538,
+    "std": 0.09045270830392838
   },
   "bounds": {
     "lon_min": 43.33948440499999,

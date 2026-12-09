@@ -2,6 +2,21 @@
   "event_id": "us6000qlnz",
   "job_id": "m_60_82_km_se_of_nemuro_japan-A024",
   "event_title": "M 6.0 - 82 km SE of Nemuro, Japan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3963,
+      0.3963
+    ],
+    "range": [
+      -5.0595,
+      5.0595
+    ],
+    "azimuth": [
+      -17.9563,
+      17.9563
+    ]
+  },
   "orbit": "ascending",
   "track": "024",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_60_82_km_se_of_nemuro_japan_us6000qlnz/S1-COSEIS_SAR-A-R-024-tops-20250629_20250617-080242-00146E_00043N-PP-668d-v1_0_0/S1-COSEIS_SAR-A-R-024-tops-20250629_20250617-080242-00146E_00043N-PP-668d-v1_0_0.nc",

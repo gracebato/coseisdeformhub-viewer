@@ -2,6 +2,21 @@
   "event_id": "us70005lfd",
   "job_id": "m_65_33_km_ne_of_ambon_indonesia-D017",
   "event_title": "M 6.5 - 33 km NE of Ambon, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -1.1324,
+      1.1324
+    ],
+    "range": [
+      -1.3104,
+      1.3104
+    ],
+    "azimuth": [
+      -2.8499,
+      2.8499
+    ]
+  },
   "orbit": "descending",
   "track": "017",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_65_33_km_ne_of_ambon_indonesia_us70005lfd/S1-COSEIS_SAR-D-R-017-tops-20191016_20190922-211053-00126E_00005S-PP-4198-v1_0_0/S1-COSEIS_SAR-D-R-017-tops-20191016_20190922-211053-00126E_00005S-PP-4198-v1_0_0.nc",

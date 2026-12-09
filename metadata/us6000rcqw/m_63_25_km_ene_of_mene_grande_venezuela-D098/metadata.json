@@ -2,6 +2,21 @@
   "event_id": "us6000rcqw",
   "job_id": "m_63_25_km_ene_of_mene_grande_venezuela-D098",
   "event_title": "M 6.3 - 25 km ENE of Mene Grande, Venezuela",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0867,
+      0.0867
+    ],
+    "range": [
+      -2.2204,
+      2.2204
+    ],
+    "azimuth": [
+      -7.4561,
+      7.4561
+    ]
+  },
   "orbit": "descending",
   "track": "098",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_63_25_km_ene_of_mene_grande_venezuela_us6000rcqw/S1-COSEIS_SAR-D-R-098-tops-20250926_20250920-102435-00071W_00009N-PP-bc94-v1_0_0/S1-COSEIS_SAR-D-R-098-tops-20250926_20250920-102435-00071W_00009N-PP-bc94-v1_0_0.nc",

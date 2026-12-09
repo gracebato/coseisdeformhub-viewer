@@ -2,14 +2,29 @@
   "event_id": "us6000tkt2",
   "job_id": "m_78_66_km_nnw_of_ende_indonesia-D061",
   "event_title": "M 7.8 - 66 km NNW of Ende, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -5.6737,
+      5.6737
+    ],
+    "range": [
+      -0.7644,
+      0.7644
+    ],
+    "azimuth": [
+      -2.4109,
+      2.4109
+    ]
+  },
   "orbit": "descending",
   "track": "061",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_78_66_km_nnw_of_ende_indonesia_us6000tkt2/S1-COSEIS_SAR-D-R-061-tops-20260820_20260802-213559-00119E_00010S-PP-f0c8-v1_0_0/S1-COSEIS_SAR-D-R-061-tops-20260820_20260802-213559-00119E_00010S-PP-f0c8-v1_0_0.nc",
   "stats": {
-    "min": -0.03768812119960785,
-    "max": 6.098500728607178,
-    "mean": 3.2982656256665397,
-    "std": 1.5725575151916173
+    "min": 1.5005582571029663,
+    "max": 5.724825859069824,
+    "mean": 4.905835151672363,
+    "std": 0.8654391765594482
   },
   "bounds": {
     "lon_min": 118.795695081,

@@ -2,6 +2,21 @@
   "event_id": "ci38443183",
   "job_id": "m_64_ridgecrest_earthquake_sequence-A166",
   "event_title": "M 6.4 - Ridgecrest Earthquake Sequence",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0388,
+      0.0388
+    ],
+    "range": [
+      -0.1456,
+      0.1456
+    ],
+    "azimuth": [
+      -0.6574,
+      0.6574
+    ]
+  },
   "orbit": "ascending",
   "track": "166",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_64_ridgecrest_earthquake_sequence_ci38443183/S1-COSEIS_SAR-A-R-166-tops-20190705_20190623-014156-00118W_00034N-PP-73f5-v1_0_0/S1-COSEIS_SAR-A-R-166-tops-20190705_20190623-014156-00118W_00034N-PP-73f5-v1_0_0.nc",

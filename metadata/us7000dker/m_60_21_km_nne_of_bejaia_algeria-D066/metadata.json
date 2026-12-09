@@ -2,14 +2,29 @@
   "event_id": "us7000dker",
   "job_id": "m_60_21_km_nne_of_bejaia_algeria-D066",
   "event_title": "M 6.0 - 21 km NNE of Beja\u00efa, Algeria",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -1.2546,
+      1.2546
+    ],
+    "range": [
+      -0.2912,
+      0.2912
+    ],
+    "azimuth": [
+      -1.5334,
+      1.5334
+    ]
+  },
   "orbit": "descending",
   "track": "066",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2021/m_60_21_km_nne_of_bejaia_algeria_us7000dker/S1-COSEIS_SAR-D-R-066-tops-20210319_20210313-053823-00004E_00035N-PP-7767-v1_0_0/S1-COSEIS_SAR-D-R-066-tops-20210319_20210313-053823-00004E_00035N-PP-7767-v1_0_0.nc",
   "stats": {
-    "min": 1.1266247034072876,
-    "max": 1.294273853302002,
-    "mean": 1.2201398611068726,
-    "std": 0.014320610091090202
+    "min": 1.16180419921875,
+    "max": 1.3011399507522583,
+    "mean": 1.2272741794586182,
+    "std": 0.014298534020781517
   },
   "bounds": {
     "lon_min": 4.354721394999999,

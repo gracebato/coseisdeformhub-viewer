@@ -2,14 +2,29 @@
   "event_id": "us7000pv06",
   "job_id": "m_63_19_km_ne_of_esmeraldas_ecuador-A018",
   "event_title": "M 6.3 - 19 km NE of Esmeraldas, Ecuador",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1594,
+      0.1594
+    ],
+    "range": [
+      -1.0556,
+      1.0556
+    ],
+    "azimuth": [
+      -2.8503,
+      2.8503
+    ]
+  },
   "orbit": "ascending",
   "track": "018",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_63_19_km_ne_of_esmeraldas_ecuador_us7000pv06/S1-COSEIS_SAR-A-R-018-tops-20250505_20250423-233803-00081W_00001S-PP-f6da-v1_0_0/S1-COSEIS_SAR-A-R-018-tops-20250505_20250423-233803-00081W_00001S-PP-f6da-v1_0_0.nc",
   "stats": {
-    "min": -0.13626398146152496,
-    "max": 0.41427484154701233,
-    "mean": 0.0799128802406517,
-    "std": 0.0705086517130352
+    "min": -0.027183473110198975,
+    "max": 0.19555608928203583,
+    "mean": 0.0688287690281868,
+    "std": 0.04335428774356842
   },
   "bounds": {
     "lon_min": -81.13135010500001,

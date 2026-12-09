@@ -2,6 +2,21 @@
   "event_id": "us1000ayz8",
   "job_id": "m_61_48_km_w_of_ambon_indonesia-A068",
   "event_title": "M 6.1 - 48 km W of Ambon, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3123,
+      0.3123
+    ],
+    "range": [
+      -1.2012,
+      1.2012
+    ],
+    "azimuth": [
+      -2.8495,
+      2.8495
+    ]
+  },
   "orbit": "ascending",
   "track": "068",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2017/m_61_48_km_w_of_ambon_indonesia_us1000ayz8/S1-COSEIS_SAR-A-R-068-tops-20171111_20171030-095336-00126E_00005S-PP-b0bb-v1_0_0/S1-COSEIS_SAR-A-R-068-tops-20171111_20171030-095336-00126E_00005S-PP-b0bb-v1_0_0.nc",

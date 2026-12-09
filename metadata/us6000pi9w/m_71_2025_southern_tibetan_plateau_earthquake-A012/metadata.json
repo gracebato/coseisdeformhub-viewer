@@ -2,14 +2,29 @@
   "event_id": "us6000pi9w",
   "job_id": "m_71_2025_southern_tibetan_plateau_earthquake-A012",
   "event_title": "M 7.1 - 2025 Southern Tibetan Plateau Earthquake",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2139,
+      0.2139
+    ],
+    "range": [
+      -0.182,
+      0.182
+    ],
+    "azimuth": [
+      -0.6578,
+      0.6578
+    ]
+  },
   "orbit": "ascending",
   "track": "012",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_71_2025_southern_tibetan_plateau_earthquake_us6000pi9w/S1-COSEIS_SAR-A-R-012-tops-20250117_20250105-121437-00086E_00028N-PP-33b9-v1_0_0/S1-COSEIS_SAR-A-R-012-tops-20250117_20250105-121437-00086E_00028N-PP-33b9-v1_0_0.nc",
   "stats": {
-    "min": -1.2953870296478271,
-    "max": 0.31964111328125,
-    "mean": -0.016384828835725784,
-    "std": 0.07146445661783218
+    "min": -1.3157516717910767,
+    "max": 0.2994035482406616,
+    "mean": -0.03656405583024025,
+    "std": 0.07108576595783234
   },
   "bounds": {
     "lon_min": 85.812539539,

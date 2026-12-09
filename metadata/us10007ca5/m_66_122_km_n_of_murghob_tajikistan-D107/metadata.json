@@ -2,6 +2,21 @@
   "event_id": "us10007ca5",
   "job_id": "m_66_122_km_n_of_murghob_tajikistan-D107",
   "event_title": "M 6.6 - 122 km N of Murghob, Tajikistan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0579,
+      0.0579
+    ],
+    "range": [
+      -0.8736,
+      0.8736
+    ],
+    "azimuth": [
+      -3.0674,
+      3.0674
+    ]
+  },
   "orbit": "descending",
   "track": "107",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2016/m_66_122_km_n_of_murghob_tajikistan_us10007ca5/S1-COSEIS_SAR-D-R-107-tops-20161219_20161125-010452-00073E_00038N-PP-162b-v1_0_0/S1-COSEIS_SAR-D-R-107-tops-20161219_20161125-010452-00073E_00038N-PP-162b-v1_0_0.nc",

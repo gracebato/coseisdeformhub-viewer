@@ -2,6 +2,21 @@
   "event_id": "us7000n7b8",
   "job_id": "m_61_30_km_sse_of_hualien_city_taiwan-A069",
   "event_title": "M 6.1 - 30 km SSE of Hualien City, Taiwan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2867,
+      0.2867
+    ],
+    "range": [
+      -0.9464,
+      0.9464
+    ],
+    "azimuth": [
+      -2.4116,
+      2.4116
+    ]
+  },
   "orbit": "ascending",
   "track": "069",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2024/m_61_30_km_sse_of_hualien_city_taiwan_us7000n7b8/S1-COSEIS_SAR-A-R-069-tops-20240818_20240806-100130-00120E_00021N-PP-fb5c-v1_0_0/S1-COSEIS_SAR-A-R-069-tops-20240818_20240806-100130-00120E_00021N-PP-fb5c-v1_0_0.nc",

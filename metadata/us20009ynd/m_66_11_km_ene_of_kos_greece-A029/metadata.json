@@ -2,6 +2,21 @@
   "event_id": "us20009ynd",
   "job_id": "m_66_11_km_ene_of_kos_greece-A029",
   "event_title": "M 6.6 - 11 km ENE of Kos, Greece",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -1.1175,
+      1.1175
+    ],
+    "range": [
+      -0.2548,
+      0.2548
+    ],
+    "azimuth": [
+      -1.0955,
+      1.0955
+    ]
+  },
   "orbit": "ascending",
   "track": "029",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2017/m_66_11_km_ene_of_kos_greece_us20009ynd/S1-COSEIS_SAR-A-R-029-tops-20170723_20170717-161456-00024E_00035N-PP-e197-v1_0_0/S1-COSEIS_SAR-A-R-029-tops-20170723_20170717-161456-00024E_00035N-PP-e197-v1_0_0.nc",

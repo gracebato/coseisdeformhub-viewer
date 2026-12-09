@@ -2,14 +2,29 @@
   "event_id": "us7000stbz",
   "job_id": "m_63_262_km_sse_of_dunhuang_china-A070",
   "event_title": "M 6.3 - 262 km SSE of Dunhuang, China",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0612,
+      0.0612
+    ],
+    "range": [
+      -0.4004,
+      0.4004
+    ],
+    "azimuth": [
+      -1.7538,
+      1.7538
+    ]
+  },
   "orbit": "ascending",
   "track": "070",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_63_262_km_sse_of_dunhuang_china_us7000stbz/S1-COSEIS_SAR-A-R-070-tops-20260704_20260603-114303-00092E_00036N-PP-f1bb-v1_0_0/S1-COSEIS_SAR-A-R-070-tops-20260704_20260603-114303-00092E_00036N-PP-f1bb-v1_0_0.nc",
   "stats": {
-    "min": -0.12071865797042847,
-    "max": 0.10126273334026337,
-    "mean": -0.013948519988597412,
-    "std": 0.021679282046545213
+    "min": -0.11710838973522186,
+    "max": 0.05681382492184639,
+    "mean": -0.014057422056794167,
+    "std": 0.021476835012435913
   },
   "bounds": {
     "lon_min": 91.738372813,

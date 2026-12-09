@@ -2,6 +2,21 @@
   "event_id": "us6000rhg5",
   "job_id": "m_64_192_km_wnw_of_abepura_indonesia-A155",
   "event_title": "M 6.4 - 192 km WNW of Abepura, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2374,
+      0.2374
+    ],
+    "range": [
+      -1.4196,
+      1.4196
+    ],
+    "azimuth": [
+      -3.9461,
+      3.9461
+    ]
+  },
   "orbit": "ascending",
   "track": "155",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_64_192_km_wnw_of_abepura_indonesia_us6000rhg5/S1-COSEIS_SAR-A-R-155-tops-20251018_20251006-090453-00137E_00004S-PP-b55f-v1_0_0/S1-COSEIS_SAR-A-R-155-tops-20251018_20251006-090453-00137E_00004S-PP-b55f-v1_0_0.nc",

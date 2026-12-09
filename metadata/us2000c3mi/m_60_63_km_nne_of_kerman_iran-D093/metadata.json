@@ -2,6 +2,21 @@
   "event_id": "us2000c3mi",
   "job_id": "m_60_63_km_nne_of_kerman_iran-D093",
   "event_title": "M 6.0 - 63 km NNE of Kerman, Iran",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.058,
+      0.058
+    ],
+    "range": [
+      -0.3276,
+      0.3276
+    ],
+    "azimuth": [
+      -2.8494,
+      2.8494
+    ]
+  },
   "orbit": "descending",
   "track": "093",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2017/m_60_63_km_nne_of_kerman_iran_us2000c3mi/S1-COSEIS_SAR-D-R-093-tops-20171213_20171207-020457-00057E_00030N-PP-0722-v1_0_0/S1-COSEIS_SAR-D-R-093-tops-20171213_20171207-020457-00057E_00030N-PP-0722-v1_0_0.nc",

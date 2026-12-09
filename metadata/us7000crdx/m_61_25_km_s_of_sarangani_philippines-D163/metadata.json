@@ -2,6 +2,21 @@
   "event_id": "us7000crdx",
   "job_id": "m_61_25_km_s_of_sarangani_philippines-D163",
   "event_title": "M 6.1 - 25 km S of Sarangani, Philippines",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2137,
+      0.2137
+    ],
+    "range": [
+      -1.2012,
+      1.2012
+    ],
+    "azimuth": [
+      -3.5088,
+      3.5088
+    ]
+  },
   "orbit": "descending",
   "track": "163",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_61_25_km_s_of_sarangani_philippines_us7000crdx/S1-COSEIS_SAR-D-R-163-tops-20201219_20201207-212453-00124E_00004N-PP-b48f-v1_0_0/S1-COSEIS_SAR-D-R-163-tops-20201219_20201207-212453-00124E_00004N-PP-b48f-v1_0_0.nc",

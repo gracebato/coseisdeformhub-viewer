@@ -2,6 +2,21 @@
   "event_id": "pr2020007007",
   "job_id": "m_64_4_km_sse_of_indios_puerto_rico-D025",
   "event_title": "M 6.4 - 4 km SSE of Indios, Puerto Rico",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1868,
+      0.1868
+    ],
+    "range": [
+      -0.8008,
+      0.8008
+    ],
+    "azimuth": [
+      -2.8505,
+      2.8505
+    ]
+  },
   "orbit": "descending",
   "track": "025",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_64_4_km_sse_of_indios_puerto_rico_pr2020007007/S1-COSEIS_SAR-D-R-025-tops-20200109_20191228-101459-00067W_00016N-PP-8e89-v1_0_0/S1-COSEIS_SAR-D-R-025-tops-20200109_20191228-101459-00067W_00016N-PP-8e89-v1_0_0.nc",

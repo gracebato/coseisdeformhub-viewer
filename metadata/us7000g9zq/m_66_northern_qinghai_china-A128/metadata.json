@@ -2,6 +2,21 @@
   "event_id": "us7000g9zq",
   "job_id": "m_66_northern_qinghai_china-A128",
   "event_title": "M 6.6 - northern Qinghai, China",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0382,
+      0.0382
+    ],
+    "range": [
+      -0.182,
+      0.182
+    ],
+    "azimuth": [
+      -0.8766,
+      0.8766
+    ]
+  },
   "orbit": "ascending",
   "track": "128",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2022/m_66_northern_qinghai_china_us7000g9zq/S1-COSEIS_SAR-A-R-128-tops-20220117_20220105-111112-00100E_00037N-PP-64fe-v1_0_0/S1-COSEIS_SAR-A-R-128-tops-20220117_20220105-111112-00100E_00037N-PP-64fe-v1_0_0.nc",

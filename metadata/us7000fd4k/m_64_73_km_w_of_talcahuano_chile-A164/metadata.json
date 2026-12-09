@@ -2,6 +2,21 @@
   "event_id": "us7000fd4k",
   "job_id": "m_64_73_km_w_of_talcahuano_chile-A164",
   "event_title": "M 6.4 - 73 km W of Talcahuano, Chile",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2807,
+      0.2807
+    ],
+    "range": [
+      -0.6552,
+      0.6552
+    ],
+    "azimuth": [
+      -1.9657,
+      1.9657
+    ]
+  },
   "orbit": "ascending",
   "track": "164",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2021/m_64_73_km_w_of_talcahuano_chile_us7000fd4k/S1-COSEIS_SAR-A-R-164-tops-20210921_20210915-234348-00075W_00039S-PP-122d-v1_0_0/S1-COSEIS_SAR-A-R-164-tops-20210921_20210915-234348-00075W_00039S-PP-122d-v1_0_0.nc",

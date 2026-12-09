@@ -2,6 +2,21 @@
   "event_id": "us7000csqe",
   "job_id": "m_63_100_km_ene_of_hachinohe_japan-D046",
   "event_title": "M 6.3 - 100 km ENE of Hachinohe, Japan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1154,
+      0.1154
+    ],
+    "range": [
+      -1.1284,
+      1.1284
+    ],
+    "azimuth": [
+      -3.5041,
+      3.5041
+    ]
+  },
   "orbit": "descending",
   "track": "046",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_63_100_km_ene_of_hachinohe_japan_us7000csqe/S1-COSEIS_SAR-D-R-046-tops-20201223_20201211-204214-00139E_00039N-PP-9d0f-v1_0_0/S1-COSEIS_SAR-D-R-046-tops-20201223_20201211-204214-00139E_00039N-PP-9d0f-v1_0_0.nc",

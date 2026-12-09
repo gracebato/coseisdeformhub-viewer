@@ -2,6 +2,21 @@
   "event_id": "us7000kfnc",
   "job_id": "m_63_offshore_chiapas_mexico-A034",
   "event_title": "M 6.3 - Offshore Chiapas, Mexico",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.6046,
+      0.6046
+    ],
+    "range": [
+      -1.7836,
+      1.7836
+    ],
+    "azimuth": [
+      -5.0435,
+      5.0435
+    ]
+  },
   "orbit": "ascending",
   "track": "034",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2023/m_63_offshore_chiapas_mexico_us7000kfnc/S1-COSEIS_SAR-A-R-034-tops-20230717_20230705-002309-00094W_00013N-PP-2fe7-v1_0_0/S1-COSEIS_SAR-A-R-034-tops-20230717_20230705-002309-00094W_00013N-PP-2fe7-v1_0_0.nc",

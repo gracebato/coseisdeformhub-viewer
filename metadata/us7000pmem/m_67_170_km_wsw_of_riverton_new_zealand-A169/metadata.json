@@ -2,6 +2,21 @@
   "event_id": "us7000pmem",
   "job_id": "m_67_170_km_wsw_of_riverton_new_zealand-A169",
   "event_title": "M 6.7 - 170 km WSW of Riverton, New Zealand",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3776,
+      0.3776
+    ],
+    "range": [
+      -1.6744,
+      1.6744
+    ],
+    "azimuth": [
+      -4.7992,
+      4.7992
+    ]
+  },
   "orbit": "ascending",
   "track": "169",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_67_170_km_wsw_of_riverton_new_zealand_us7000pmem/S1-COSEIS_SAR-A-R-169-tops-20250329_20250317-075510-00164E_00048S-PP-bbd8-v1_0_0/S1-COSEIS_SAR-A-R-169-tops-20250329_20250317-075510-00164E_00048S-PP-bbd8-v1_0_0.nc",

@@ -2,6 +2,21 @@
   "event_id": "us7000fdds",
   "job_id": "m_65_80_km_sw_of_jiquilillo_nicaragua-A165",
   "event_title": "M 6.5 - 80 km SW of Jiquilillo, Nicaragua",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.4031,
+      0.4031
+    ],
+    "range": [
+      -1.5652,
+      1.5652
+    ],
+    "azimuth": [
+      -5.7014,
+      5.7014
+    ]
+  },
   "orbit": "ascending",
   "track": "165",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2021/m_65_80_km_sw_of_jiquilillo_nicaragua_us7000fdds/S1-COSEIS_SAR-A-R-165-tops-20211003_20210921-235741-00088W_00011N-PP-814a-v1_0_0/S1-COSEIS_SAR-A-R-165-tops-20211003_20210921-235741-00088W_00011N-PP-814a-v1_0_0.nc",

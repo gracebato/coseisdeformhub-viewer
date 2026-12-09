@@ -2,6 +2,21 @@
   "event_id": "nn00725272",
   "job_id": "m_65_monte_cristo_range_nv_earthquake-D144",
   "event_title": "M 6.5 - Monte Cristo Range, NV Earthquake",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0352,
+      0.0352
+    ],
+    "range": [
+      -0.182,
+      0.182
+    ],
+    "azimuth": [
+      -0.8763,
+      0.8763
+    ]
+  },
   "orbit": "descending",
   "track": "144",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_65_monte_cristo_range_nv_earthquake_nn00725272/S1-COSEIS_SAR-D-R-144-tops-20200516_20200510-135939-00121W_00037N-PP-f54b-v1_0_0/S1-COSEIS_SAR-D-R-144-tops-20200516_20200510-135939-00121W_00037N-PP-f54b-v1_0_0.nc",

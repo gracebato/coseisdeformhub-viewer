@@ -2,6 +2,21 @@
   "event_id": "us7000455l",
   "job_id": "m_62_4_km_se_of_aserrio_de_gariche_panama-D011",
   "event_title": "M 6.2 - 4 km SE of Aserr\u00edo de Garich\u00e9, Panama",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.4311,
+      0.4311
+    ],
+    "range": [
+      -0.9464,
+      0.9464
+    ],
+    "azimuth": [
+      -2.6314,
+      2.6314
+    ]
+  },
   "orbit": "descending",
   "track": "011",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_62_4_km_se_of_aserrio_de_gariche_panama_us7000455l/S1-COSEIS_SAR-D-R-011-tops-20190630_20190618-111500-00083W_00007N-PP-b344-v1_0_0/S1-COSEIS_SAR-D-R-011-tops-20190630_20190618-111500-00083W_00007N-PP-b344-v1_0_0.nc",

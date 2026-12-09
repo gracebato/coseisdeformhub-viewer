@@ -2,6 +2,21 @@
   "event_id": "us2000k7vu",
   "job_id": "m_62_31_km_n_of_santa_elena_ecuador-A018",
   "event_title": "M 6.2 - 31 km N of Santa Elena, Ecuador",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1136,
+      0.1136
+    ],
+    "range": [
+      -0.8372,
+      0.8372
+    ],
+    "azimuth": [
+      -2.8505,
+      2.8505
+    ]
+  },
   "orbit": "ascending",
   "track": "018",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_62_31_km_n_of_santa_elena_ecuador_us2000k7vu/S1-COSEIS_SAR-A-R-018-tops-20190401_20190326-233626-00081W_00003S-PP-eb22-v1_0_0/S1-COSEIS_SAR-A-R-018-tops-20190401_20190326-233626-00081W_00003S-PP-eb22-v1_0_0.nc",

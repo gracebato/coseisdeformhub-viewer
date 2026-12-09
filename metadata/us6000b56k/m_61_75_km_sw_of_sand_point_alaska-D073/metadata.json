@@ -2,6 +2,21 @@
   "event_id": "us6000b56k",
   "job_id": "m_61_75_km_sw_of_sand_point_alaska-D073",
   "event_title": "M 6.1 - 75 km SW of Sand Point, Alaska",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2343,
+      0.2343
+    ],
+    "range": [
+      -0.6916,
+      0.6916
+    ],
+    "azimuth": [
+      -2.8439,
+      2.8439
+    ]
+  },
   "orbit": "descending",
   "track": "073",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2020/m_61_75_km_sw_of_sand_point_alaska_us6000b56k/S1-COSEIS_SAR-D-R-073-tops-20200803_20200722-170424-00164W_00053N-PP-da2a-v1_0_0/S1-COSEIS_SAR-D-R-073-tops-20200803_20200722-170424-00164W_00053N-PP-da2a-v1_0_0.nc",

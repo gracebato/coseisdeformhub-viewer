@@ -2,6 +2,21 @@
   "event_id": "us10003x9g",
   "job_id": "m_69_85_km_nw_of_coquimbo_chile-D156",
   "event_title": "M 6.9 - 85 km NW of Coquimbo, Chile",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0874,
+      0.0874
+    ],
+    "range": [
+      -0.3276,
+      0.3276
+    ],
+    "azimuth": [
+      -2.8445,
+      2.8445
+    ]
+  },
   "orbit": "descending",
   "track": "156",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2015/m_69_85_km_nw_of_coquimbo_chile_us10003x9g/S1-COSEIS_SAR-D-R-156-tops-20151128_20151104-100308-00072W_00031S-PP-7f1e-v1_0_0/S1-COSEIS_SAR-D-R-156-tops-20151128_20151104-100308-00072W_00031S-PP-7f1e-v1_0_0.nc",

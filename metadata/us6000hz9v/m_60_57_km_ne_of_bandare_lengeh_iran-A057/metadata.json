@@ -2,6 +2,21 @@
   "event_id": "us6000hz9v",
   "job_id": "m_60_57_km_ne_of_bandare_lengeh_iran-A057",
   "event_title": "M 6.0 - 57 km NE of Bandar-e Lengeh, Iran",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0748,
+      0.0748
+    ],
+    "range": [
+      -0.3276,
+      0.3276
+    ],
+    "azimuth": [
+      -0.6576,
+      0.6576
+    ]
+  },
   "orbit": "ascending",
   "track": "057",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2022/m_60_57_km_ne_of_bandare_lengeh_iran_us6000hz9v/S1-COSEIS_SAR-A-R-057-tops-20220711_20220629-141733-00055E_00026N-PP-b8cb-v1_0_0/S1-COSEIS_SAR-A-R-057-tops-20220711_20220629-141733-00055E_00026N-PP-b8cb-v1_0_0.nc",

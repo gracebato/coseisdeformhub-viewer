@@ -2,6 +2,21 @@
   "event_id": "us70006d0m",
   "job_id": "m_64_15_km_wsw_of_mamurras_albania-A175",
   "event_title": "M 6.4 - 15 km WSW of Mamurras, Albania",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.039,
+      0.039
+    ],
+    "range": [
+      -0.2912,
+      0.2912
+    ],
+    "azimuth": [
+      -1.5333,
+      1.5333
+    ]
+  },
   "orbit": "ascending",
   "track": "175",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_64_15_km_wsw_of_mamurras_albania_us70006d0m/S1-COSEIS_SAR-A-R-175-tops-20191126_20191120-163218-00019E_00041N-PP-bba7-v1_0_0/S1-COSEIS_SAR-A-R-175-tops-20191126_20191120-163218-00019E_00041N-PP-bba7-v1_0_0.nc",

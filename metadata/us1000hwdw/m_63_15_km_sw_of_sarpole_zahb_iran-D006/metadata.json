@@ -2,6 +2,21 @@
   "event_id": "us1000hwdw",
   "job_id": "m_63_15_km_sw_of_sarpole_zahb_iran-D006",
   "event_title": "M 6.3 - 15 km SW of Sarpol-e Z\u0304ah\u0101b, Iran",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0542,
+      0.0542
+    ],
+    "range": [
+      -1.0192,
+      1.0192
+    ],
+    "azimuth": [
+      -3.9447,
+      3.9447
+    ]
+  },
   "orbit": "descending",
   "track": "006",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2018/m_63_15_km_sw_of_sarpole_zahab_iran_us1000hwdw/S1-COSEIS_SAR-D-R-006-tops-20181126_20181120-025420-00045E_00032N-PP-66eb-v1_0_0/S1-COSEIS_SAR-D-R-006-tops-20181126_20181120-025420-00045E_00032N-PP-66eb-v1_0_0.nc",

@@ -2,6 +2,21 @@
   "event_id": "us70003kyy",
   "job_id": "m_76_48_km_ne_of_kokopo_papua_new_guinea-A169",
   "event_title": "M 7.6 - 48 km NE of Kokopo, Papua New Guinea",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3434,
+      0.3434
+    ],
+    "range": [
+      -1.456,
+      1.456
+    ],
+    "azimuth": [
+      -3.0686,
+      3.0686
+    ]
+  },
   "orbit": "ascending",
   "track": "169",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_76_48_km_ne_of_kokopo_papua_new_guinea_us70003kyy/S1-COSEIS_SAR-A-R-169-tops-20190524_20190512-080636-00152E_00006S-PP-46a2-v1_0_0/S1-COSEIS_SAR-A-R-169-tops-20190524_20190512-080636-00152E_00006S-PP-46a2-v1_0_0.nc",

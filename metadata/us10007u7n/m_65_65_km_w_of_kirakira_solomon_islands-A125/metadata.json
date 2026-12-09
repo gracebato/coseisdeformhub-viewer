@@ -2,6 +2,21 @@
   "event_id": "us10007u7n",
   "job_id": "m_65_65_km_w_of_kirakira_solomon_islands-A125",
   "event_title": "M 6.5 - 65 km W of Kirakira, Solomon Islands",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.6546,
+      0.6546
+    ],
+    "range": [
+      -1.2376,
+      1.2376
+    ],
+    "azimuth": [
+      -2.8482,
+      2.8482
+    ]
+  },
   "orbit": "ascending",
   "track": "125",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2017/m_65_65_km_w_of_kirakira_solomon_islands_us10007u7n/S1-COSEIS_SAR-A-R-125-tops-20170206_20170113-073917-00160E_00012S-PP-e5a2-v1_0_0/S1-COSEIS_SAR-A-R-125-tops-20170206_20170113-073917-00160E_00012S-PP-e5a2-v1_0_0.nc",

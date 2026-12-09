@@ -2,6 +2,21 @@
   "event_id": "us20003nqr",
   "job_id": "m_66_28_km_n_of_sorong_indonesia-D119",
   "event_title": "M 6.6 - 28 km N of Sorong, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.6626,
+      0.6626
+    ],
+    "range": [
+      -1.6016,
+      1.6016
+    ],
+    "azimuth": [
+      -3.2887,
+      3.2887
+    ]
+  },
   "orbit": "descending",
   "track": "119",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2015/m_66_28_km_n_of_sorong_indonesia_us20003nqr/S1-COSEIS_SAR-D-R-119-tops-20150926_20150902-210132-00129E_00002S-PP-5e59-v1_0_0/S1-COSEIS_SAR-D-R-119-tops-20150926_20150902-210132-00129E_00002S-PP-5e59-v1_0_0.nc",

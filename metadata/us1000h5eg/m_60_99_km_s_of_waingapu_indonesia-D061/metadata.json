@@ -2,6 +2,21 @@
   "event_id": "us1000h5eg",
   "job_id": "m_60_99_km_s_of_waingapu_indonesia-D061",
   "event_title": "M 6.0 - 99 km S of Waingapu, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0733,
+      0.0733
+    ],
+    "range": [
+      -0.5824,
+      0.5824
+    ],
+    "azimuth": [
+      -2.1912,
+      2.1912
+    ]
+  },
   "orbit": "descending",
   "track": "061",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2018/m_60_99_km_s_of_waingapu_indonesia_us1000h5eg/S1-COSEIS_SAR-D-R-061-tops-20181012_20180930-213726-00118E_00012S-PP-ef4b-v1_0_0/S1-COSEIS_SAR-D-R-061-tops-20181012_20180930-213726-00118E_00012S-PP-ef4b-v1_0_0.nc",

@@ -2,14 +2,29 @@
   "event_id": "us7000t37a",
   "job_id": "m_60_55_km_w_of_sola_vanuatu-D059",
   "event_title": "M 6.0 - 55 km W of Sola, Vanuatu",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.2914,
+      0.2914
+    ],
+    "range": [
+      -1.1284,
+      1.1284
+    ],
+    "azimuth": [
+      -3.5047,
+      3.5047
+    ]
+  },
   "orbit": "descending",
   "track": "059",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_60_63_km_wsw_of_sola_vanuatu_us7000t37a/S1-COSEIS_SAR-D-R-059-tops-20260727_20260715-182013-00167E_00016S-PP-2e09-v1_0_0/S1-COSEIS_SAR-D-R-059-tops-20260727_20260715-182013-00167E_00016S-PP-2e09-v1_0_0.nc",
   "stats": {
-    "min": -0.42382338643074036,
-    "max": 0.13417494297027588,
-    "mean": -0.14210804542420372,
-    "std": 0.07025766456709673
+    "min": -0.3116271197795868,
+    "max": -0.027040841057896614,
+    "mean": -0.1551598310470581,
+    "std": 0.046654991805553436
   },
   "bounds": {
     "lon_min": 166.847361789,

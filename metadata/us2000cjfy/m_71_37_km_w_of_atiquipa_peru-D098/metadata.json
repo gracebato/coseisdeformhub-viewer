@@ -2,6 +2,21 @@
   "event_id": "us2000cjfy",
   "job_id": "m_71_37_km_w_of_atiquipa_peru-D098",
   "event_title": "M 7.1 - 37 km W of Atiquipa, Peru",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1035,
+      0.1035
+    ],
+    "range": [
+      -0.2912,
+      0.2912
+    ],
+    "azimuth": [
+      -0.8766,
+      0.8766
+    ]
+  },
   "orbit": "descending",
   "track": "098",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2018/m_71_37_km_w_of_atiquipa_peru_us2000cjfy/S1-COSEIS_SAR-D-R-098-tops-20180118_20180106-103123-00076W_00016S-PP-4b3c-v1_0_0/S1-COSEIS_SAR-D-R-098-tops-20180118_20180106-103123-00076W_00016S-PP-4b3c-v1_0_0.nc",

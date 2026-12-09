@@ -2,6 +2,21 @@
   "event_id": "us10004gy9",
   "job_id": "m_63_49_km_nne_of_al_hoceima_morocco-A074",
   "event_title": "M 6.3 - 49 km NNE of Al Hoce\u00efma, Morocco",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0877,
+      0.0877
+    ],
+    "range": [
+      -0.2912,
+      0.2912
+    ],
+    "azimuth": [
+      -0.6575,
+      0.6575
+    ]
+  },
   "orbit": "ascending",
   "track": "074",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2016/m_63_49_km_nne_of_al_hoceima_morocco_us10004gy9/S1-COSEIS_SAR-A-R-074-tops-20160202_20160121-181740-00006W_00033N-PP-55a8-v1_0_0/S1-COSEIS_SAR-A-R-074-tops-20160202_20160121-181740-00006W_00033N-PP-55a8-v1_0_0.nc",

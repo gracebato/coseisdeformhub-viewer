@@ -2,6 +2,21 @@
   "event_id": "us6000iv6c",
   "job_id": "m_67_60_km_ssw_of_boca_chica_panama-D011",
   "event_title": "M 6.7 - 60 km SSW of Boca Chica, Panama",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -1.0567,
+      1.0567
+    ],
+    "range": [
+      -0.8736,
+      0.8736
+    ],
+    "azimuth": [
+      -2.6314,
+      2.6314
+    ]
+  },
   "orbit": "descending",
   "track": "011",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2022/m_67_60_km_ssw_of_boca_chica_panama_us6000iv6c/S1-COSEIS_SAR-D-R-011-tops-20221024_20221012-111532-00083W_00006N-PP-6be0-v1_0_0/S1-COSEIS_SAR-D-R-011-tops-20221024_20221012-111532-00083W_00006N-PP-6be0-v1_0_0.nc",

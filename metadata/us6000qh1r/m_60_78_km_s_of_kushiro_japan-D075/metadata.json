@@ -2,6 +2,21 @@
   "event_id": "us6000qh1r",
   "job_id": "m_60_78_km_s_of_kushiro_japan-D075",
   "event_title": "M 6.0 - 78 km S of Kushiro, Japan",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.0672,
+      0.0672
+    ],
+    "range": [
+      -1.7472,
+      1.7472
+    ],
+    "azimuth": [
+      -3.9419,
+      3.9419
+    ]
+  },
   "orbit": "descending",
   "track": "075",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2025/m_60_78_km_s_of_kushiro_japan_us6000qh1r/S1-COSEIS_SAR-D-R-075-tops-20250602_20250521-202529-00144E_00041N-PP-395a-v1_0_0/S1-COSEIS_SAR-D-R-075-tops-20250602_20250521-202529-00144E_00041N-PP-395a-v1_0_0.nc",

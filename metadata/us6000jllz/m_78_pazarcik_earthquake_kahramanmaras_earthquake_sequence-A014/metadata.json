@@ -2,6 +2,21 @@
   "event_id": "us6000jllz",
   "job_id": "m_78_pazarcik_earthquake_kahramanmaras_earthquake_sequence-A014",
   "event_title": "M 7.8 - Pazarcik earthquake, Kahramanmaras earthquake sequence",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -1.5323,
+      1.5323
+    ],
+    "range": [
+      -2.0384,
+      2.0384
+    ],
+    "azimuth": [
+      -4.8203,
+      4.8203
+    ]
+  },
   "orbit": "ascending",
   "track": "014",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2023/m_78_pazarcik_earthquake_kahramanmaras_earthquake_sequence_us6000jllz/S1-COSEIS_SAR-A-R-014-tops-20230209_20230128-153423-00034E_00035N-PP-2adf-v1_0_0/S1-COSEIS_SAR-A-R-014-tops-20230209_20230128-153423-00034E_00035N-PP-2adf-v1_0_0.nc",

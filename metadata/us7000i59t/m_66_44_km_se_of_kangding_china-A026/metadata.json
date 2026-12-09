@@ -2,6 +2,21 @@
   "event_id": "us7000i59t",
   "job_id": "m_66_44_km_se_of_kangding_china-A026",
   "event_title": "M 6.6 - 44 km SE of Kangding, China",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1395,
+      0.1395
+    ],
+    "range": [
+      -1.0192,
+      1.0192
+    ],
+    "azimuth": [
+      -3.0697,
+      3.0697
+    ]
+  },
   "orbit": "ascending",
   "track": "026",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2022/m_66_44_km_se_of_kangding_china_us7000i59t/S1-COSEIS_SAR-A-R-026-tops-20220907_20220826-111713-00100E_00028N-PP-c935-v1_0_0/S1-COSEIS_SAR-A-R-026-tops-20220907_20220826-111713-00100E_00028N-PP-c935-v1_0_0.nc",

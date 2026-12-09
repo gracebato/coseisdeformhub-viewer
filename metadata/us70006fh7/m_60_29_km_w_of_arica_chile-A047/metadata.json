@@ -2,14 +2,29 @@
   "event_id": "us70006fh7",
   "job_id": "m_60_29_km_w_of_arica_chile-A047",
   "event_title": "M 6.0 - 29 km W of Arica, Chile",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1708,
+      0.1708
+    ],
+    "range": [
+      -0.546,
+      0.546
+    ],
+    "azimuth": [
+      -0.6567,
+      0.6567
+    ]
+  },
   "orbit": "ascending",
   "track": "047",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2019/m_60_29_km_w_of_arica_chile_us70006fh7/S1-COSEIS_SAR-A-R-047-tops-20191205_20191123-231556-00073W_00021S-PP-df86-v1_0_0/S1-COSEIS_SAR-A-R-047-tops-20191205_20191123-231556-00073W_00021S-PP-df86-v1_0_0.nc",
   "stats": {
-    "min": -0.3416405916213989,
-    "max": 0.20960958302021027,
-    "mean": -0.07470667937121661,
-    "std": 0.07624859359362293
+    "min": -0.2608179450035095,
+    "max": 0.00021017208928242326,
+    "mean": -0.137502521276474,
+    "std": 0.01955747790634632
   },
   "bounds": {
     "lon_min": -72.728015649,

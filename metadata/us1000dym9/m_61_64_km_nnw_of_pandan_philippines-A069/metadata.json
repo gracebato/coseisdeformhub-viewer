@@ -2,6 +2,21 @@
   "event_id": "us1000dym9",
   "job_id": "m_61_64_km_nnw_of_pandan_philippines-A069",
   "event_title": "M 6.1 - 64 km NNW of Pandan, Philippines",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1224,
+      0.1224
+    ],
+    "range": [
+      -0.8736,
+      0.8736
+    ],
+    "azimuth": [
+      -2.8507,
+      2.8507
+    ]
+  },
   "orbit": "ascending",
   "track": "069",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2018/m_61_64_km_nnw_of_pandan_philippines_us1000dym9/S1-COSEIS_SAR-A-R-069-tops-20180516_20180504-095747-00122E_00012N-PP-4f05-v1_0_0/S1-COSEIS_SAR-A-R-069-tops-20180516_20180504-095747-00122E_00012N-PP-4f05-v1_0_0.nc",

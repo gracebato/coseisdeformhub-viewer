@@ -2,6 +2,21 @@
   "event_id": "us7000f93v",
   "job_id": "m_70_acapulco_mexico-D041",
   "event_title": "M 7.0 - Acapulco, Mexico",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1123,
+      0.1123
+    ],
+    "range": [
+      -1.0192,
+      1.0192
+    ],
+    "azimuth": [
+      -3.2896,
+      3.2896
+    ]
+  },
   "orbit": "descending",
   "track": "041",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2021/m_70_acapulco_mexico_us7000f93v/S1-COSEIS_SAR-D-R-041-tops-20210913_20210907-123507-00102W_00017N-PP-1b48-v1_0_0/S1-COSEIS_SAR-D-R-041-tops-20210913_20210907-123507-00102W_00017N-PP-1b48-v1_0_0.nc",

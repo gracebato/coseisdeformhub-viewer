@@ -2,6 +2,21 @@
   "event_id": "us6000f65h",
   "job_id": "m_72_nippes_haiti-A004",
   "event_title": "M 7.2 - Nippes, Haiti",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.246,
+      0.246
+    ],
+    "range": [
+      -1.092,
+      1.092
+    ],
+    "azimuth": [
+      -3.5082,
+      3.5082
+    ]
+  },
   "orbit": "ascending",
   "track": "004",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2021/m_72_nippes_haiti_us6000f65h/S1-COSEIS_SAR-A-R-004-tops-20210817_20210805-230147-00075W_00018N-PP-c3a7-v1_0_0/S1-COSEIS_SAR-A-R-004-tops-20210817_20210805-230147-00075W_00018N-PP-c3a7-v1_0_0.nc",

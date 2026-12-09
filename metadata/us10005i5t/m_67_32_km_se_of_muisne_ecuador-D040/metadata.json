@@ -2,14 +2,29 @@
   "event_id": "us10005i5t",
   "job_id": "m_67_32_km_se_of_muisne_ecuador-D040",
   "event_title": "M 6.7 - 32 km SE of Muisne, Ecuador",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.9367,
+      0.9367
+    ],
+    "range": [
+      -0.9464,
+      0.9464
+    ],
+    "azimuth": [
+      -2.8503,
+      2.8503
+    ]
+  },
   "orbit": "descending",
   "track": "040",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2016/m_67_32_km_se_of_muisne_ecuador_us10005i5t/S1-COSEIS_SAR-D-R-040-tops-20160518_20160506-110031-00081W_00002S-PP-d166-v1_0_0/S1-COSEIS_SAR-D-R-040-tops-20160518_20160506-110031-00081W_00002S-PP-d166-v1_0_0.nc",
   "stats": {
-    "min": -0.3379962146282196,
-    "max": 1.0706441402435303,
-    "mean": 0.5566569506557899,
-    "std": 0.29222804205022695
+    "min": 0.05073519051074982,
+    "max": 0.9801347851753235,
+    "mean": 0.7172183394432068,
+    "std": 0.12966197729110718
   },
   "bounds": {
     "lon_min": -80.901071343,

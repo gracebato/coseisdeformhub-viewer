@@ -2,6 +2,21 @@
   "event_id": "us7000nql2",
   "job_id": "m_63_239_km_wnw_of_cochrane_chile-D083",
   "event_title": "M 6.3 - 239 km WNW of Cochrane, Chile",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1105,
+      0.1105
+    ],
+    "range": [
+      -7.9715,
+      7.9715
+    ],
+    "azimuth": [
+      -23.7858,
+      23.7858
+    ]
+  },
   "orbit": "descending",
   "track": "083",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2024/m_63_239_km_wnw_of_cochrane_chile_us7000nql2/S1-COSEIS_SAR-D-R-083-tops-20241111_20241030-100008-00077W_00047S-PP-0d55-v1_0_0/S1-COSEIS_SAR-D-R-083-tops-20241111_20241030-100008-00077W_00047S-PP-0d55-v1_0_0.nc",

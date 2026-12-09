@@ -2,6 +2,21 @@
   "event_id": "us10001nj1",
   "job_id": "m_62_75_km_nw_of_tome_chile-D156",
   "event_title": "M 6.2 - 75 km NW of Tom\u00e9, Chile",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1185,
+      0.1185
+    ],
+    "range": [
+      -1.5652,
+      1.5652
+    ],
+    "azimuth": [
+      -1.9668,
+      1.9668
+    ]
+  },
   "orbit": "descending",
   "track": "156",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2015/m_62_75_km_nw_of_tome_chile_us10001nj1/S1-COSEIS_SAR-D-R-156-tops-20150402_20150309-100440-00075W_00038S-PP-dc2a-v1_0_0/S1-COSEIS_SAR-D-R-156-tops-20150402_20150309-100440-00075W_00038S-PP-dc2a-v1_0_0.nc",

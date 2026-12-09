@@ -2,6 +2,21 @@
   "event_id": "us7000fs08",
   "job_id": "m_60_150_km_ese_of_gorontalo_indonesia-A141",
   "event_title": "M 6.0 - 150 km ESE of Gorontalo, Indonesia",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.1353,
+      0.1353
+    ],
+    "range": [
+      -1.092,
+      1.092
+    ],
+    "azimuth": [
+      -2.6307,
+      2.6307
+    ]
+  },
   "orbit": "ascending",
   "track": "141",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2021/m_60_150_km_ese_of_gorontalo_indonesia_us7000fs08/S1-COSEIS_SAR-A-R-141-tops-20211113_20211101-100228-00123E_00001S-PP-491c-v1_0_0/S1-COSEIS_SAR-A-R-141-tops-20211113_20211101-100228-00123E_00001S-PP-491c-v1_0_0.nc",

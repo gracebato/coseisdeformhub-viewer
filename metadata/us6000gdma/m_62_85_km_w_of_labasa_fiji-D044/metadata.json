@@ -2,6 +2,21 @@
   "event_id": "us6000gdma",
   "job_id": "m_62_85_km_w_of_labasa_fiji-D044",
   "event_title": "M 6.2 - 85 km W of Labasa, Fiji",
+  "png_version": 2,
+  "color_limits": {
+    "los": [
+      -0.3749,
+      0.3749
+    ],
+    "range": [
+      -1.0192,
+      1.0192
+    ],
+    "azimuth": [
+      -3.285,
+      3.285
+    ]
+  },
   "orbit": "descending",
   "track": "044",
   "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2021/m_62_85_km_w_of_labasa_fiji_us6000gdma/S1-COSEIS_SAR-D-R-044-tops-20211230_20211218-174049-00177E_00018S-PP-98ac-v1_0_0/S1-COSEIS_SAR-D-R-044-tops-20211230_20211218-174049-00177E_00018S-PP-98ac-v1_0_0.nc",
