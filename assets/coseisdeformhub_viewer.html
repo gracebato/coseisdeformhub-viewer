@@ -1364,6 +1364,8 @@
             // PNGs are loaded via plain <img> tags, which don't need CORS, so
             // these can stay on the production data host.
             imageBaseUrl: 'https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/deformhub-viewer/pngs',
+            // Bump after regenerating PNGs so browsers and CloudFront fetch the new images.
+            imageVersion: 2,
         };
         // Served from a local checkout (python3 -m http.server): read catalog.json and metadata/ from
         // the checkout, so changes can be tried before they are deployed.
@@ -1392,7 +1394,7 @@
 
         function plotUrl(eventId, datasetId, type, overlay) {
             const filename = (type === 'wrapped' && overlay) ? 'wrapped_overlay.png' : `${type}.png`;
-            return `${DEFORMHUB_CONFIG.imageBaseUrl}/${eventId}/${datasetId}/${filename}`;
+            return `${DEFORMHUB_CONFIG.imageBaseUrl}/${eventId}/${datasetId}/${filename}?v=${DEFORMHUB_CONFIG.imageVersion}`;
         }
 
         // Global state
