@@ -2,7 +2,7 @@
   "event_id": "us6000iv6c",
   "job_id": "m_67_60_km_ssw_of_boca_chica_panama-A092",
   "event_title": "M 6.7 - 60 km SSW of Boca Chica, Panama",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.5339,

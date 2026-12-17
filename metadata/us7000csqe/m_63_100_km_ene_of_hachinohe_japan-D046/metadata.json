@@ -2,7 +2,7 @@
   "event_id": "us7000csqe",
   "job_id": "m_63_100_km_ene_of_hachinohe_japan-D046",
   "event_title": "M 6.3 - 100 km ENE of Hachinohe, Japan",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.1154,

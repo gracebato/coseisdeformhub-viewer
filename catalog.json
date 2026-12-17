@@ -24276,8 +24276,133 @@
         "pager_alert": "green"
       },
       "has_model": false
+    },
+    {
+      "event_id": "us6000u43g",
+      "name": "2026 M 7.0 - 189 km ENE of Nagqu, China",
+      "magnitude": 7,
+      "date": "2026-10-22",
+      "location": "M 7.0 - 189 km ENE of Nagqu, China",
+      "epicenter": {
+        "lat": 32.3376,
+        "lon": 93.7837
+      },
+      "bounds": {
+        "lon_min": 91.173650939,
+        "lon_max": 96.308931225,
+        "lat_min": 30.910235617,
+        "lat_max": 34.388293955
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_70_189_km_ene_of_nagqu_china-A070",
+          "name": "Ascending Track 070",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_70_189_km_ene_of_nagqu_china_us6000u43g/S1-COSEIS_SAR-A-R-070-tops-20261107_20261014-114151-00093E_00032N-PP-502f-v1_0_0/S1-COSEIS_SAR-A-R-070-tops-20261107_20261014-114151-00093E_00032N-PP-502f-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "070",
+          "orbit_direction": "ascending",
+          "date_range": "20261107 - 20261014",
+          "description": "Ascending Track 070"
+        },
+        {
+          "dataset_id": "m_70_189_km_ene_of_nagqu_china-A143",
+          "name": "Ascending Track 143",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_70_189_km_ene_of_nagqu_china_us6000u43g/S1-COSEIS_SAR-A-R-143-tops-20261031_20261019-115004-00091E_00031N-PP-c607-v1_0_0/S1-COSEIS_SAR-A-R-143-tops-20261031_20261019-115004-00091E_00031N-PP-c607-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "143",
+          "orbit_direction": "ascending",
+          "date_range": "20261031 - 20261019",
+          "description": "Ascending Track 143"
+        },
+        {
+          "dataset_id": "m_70_189_km_ene_of_nagqu_china-D077",
+          "name": "Descending Track 077",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_70_189_km_ene_of_nagqu_china_us6000u43g/S1-COSEIS_SAR-D-R-077-tops-20261107_20261014-234452-00092E_00031N-PP-0a56-v1_0_0/S1-COSEIS_SAR-D-R-077-tops-20261107_20261014-234452-00092E_00031N-PP-0a56-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "077",
+          "orbit_direction": "descending",
+          "date_range": "20261107 - 20261014",
+          "description": "Descending Track 077"
+        }
+      ],
+      "metadata": {
+        "depth_km": 18,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u43g",
+        "pager_alert": "orange"
+      },
+      "has_model": false
+    },
+    {
+      "event_id": "us6000u4jb",
+      "name": "2026 M 6.1 - 163 km NW of Port-Olry, Vanuatu",
+      "magnitude": 6.1,
+      "date": "2026-10-24",
+      "location": "M 6.1 - 163 km NW of Port-Olry, Vanuatu",
+      "epicenter": {
+        "lat": -14.1107,
+        "lon": 165.8938
+      },
+      "bounds": {
+        "lon_min": 165.194860467,
+        "lon_max": 167.940695997,
+        "lat_min": -16.209208123,
+        "lat_max": -14.032539715
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_61_163_km_nw_of_portolry_vanuatu-A154",
+          "name": "Ascending Track 154",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_61_163_km_nw_of_portolry_vanuatu_us6000u4jb/S1-COSEIS_SAR-A-R-154-tops-20261101_20261020-072149-00165E_00016S-PP-0e2f-v1_0_0/S1-COSEIS_SAR-A-R-154-tops-20261101_20261020-072149-00165E_00016S-PP-0e2f-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "154",
+          "orbit_direction": "ascending",
+          "date_range": "20261101 - 20261020",
+          "description": "Ascending Track 154"
+        }
+      ],
+      "metadata": {
+        "depth_km": 10,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4jb",
+        "pager_alert": "green"
+      },
+      "has_model": false
+    },
+    {
+      "event_id": "us7000tupl",
+      "name": "2026 M 6.0 - 165 km NW of Port-Olry, Vanuatu",
+      "magnitude": 6,
+      "date": "2026-11-01",
+      "location": "M 6.0 - 165 km NW of Port-Olry, Vanuatu",
+      "epicenter": {
+        "lat": -14.1689,
+        "lon": 165.8242
+      },
+      "bounds": {
+        "lon_min": 165.194860467,
+        "lon_max": 167.940695997,
+        "lat_min": -16.209485901,
+        "lat_max": -14.032539715
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_60_165_km_nw_of_portolry_vanuatu-A154",
+          "name": "Ascending Track 154",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_60_164_km_nw_of_portolry_vanuatu_us7000tupl/S1-COSEIS_SAR-A-R-154-tops-20261113_20261101-072148-00165E_00016S-PP-0719-v1_0_0/S1-COSEIS_SAR-A-R-154-tops-20261113_20261101-072148-00165E_00016S-PP-0719-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "154",
+          "orbit_direction": "ascending",
+          "date_range": "20261113 - 20261101",
+          "description": "Ascending Track 154"
+        }
+      ],
+      "metadata": {
+        "depth_km": 10,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tupl",
+        "pager_alert": "green"
+      },
+      "has_model": false
     }
   ],
-  "total_events": 396,
-  "total_datasets": 1118
+  "total_events": 399,
+  "total_datasets": 1123
 }

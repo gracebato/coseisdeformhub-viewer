@@ -2,7 +2,7 @@
   "event_id": "us6000pjny",
   "job_id": "m_68_15_km_se_of_miyazaki_japan-D090",
   "event_title": "M 6.8 - 15 km SE of Miyazaki, Japan",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.4567,

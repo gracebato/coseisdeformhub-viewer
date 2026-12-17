@@ -2,7 +2,7 @@
   "event_id": "us2000cifa",
   "job_id": "m_60_40_km_wsw_of_pyu_myanmar-D106",
   "event_title": "M 6.0 - 40 km WSW of Pyu, Myanmar",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.1638,

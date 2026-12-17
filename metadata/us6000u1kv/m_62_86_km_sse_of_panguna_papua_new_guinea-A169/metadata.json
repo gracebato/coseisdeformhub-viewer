@@ -2,7 +2,7 @@
   "event_id": "us6000u1kv",
   "job_id": "m_62_86_km_sse_of_panguna_papua_new_guinea-A169",
   "event_title": "M 6.2 - 86 km SSE of Panguna, Papua New Guinea",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.148,

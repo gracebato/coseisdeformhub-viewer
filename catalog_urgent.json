@@ -1,0 +1,3231 @@
+{
+  "events": [
+    {
+      "event_id": "us6000ti6x",
+      "name": "2026 M 6.3 - 32 km SW of Sarangani, Philippines",
+      "magnitude": 6.3,
+      "date": "2026-08-05",
+      "location": "M 6.3 - 32 km SW of Sarangani, Philippines",
+      "epicenter": {
+        "lat": 5.1799,
+        "lon": 125.2798
+      },
+      "bounds": {
+        "lon_min": 123.4495831535,
+        "lon_max": 128.0595817095,
+        "lat_min": 4.043891182500001,
+        "lat_max": 7.913057101500001
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_63_32_km_sw_of_sarangani_philippines-A069",
+          "name": "Ascending Track 069",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_63_32_km_sw_of_sarangani_philippines_us6000ti6x/S1-COSEIS_SAR_UR-A-R-069-tops-20260809_20260728-095536-00123E_00005N-PP-1a77-v1_0_0/S1-COSEIS_SAR_UR-A-R-069-tops-20260809_20260728-095536-00123E_00005N-PP-1a77-v1_0_0.nc",
+          "satellite": "Sentinel-1C_Sentinel-1C",
+          "track": "069",
+          "orbit_direction": "ascending",
+          "date_range": "20260809 - 20260728",
+          "description": "Ascending Track 069",
+          "product": "S1-COSEIS_SAR_UR-A-R-069-tops-20260809_20260728-095536-00123E_00005N-PP-1a77-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000ti6x",
+            "dataset_id": "m_63_32_km_sw_of_sarangani_philippines-A069",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_63_32_km_sw_of_sarangani_philippines_us6000ti6x/S1-COSEIS_SAR-A-R-069-tops-20260809_20260728-095536-00123E_00005N-PP-1a77-v1_0_0/S1-COSEIS_SAR-A-R-069-tops-20260809_20260728-095536-00123E_00005N-PP-1a77-v1_0_0.nc",
+            "same_pair": true,
+            "note": "Same dates, precise orbits"
+          },
+          "contains_events": [
+            "us6000ti6x",
+            "us6000tif5"
+          ]
+        },
+        {
+          "dataset_id": "m_63_32_km_sw_of_sarangani_philippines-A171",
+          "name": "Ascending Track 171",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_63_32_km_sw_of_sarangani_philippines_us6000ti6x/S1-COSEIS_SAR_UR-A-R-171-tops-20260816_20260623-094733-00125E_00006N-PP-9f57-v1_0_0/S1-COSEIS_SAR_UR-A-R-171-tops-20260816_20260623-094733-00125E_00006N-PP-9f57-v1_0_0.nc",
+          "satellite": "Sentinel-1C_Sentinel-1D",
+          "track": "171",
+          "orbit_direction": "ascending",
+          "date_range": "20260816 - 20260623",
+          "description": "Ascending Track 171",
+          "product": "S1-COSEIS_SAR_UR-A-R-171-tops-20260816_20260623-094733-00125E_00006N-PP-9f57-v1_0_0",
+          "orbits": {
+            "post": "restituted",
+            "pre": "precise"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000ti6x",
+            "dataset_id": "m_63_32_km_sw_of_sarangani_philippines-A171",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_63_32_km_sw_of_sarangani_philippines_us6000ti6x/S1-COSEIS_SAR-A-R-171-tops-20260816_20260804-094733-00125E_00006N-PP-2a0e-v1_0_0/S1-COSEIS_SAR-A-R-171-tops-20260816_20260804-094733-00125E_00006N-PP-2a0e-v1_0_0.nc",
+            "same_pair": false,
+            "note": "Precise orbits, historic-mode pair 20260816 / 20260804"
+          },
+          "contains_events": [
+            "us6000ti6x",
+            "us6000tif5"
+          ]
+        },
+        {
+          "dataset_id": "m_63_32_km_sw_of_sarangani_philippines-D163",
+          "name": "Descending Track 163",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_63_32_km_sw_of_sarangani_philippines_us6000ti6x/S1-COSEIS_SAR_UR-D-R-163-tops-20260809_20260728-212420-00124E_00004N-PP-7e08-v1_0_0/S1-COSEIS_SAR_UR-D-R-163-tops-20260809_20260728-212420-00124E_00004N-PP-7e08-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "163",
+          "orbit_direction": "descending",
+          "date_range": "20260809 - 20260728",
+          "description": "Descending Track 163",
+          "product": "S1-COSEIS_SAR_UR-D-R-163-tops-20260809_20260728-212420-00124E_00004N-PP-7e08-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000ti6x",
+            "dataset_id": "m_63_32_km_sw_of_sarangani_philippines-D163",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_63_32_km_sw_of_sarangani_philippines_us6000ti6x/S1-COSEIS_SAR-D-R-163-tops-20260809_20260728-212420-00124E_00004N-PP-7e08-v1_0_0/S1-COSEIS_SAR-D-R-163-tops-20260809_20260728-212420-00124E_00004N-PP-7e08-v1_0_0.nc",
+            "same_pair": true,
+            "note": "Same dates, precise orbits"
+          },
+          "contains_events": [
+            "us6000ti6x",
+            "us6000tif5"
+          ]
+        }
+      ],
+      "metadata": {
+        "depth_km": 10,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ti6x",
+        "pager_alert": "green"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_63_32_km_sw_of_sarangani_philippines_us6000ti6x",
+      "related_events": [
+        {
+          "event_id": "us6000tif5",
+          "name": "M 5.6 - 41 km SW of Sarangani, Philippines",
+          "magnitude": 5.6,
+          "time": "2026-08-05 21:41:27 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 17.5,
+          "distance_km": 9,
+          "epicenter": {
+            "lat": 5.117,
+            "lon": 125.2281
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tif5",
+          "has_own_entry": false
+        }
+      ],
+      "production": {
+        "status": "available",
+        "note": "Available in the Archive tab"
+      }
+    },
+    {
+      "event_id": "aka2026powmkf",
+      "name": "2026 M 5.6 - 57 km WNW of Skwentna, Alaska",
+      "magnitude": 5.6,
+      "date": "2026-08-08",
+      "location": "M 5.6 - 57 km WNW of Skwentna, Alaska",
+      "epicenter": {
+        "lat": 62.269,
+        "lon": -152.314
+      },
+      "bounds": {
+        "lon_min": -158.3045836115,
+        "lon_max": -148.6520858725,
+        "lat_min": 60.1896844575,
+        "lat_max": 62.967183746500005
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_56_57_km_wnw_of_skwentna_alaska-A036",
+          "name": "Ascending Track 036",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_56_57_km_wnw_of_skwentna_alaska_aka2026powmkf/S1-COSEIS_SAR_UR-A-R-036-tops-20260819_20260807-035234-00157W_00061N-PP-56f7-v1_0_0/S1-COSEIS_SAR_UR-A-R-036-tops-20260819_20260807-035234-00157W_00061N-PP-56f7-v1_0_0.nc",
+          "satellite": "Sentinel-1C_Sentinel-1C",
+          "track": "036",
+          "orbit_direction": "ascending",
+          "date_range": "20260819 - 20260807",
+          "description": "Ascending Track 036",
+          "product": "S1-COSEIS_SAR_UR-A-R-036-tops-20260819_20260807-035234-00157W_00061N-PP-56f7-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_56_57_km_wnw_of_skwentna_alaska-D102",
+          "name": "Descending Track 102",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_56_57_km_wnw_of_skwentna_alaska_aka2026powmkf/S1-COSEIS_SAR_UR-D-R-102-tops-20260817_20260805-164527-00158W_00060N-PP-76af-v1_0_0/S1-COSEIS_SAR_UR-D-R-102-tops-20260817_20260805-164527-00158W_00060N-PP-76af-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "102",
+          "orbit_direction": "descending",
+          "date_range": "20260817 - 20260805",
+          "description": "Descending Track 102",
+          "product": "S1-COSEIS_SAR_UR-D-R-102-tops-20260817_20260805-164527-00158W_00060N-PP-76af-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_56_57_km_wnw_of_skwentna_alaska-D131",
+          "name": "Descending Track 131",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_56_57_km_wnw_of_skwentna_alaska_aka2026powmkf/S1-COSEIS_SAR_UR-D-R-131-tops-20260819_20260726-162856-00154W_00061N-PP-5fe7-v1_0_0/S1-COSEIS_SAR_UR-D-R-131-tops-20260819_20260726-162856-00154W_00061N-PP-5fe7-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "131",
+          "orbit_direction": "descending",
+          "date_range": "20260819 - 20260726",
+          "description": "Descending Track 131",
+          "product": "S1-COSEIS_SAR_UR-D-R-131-tops-20260819_20260726-162856-00154W_00061N-PP-5fe7-v1_0_0",
+          "orbits": {
+            "pre": "precise",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        }
+      ],
+      "metadata": {
+        "depth_km": 10,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026powmkf",
+        "pager_alert": null
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_56_57_km_wnw_of_skwentna_alaska_aka2026powmkf",
+      "production": {
+        "status": "not_planned",
+        "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+      }
+    },
+    {
+      "event_id": "us6000tkt2",
+      "name": "2026 M 7.8 - 66 km NNW of Ende, Indonesia",
+      "magnitude": 7.8,
+      "date": "2026-08-14",
+      "location": "M 7.8 - 66 km NNW of Ende, Indonesia",
+      "epicenter": {
+        "lat": -8.3358,
+        "lon": 121.3446
+      },
+      "bounds": {
+        "lon_min": 118.3337494665,
+        "lon_max": 123.6612485355,
+        "lat_min": -10.0661083735,
+        "lat_max": -6.4811094075
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_77_68_km_nnw_of_ende_indonesia-A010",
+          "name": "Ascending Track 010",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_77_68_km_nnw_of_ende_indonesia_us6000tkt2/S1-COSEIS_SAR_UR-A-R-010-tops-20260823_20260617-102430-00118E_00009S-PP-3409-v1_0_0/S1-COSEIS_SAR_UR-A-R-010-tops-20260823_20260617-102430-00118E_00009S-PP-3409-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1A",
+          "track": "010",
+          "orbit_direction": "ascending",
+          "date_range": "20260823 - 20260617",
+          "description": "Ascending Track 010",
+          "product": "S1-COSEIS_SAR_UR-A-R-010-tops-20260823_20260617-102430-00118E_00009S-PP-3409-v1_0_0",
+          "orbits": {
+            "pre": "precise",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000tkt2",
+            "dataset_id": "m_78_66_km_nnw_of_ende_indonesia-A010",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_78_66_km_nnw_of_ende_indonesia_us6000tkt2/S1-COSEIS_SAR-A-R-010-tops-20260823_20260617-102444-00118E_00009S-PP-4b25-v1_0_0/S1-COSEIS_SAR-A-R-010-tops-20260823_20260617-102444-00118E_00009S-PP-4b25-v1_0_0.nc",
+            "same_pair": true,
+            "note": "Same dates, precise orbits"
+          },
+          "contains_events": [
+            "us6000tkt2",
+            "us6000tkta",
+            "us6000tkub",
+            "us6000tkuf",
+            "us6000tl6a",
+            "us6000tlxq",
+            "us6000tm0u",
+            "us6000tm1j"
+          ]
+        },
+        {
+          "dataset_id": "m_77_68_km_nnw_of_ende_indonesia-A112",
+          "name": "Ascending Track 112",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_77_68_km_nnw_of_ende_indonesia_us6000tkt2/S1-COSEIS_SAR_UR-A-R-112-tops-20260818_20260806-101629-00120E_00010S-PP-2580-v1_0_0/S1-COSEIS_SAR_UR-A-R-112-tops-20260818_20260806-101629-00120E_00010S-PP-2580-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "112",
+          "orbit_direction": "ascending",
+          "date_range": "20260818 - 20260806",
+          "description": "Ascending Track 112",
+          "product": "S1-COSEIS_SAR_UR-A-R-112-tops-20260818_20260806-101629-00120E_00010S-PP-2580-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000tkt2",
+            "dataset_id": "m_78_66_km_nnw_of_ende_indonesia-A112",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_78_66_km_nnw_of_ende_indonesia_us6000tkt2/S1-COSEIS_SAR-A-R-112-tops-20260818_20260806-101629-00120E_00010S-PP-2580-v1_0_0/S1-COSEIS_SAR-A-R-112-tops-20260818_20260806-101629-00120E_00010S-PP-2580-v1_0_0.nc",
+            "same_pair": true,
+            "note": "Same dates, precise orbits"
+          },
+          "contains_events": [
+            "us6000tkt2",
+            "us6000tkta",
+            "us6000tkub",
+            "us6000tku7",
+            "us6000tkuc",
+            "us6000tkuf",
+            "us6000tl6a"
+          ]
+        },
+        {
+          "dataset_id": "m_77_68_km_nnw_of_ende_indonesia-D061",
+          "name": "Descending Track 061",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_77_68_km_nnw_of_ende_indonesia_us6000tkt2/S1-COSEIS_SAR_UR-D-R-061-tops-20260820_20260802-213559-00119E_00010S-PP-f0c8-v1_0_0/S1-COSEIS_SAR_UR-D-R-061-tops-20260820_20260802-213559-00119E_00010S-PP-f0c8-v1_0_0.nc",
+          "satellite": "Sentinel-1C_Sentinel-1D",
+          "track": "061",
+          "orbit_direction": "descending",
+          "date_range": "20260820 - 20260802",
+          "description": "Descending Track 061",
+          "product": "S1-COSEIS_SAR_UR-D-R-061-tops-20260820_20260802-213559-00119E_00010S-PP-f0c8-v1_0_0",
+          "orbits": {
+            "post": "precise",
+            "pre": "precise"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000tkt2",
+            "dataset_id": "m_78_66_km_nnw_of_ende_indonesia-D061",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_78_66_km_nnw_of_ende_indonesia_us6000tkt2/S1-COSEIS_SAR-D-R-061-tops-20260820_20260802-213559-00119E_00010S-PP-f0c8-v1_0_0/S1-COSEIS_SAR-D-R-061-tops-20260820_20260802-213559-00119E_00010S-PP-f0c8-v1_0_0.nc",
+            "same_pair": true,
+            "note": "Same dates, precise orbits"
+          },
+          "contains_events": [
+            "us6000tkt2",
+            "us6000tkta",
+            "us6000tkub",
+            "us6000tku7",
+            "us6000tkuc",
+            "us6000tkuf",
+            "us6000tl6a",
+            "us6000tlxq",
+            "us6000tm0u",
+            "us6000tm1j"
+          ]
+        },
+        {
+          "dataset_id": "m_77_68_km_nnw_of_ende_indonesia-D163",
+          "name": "Descending Track 163",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_77_68_km_nnw_of_ende_indonesia_us6000tkt2/S1-COSEIS_SAR_UR-D-R-163-tops-20260821_20260809-212806-00121E_00010S-PP-3007-v1_0_0/S1-COSEIS_SAR_UR-D-R-163-tops-20260821_20260809-212806-00121E_00010S-PP-3007-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "163",
+          "orbit_direction": "descending",
+          "date_range": "20260821 - 20260809",
+          "description": "Descending Track 163",
+          "product": "S1-COSEIS_SAR_UR-D-R-163-tops-20260821_20260809-212806-00121E_00010S-PP-3007-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000tkt2",
+            "dataset_id": "m_78_66_km_nnw_of_ende_indonesia-D163",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_78_66_km_nnw_of_ende_indonesia_us6000tkt2/S1-COSEIS_SAR-D-R-163-tops-20260821_20260809-212806-00121E_00010S-PP-3007-v1_0_0/S1-COSEIS_SAR-D-R-163-tops-20260821_20260809-212806-00121E_00010S-PP-3007-v1_0_0.nc",
+            "same_pair": true,
+            "note": "Same dates, precise orbits"
+          },
+          "contains_events": [
+            "us6000tkt2",
+            "us6000tkub",
+            "us6000tku7",
+            "us6000tkuc",
+            "us6000tlxq",
+            "us6000tm1j"
+          ]
+        }
+      ],
+      "metadata": {
+        "depth_km": 10,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tkt2",
+        "pager_alert": "orange"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_77_68_km_nnw_of_ende_indonesia_us6000tkt2",
+      "related_events": [
+        {
+          "event_id": "us6000tkta",
+          "name": "M 5.9 - 40 km NE of Labuan Bajo, Indonesia",
+          "magnitude": 5.9,
+          "time": "2026-08-14 22:13:50 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 0.3,
+          "distance_km": 132,
+          "epicenter": {
+            "lat": -8.2393,
+            "lon": 120.1488
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tkta",
+          "has_own_entry": true
+        },
+        {
+          "event_id": "us6000tkub",
+          "name": "M 5.5 - 62 km ENE of Ruteng, Indonesia",
+          "magnitude": 5.5,
+          "time": "2026-08-14 22:16:59 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 0.3,
+          "distance_km": 40,
+          "epicenter": {
+            "lat": -8.4867,
+            "lon": 121.0158
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tkub",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000tku7",
+          "name": "M 5.6 - 49 km NNW of Ende, Indonesia",
+          "magnitude": 5.6,
+          "time": "2026-08-14 22:18:07 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 0.3,
+          "distance_km": 17,
+          "epicenter": {
+            "lat": -8.4444,
+            "lon": 121.4566
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tku7",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000tkuc",
+          "name": "M 6.1 - 62 km N of Ende, Indonesia",
+          "magnitude": 6.1,
+          "time": "2026-08-14 22:28:37 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 0.5,
+          "distance_km": 25,
+          "epicenter": {
+            "lat": -8.2904,
+            "lon": 121.5625
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tkuc",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000tkuf",
+          "name": "M 5.5 - 28 km NE of Labuan Bajo, Indonesia",
+          "magnitude": 5.5,
+          "time": "2026-08-14 22:37:17 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 0.6,
+          "distance_km": 144,
+          "epicenter": {
+            "lat": -8.2816,
+            "lon": 120.0343
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tkuf",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000tl6a",
+          "name": "M 5.5 - 78 km N of Ruteng, Indonesia",
+          "magnitude": 5.5,
+          "time": "2026-08-16 06:51:46 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 32.9,
+          "distance_km": 98,
+          "epicenter": {
+            "lat": -7.9122,
+            "lon": 120.5641
+          },
+          "depth_km": 11,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tl6a",
+          "has_own_entry": true
+        },
+        {
+          "event_id": "us6000tlxq",
+          "name": "M 5.5 - 48 km N of Ruteng, Indonesia",
+          "magnitude": 5.5,
+          "time": "2026-08-19 16:17:38 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 114.3,
+          "distance_km": 90,
+          "epicenter": {
+            "lat": -8.1835,
+            "lon": 120.5455
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tlxq",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000tm0u",
+          "name": "M 5.7 - 31 km NNE of Ruteng, Indonesia",
+          "magnitude": 5.7,
+          "time": "2026-08-19 22:45:17 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 120.8,
+          "distance_km": 88,
+          "epicenter": {
+            "lat": -8.3418,
+            "lon": 120.5442
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tm0u",
+          "has_own_entry": true
+        },
+        {
+          "event_id": "us6000tm1j",
+          "name": "M 5.6 - 42 km N of Ruteng, Indonesia",
+          "magnitude": 5.6,
+          "time": "2026-08-20 02:46:58 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 124.8,
+          "distance_km": 90,
+          "epicenter": {
+            "lat": -8.2328,
+            "lon": 120.5308
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tm1j",
+          "has_own_entry": false
+        }
+      ],
+      "production": {
+        "status": "available",
+        "note": "Available in the Archive tab"
+      },
+      "included_in": [
+        {
+          "event_id": "us6000tm0u",
+          "name": "M 5.7 - 31 km NNE of Ruteng, Indonesia",
+          "relation": "mainshock",
+          "datasets": 1
+        },
+        {
+          "event_id": "us6000tkta",
+          "name": "M 5.9 - 40 km NE of Labuan Bajo, Indonesia",
+          "relation": "mainshock",
+          "datasets": 1
+        },
+        {
+          "event_id": "us6000tl6a",
+          "name": "M 5.5 - 78 km N of Ruteng, Indonesia",
+          "relation": "mainshock",
+          "datasets": 2
+        }
+      ]
+    },
+    {
+      "event_id": "us6000tkta",
+      "name": "2026 M 5.9 - 40 km NE of Labuan Bajo, Indonesia",
+      "magnitude": 5.9,
+      "date": "2026-08-14",
+      "location": "M 5.9 - 40 km NE of Labuan Bajo, Indonesia",
+      "epicenter": {
+        "lat": -8.2393,
+        "lon": 120.1488
+      },
+      "bounds": {
+        "lon_min": 118.3337494665,
+        "lon_max": 121.0170817265,
+        "lat_min": -9.2936086825,
+        "lat_max": -7.3019428125
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_59_36_km_ne_of_labuan_bajo_indonesia-A010",
+          "name": "Ascending Track 010",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_59_36_km_ne_of_labuan_bajo_indonesia_us6000tkta/S1-COSEIS_SAR_UR-A-R-010-tops-20260823_20260617-102444-00118E_00009S-PP-4b25-v1_0_0/S1-COSEIS_SAR_UR-A-R-010-tops-20260823_20260617-102444-00118E_00009S-PP-4b25-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1A",
+          "track": "010",
+          "orbit_direction": "ascending",
+          "date_range": "20260823 - 20260617",
+          "description": "Ascending Track 010",
+          "product": "S1-COSEIS_SAR_UR-A-R-010-tops-20260823_20260617-102444-00118E_00009S-PP-4b25-v1_0_0",
+          "orbits": {
+            "pre": "precise",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000tkt2",
+            "dataset_id": "m_78_66_km_nnw_of_ende_indonesia-A010",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_78_66_km_nnw_of_ende_indonesia_us6000tkt2/S1-COSEIS_SAR-A-R-010-tops-20260823_20260617-102444-00118E_00009S-PP-4b25-v1_0_0/S1-COSEIS_SAR-A-R-010-tops-20260823_20260617-102444-00118E_00009S-PP-4b25-v1_0_0.nc",
+            "same_pair": true,
+            "note": "Same dates, precise orbits"
+          },
+          "contains_events": [
+            "us6000tkt2",
+            "us6000tkta",
+            "us6000tkub",
+            "us6000tkuf",
+            "us6000tl6a",
+            "us6000tlxq",
+            "us6000tm0u",
+            "us6000tm1j"
+          ]
+        }
+      ],
+      "metadata": {
+        "depth_km": 10,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tkta",
+        "pager_alert": "green"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_59_36_km_ne_of_labuan_bajo_indonesia_us6000tkta",
+      "sequence_role": "aftershock",
+      "mainshock_id": "us6000tkt2",
+      "related_events": [
+        {
+          "event_id": "us6000tkt2",
+          "name": "M 7.8 - 66 km NNW of Ende, Indonesia",
+          "magnitude": 7.8,
+          "time": "2026-08-14 21:58:21 UTC",
+          "relation": "mainshock",
+          "hours_from_mainshock": -0.3,
+          "distance_km": 132,
+          "epicenter": {
+            "lat": -8.3358,
+            "lon": 121.3446
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tkt2",
+          "has_own_entry": true
+        },
+        {
+          "event_id": "us6000tkub",
+          "name": "M 5.5 - 62 km ENE of Ruteng, Indonesia",
+          "magnitude": 5.5,
+          "time": "2026-08-14 22:16:59 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 0.1,
+          "distance_km": 99,
+          "epicenter": {
+            "lat": -8.4867,
+            "lon": 121.0158
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tkub",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000tkuf",
+          "name": "M 5.5 - 28 km NE of Labuan Bajo, Indonesia",
+          "magnitude": 5.5,
+          "time": "2026-08-14 22:37:17 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 0.4,
+          "distance_km": 13,
+          "epicenter": {
+            "lat": -8.2816,
+            "lon": 120.0343
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tkuf",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000tl6a",
+          "name": "M 5.5 - 78 km N of Ruteng, Indonesia",
+          "magnitude": 5.5,
+          "time": "2026-08-16 06:51:46 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 32.6,
+          "distance_km": 58,
+          "epicenter": {
+            "lat": -7.9122,
+            "lon": 120.5641
+          },
+          "depth_km": 11,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tl6a",
+          "has_own_entry": true
+        },
+        {
+          "event_id": "us6000tlxq",
+          "name": "M 5.5 - 48 km N of Ruteng, Indonesia",
+          "magnitude": 5.5,
+          "time": "2026-08-19 16:17:38 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 114.1,
+          "distance_km": 44,
+          "epicenter": {
+            "lat": -8.1835,
+            "lon": 120.5455
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tlxq",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000tm0u",
+          "name": "M 5.7 - 31 km NNE of Ruteng, Indonesia",
+          "magnitude": 5.7,
+          "time": "2026-08-19 22:45:17 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 120.5,
+          "distance_km": 45,
+          "epicenter": {
+            "lat": -8.3418,
+            "lon": 120.5442
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tm0u",
+          "has_own_entry": true
+        },
+        {
+          "event_id": "us6000tm1j",
+          "name": "M 5.6 - 42 km N of Ruteng, Indonesia",
+          "magnitude": 5.6,
+          "time": "2026-08-20 02:46:58 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 124.6,
+          "distance_km": 42,
+          "epicenter": {
+            "lat": -8.2328,
+            "lon": 120.5308
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tm1j",
+          "has_own_entry": false
+        }
+      ],
+      "production": {
+        "status": "available",
+        "note": "Available in the Archive tab"
+      },
+      "included_in": [
+        {
+          "event_id": "us6000tkt2",
+          "name": "M 7.8 - 66 km NNW of Ende, Indonesia",
+          "relation": "aftershock",
+          "datasets": 3
+        },
+        {
+          "event_id": "us6000tm0u",
+          "name": "M 5.7 - 31 km NNE of Ruteng, Indonesia",
+          "relation": "aftershock",
+          "datasets": 1
+        },
+        {
+          "event_id": "us6000tl6a",
+          "name": "M 5.5 - 78 km N of Ruteng, Indonesia",
+          "relation": "aftershock",
+          "datasets": 2
+        }
+      ]
+    },
+    {
+      "event_id": "us6000tl6a",
+      "name": "2026 M 5.5 - 78 km N of Ruteng, Indonesia",
+      "magnitude": 5.5,
+      "date": "2026-08-16",
+      "location": "M 5.5 - 78 km N of Ruteng, Indonesia",
+      "epicenter": {
+        "lat": -7.9122,
+        "lon": 120.5641
+      },
+      "bounds": {
+        "lon_min": 118.3337494665,
+        "lon_max": 122.9087484365,
+        "lat_min": -9.2936086825,
+        "lat_max": -6.5786097685
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_55_76_km_n_of_ruteng_indonesia-A010",
+          "name": "Ascending Track 010",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_55_76_km_n_of_ruteng_indonesia_us6000tl6a/S1-COSEIS_SAR_UR-A-R-010-tops-20260823_20260617-102456-00118E_00009S-PP-5d11-v1_0_0/S1-COSEIS_SAR_UR-A-R-010-tops-20260823_20260617-102456-00118E_00009S-PP-5d11-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1A",
+          "track": "010",
+          "orbit_direction": "ascending",
+          "date_range": "20260823 - 20260617",
+          "description": "Ascending Track 010",
+          "product": "S1-COSEIS_SAR_UR-A-R-010-tops-20260823_20260617-102456-00118E_00009S-PP-5d11-v1_0_0",
+          "orbits": {
+            "pre": "precise",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000tkt2",
+            "dataset_id": "m_78_66_km_nnw_of_ende_indonesia-A010",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_78_66_km_nnw_of_ende_indonesia_us6000tkt2/S1-COSEIS_SAR-A-R-010-tops-20260823_20260617-102444-00118E_00009S-PP-4b25-v1_0_0/S1-COSEIS_SAR-A-R-010-tops-20260823_20260617-102444-00118E_00009S-PP-4b25-v1_0_0.nc",
+            "same_pair": true,
+            "note": "Same dates, precise orbits"
+          },
+          "contains_events": [
+            "us6000tkt2",
+            "us6000tkta",
+            "us6000tkub",
+            "us6000tkuf",
+            "us6000tl6a",
+            "us6000tlxq",
+            "us6000tm0u",
+            "us6000tm1j"
+          ]
+        },
+        {
+          "dataset_id": "m_55_76_km_n_of_ruteng_indonesia-A112",
+          "name": "Ascending Track 112",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_55_76_km_n_of_ruteng_indonesia_us6000tl6a/S1-COSEIS_SAR_UR-A-R-112-tops-20260818_20260806-101641-00120E_00009S-PP-ff44-v1_0_0/S1-COSEIS_SAR_UR-A-R-112-tops-20260818_20260806-101641-00120E_00009S-PP-ff44-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "112",
+          "orbit_direction": "ascending",
+          "date_range": "20260818 - 20260806",
+          "description": "Ascending Track 112",
+          "product": "S1-COSEIS_SAR_UR-A-R-112-tops-20260818_20260806-101641-00120E_00009S-PP-ff44-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000tkt2",
+            "dataset_id": "m_78_66_km_nnw_of_ende_indonesia-A112",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_78_66_km_nnw_of_ende_indonesia_us6000tkt2/S1-COSEIS_SAR-A-R-112-tops-20260818_20260806-101629-00120E_00010S-PP-2580-v1_0_0/S1-COSEIS_SAR-A-R-112-tops-20260818_20260806-101629-00120E_00010S-PP-2580-v1_0_0.nc",
+            "same_pair": true,
+            "note": "Same dates, precise orbits"
+          },
+          "contains_events": [
+            "us6000tkt2",
+            "us6000tkta",
+            "us6000tkub",
+            "us6000tku7",
+            "us6000tkuc",
+            "us6000tkuf",
+            "us6000tl6a"
+          ]
+        }
+      ],
+      "metadata": {
+        "depth_km": 11,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tl6a",
+        "pager_alert": "green"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_55_76_km_n_of_ruteng_indonesia_us6000tl6a",
+      "sequence_role": "aftershock",
+      "mainshock_id": "us6000tkt2",
+      "related_events": [
+        {
+          "event_id": "us6000tkt2",
+          "name": "M 7.8 - 66 km NNW of Ende, Indonesia",
+          "magnitude": 7.8,
+          "time": "2026-08-14 21:58:21 UTC",
+          "relation": "mainshock",
+          "hours_from_mainshock": -32.9,
+          "distance_km": 98,
+          "epicenter": {
+            "lat": -8.3358,
+            "lon": 121.3446
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tkt2",
+          "has_own_entry": true
+        },
+        {
+          "event_id": "us6000tkta",
+          "name": "M 5.9 - 40 km NE of Labuan Bajo, Indonesia",
+          "magnitude": 5.9,
+          "time": "2026-08-14 22:13:50 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": -32.6,
+          "distance_km": 58,
+          "epicenter": {
+            "lat": -8.2393,
+            "lon": 120.1488
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tkta",
+          "has_own_entry": true
+        },
+        {
+          "event_id": "us6000tkub",
+          "name": "M 5.5 - 62 km ENE of Ruteng, Indonesia",
+          "magnitude": 5.5,
+          "time": "2026-08-14 22:16:59 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": -32.6,
+          "distance_km": 81,
+          "epicenter": {
+            "lat": -8.4867,
+            "lon": 121.0158
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tkub",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000tku7",
+          "name": "M 5.6 - 49 km NNW of Ende, Indonesia",
+          "magnitude": 5.6,
+          "time": "2026-08-14 22:18:07 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": -32.6,
+          "distance_km": 115,
+          "epicenter": {
+            "lat": -8.4444,
+            "lon": 121.4566
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tku7",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000tkuc",
+          "name": "M 6.1 - 62 km N of Ende, Indonesia",
+          "magnitude": 6.1,
+          "time": "2026-08-14 22:28:37 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": -32.4,
+          "distance_km": 118,
+          "epicenter": {
+            "lat": -8.2904,
+            "lon": 121.5625
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tkuc",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000tkuf",
+          "name": "M 5.5 - 28 km NE of Labuan Bajo, Indonesia",
+          "magnitude": 5.5,
+          "time": "2026-08-14 22:37:17 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": -32.2,
+          "distance_km": 71,
+          "epicenter": {
+            "lat": -8.2816,
+            "lon": 120.0343
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tkuf",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000tlxq",
+          "name": "M 5.5 - 48 km N of Ruteng, Indonesia",
+          "magnitude": 5.5,
+          "time": "2026-08-19 16:17:38 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 81.4,
+          "distance_km": 30,
+          "epicenter": {
+            "lat": -8.1835,
+            "lon": 120.5455
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tlxq",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000tm0u",
+          "name": "M 5.7 - 31 km NNE of Ruteng, Indonesia",
+          "magnitude": 5.7,
+          "time": "2026-08-19 22:45:17 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 87.9,
+          "distance_km": 48,
+          "epicenter": {
+            "lat": -8.3418,
+            "lon": 120.5442
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tm0u",
+          "has_own_entry": true
+        },
+        {
+          "event_id": "us6000tm1j",
+          "name": "M 5.6 - 42 km N of Ruteng, Indonesia",
+          "magnitude": 5.6,
+          "time": "2026-08-20 02:46:58 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 91.9,
+          "distance_km": 36,
+          "epicenter": {
+            "lat": -8.2328,
+            "lon": 120.5308
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tm1j",
+          "has_own_entry": false
+        }
+      ],
+      "production": {
+        "status": "available",
+        "note": "Available in the Archive tab"
+      },
+      "included_in": [
+        {
+          "event_id": "us6000tkt2",
+          "name": "M 7.8 - 66 km NNW of Ende, Indonesia",
+          "relation": "aftershock",
+          "datasets": 3
+        },
+        {
+          "event_id": "us6000tm0u",
+          "name": "M 5.7 - 31 km NNE of Ruteng, Indonesia",
+          "relation": "aftershock",
+          "datasets": 1
+        },
+        {
+          "event_id": "us6000tkta",
+          "name": "M 5.9 - 40 km NE of Labuan Bajo, Indonesia",
+          "relation": "aftershock",
+          "datasets": 1
+        }
+      ]
+    },
+    {
+      "event_id": "us6000tlkl",
+      "name": "2026 M 5.8 - 102 km SW of Puerto Madero, Mexico",
+      "magnitude": 5.8,
+      "date": "2026-08-18",
+      "location": "M 5.8 - 102 km SW of Puerto Madero, Mexico",
+      "epicenter": {
+        "lat": 14.1855,
+        "lon": -93.1997
+      },
+      "bounds": {
+        "lon_min": -94.2805169545,
+        "lon_max": -91.4088514365,
+        "lat_min": 13.4988514005,
+        "lat_max": 16.6755171965
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_57_95_km_sw_of_puerto_madero_mexico-A034",
+          "name": "Ascending Track 034",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_57_95_km_sw_of_puerto_madero_mexico_us6000tlkl/S1-COSEIS_SAR_UR-A-R-034-tops-20260819_20260813-002156-00094W_00014N-PP-9890-v1_0_0/S1-COSEIS_SAR_UR-A-R-034-tops-20260819_20260813-002156-00094W_00014N-PP-9890-v1_0_0.nc",
+          "satellite": "Sentinel-1C_Sentinel-1D",
+          "track": "034",
+          "orbit_direction": "ascending",
+          "date_range": "20260819 - 20260813",
+          "description": "Ascending Track 034",
+          "product": "S1-COSEIS_SAR_UR-A-R-034-tops-20260819_20260813-002156-00094W_00014N-PP-9890-v1_0_0",
+          "orbits": {
+            "post": "restituted",
+            "pre": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_57_95_km_sw_of_puerto_madero_mexico-D099",
+          "name": "Descending Track 099",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_57_95_km_sw_of_puerto_madero_mexico_us6000tlkl/S1-COSEIS_SAR_UR-D-R-099-tops-20260823_20260811-120145-00094W_00014N-PP-9bba-v1_0_0/S1-COSEIS_SAR_UR-D-R-099-tops-20260823_20260811-120145-00094W_00014N-PP-9bba-v1_0_0.nc",
+          "satellite": "Sentinel-1C_Sentinel-1C",
+          "track": "099",
+          "orbit_direction": "descending",
+          "date_range": "20260823 - 20260811",
+          "description": "Descending Track 099",
+          "product": "S1-COSEIS_SAR_UR-D-R-099-tops-20260823_20260811-120145-00094W_00014N-PP-9bba-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        }
+      ],
+      "metadata": {
+        "depth_km": 9,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tlkl",
+        "pager_alert": "green"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_57_95_km_sw_of_puerto_madero_mexico_us6000tlkl",
+      "production": {
+        "status": "not_planned",
+        "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+      }
+    },
+    {
+      "event_id": "us6000tlrj",
+      "name": "2026 M 5.6 - 269 km SSE of Dunhuang, China",
+      "magnitude": 5.6,
+      "date": "2026-08-18",
+      "location": "M 5.6 - 269 km SSE of Dunhuang, China",
+      "epicenter": {
+        "lat": 37.8363,
+        "lon": 95.5446
+      },
+      "bounds": {
+        "lon_min": 91.72614970949999,
+        "lon_max": 98.58531483249999,
+        "lat_min": 36.0680186395,
+        "lat_max": 40.1563503375
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_59_269_km_sse_of_dunhuang_china-A070",
+          "name": "Ascending Track 070",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_59_269_km_sse_of_dunhuang_china_us6000tlrj/S1-COSEIS_SAR_UR-A-R-070-tops-20260920_20260722-114321-00092E_00036N-PP-6909-v1_0_0/S1-COSEIS_SAR_UR-A-R-070-tops-20260920_20260722-114321-00092E_00036N-PP-6909-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "070",
+          "orbit_direction": "ascending",
+          "date_range": "20260920 - 20260722",
+          "description": "Ascending Track 070",
+          "product": "S1-COSEIS_SAR_UR-A-R-070-tops-20260920_20260722-114321-00092E_00036N-PP-6909-v1_0_0",
+          "orbits": {
+            "pre": "precise",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_59_269_km_sse_of_dunhuang_china-A172",
+          "name": "Ascending Track 172",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_59_269_km_sse_of_dunhuang_china_us6000tlrj/S1-COSEIS_SAR_UR-A-R-172-tops-20260822_20260729-113511-00094E_00036N-PP-bb5e-v1_0_0/S1-COSEIS_SAR_UR-A-R-172-tops-20260822_20260729-113511-00094E_00036N-PP-bb5e-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "172",
+          "orbit_direction": "ascending",
+          "date_range": "20260822 - 20260729",
+          "description": "Ascending Track 172",
+          "product": "S1-COSEIS_SAR_UR-A-R-172-tops-20260822_20260729-113511-00094E_00036N-PP-bb5e-v1_0_0",
+          "orbits": {
+            "pre": "precise",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_59_269_km_sse_of_dunhuang_china-D004",
+          "name": "Descending Track 004",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_59_269_km_sse_of_dunhuang_china_us6000tlrj/S1-COSEIS_SAR_UR-D-R-004-tops-20260822_20260623-233515-00095E_00037N-PP-f437-v1_0_0/S1-COSEIS_SAR_UR-D-R-004-tops-20260822_20260623-233515-00095E_00037N-PP-f437-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "004",
+          "orbit_direction": "descending",
+          "date_range": "20260822 - 20260623",
+          "description": "Descending Track 004",
+          "product": "S1-COSEIS_SAR_UR-D-R-004-tops-20260822_20260623-233515-00095E_00037N-PP-f437-v1_0_0",
+          "orbits": {
+            "pre": "precise",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_59_269_km_sse_of_dunhuang_china-D077",
+          "name": "Descending Track 077",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_59_269_km_sse_of_dunhuang_china_us6000tlrj/S1-COSEIS_SAR_UR-D-R-077-tops-20260827_20260815-234324-00093E_00037N-PP-53b5-v1_0_0/S1-COSEIS_SAR_UR-D-R-077-tops-20260827_20260815-234324-00093E_00037N-PP-53b5-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "077",
+          "orbit_direction": "descending",
+          "date_range": "20260827 - 20260815",
+          "description": "Descending Track 077",
+          "product": "S1-COSEIS_SAR_UR-D-R-077-tops-20260827_20260815-234324-00093E_00037N-PP-53b5-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        }
+      ],
+      "metadata": {
+        "depth_km": 6,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tlrj",
+        "pager_alert": "green"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_59_269_km_sse_of_dunhuang_china_us6000tlrj",
+      "production": {
+        "status": "not_planned",
+        "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+      }
+    },
+    {
+      "event_id": "us6000tm0u",
+      "name": "2026 M 5.7 - 31 km NNE of Ruteng, Indonesia",
+      "magnitude": 5.7,
+      "date": "2026-08-19",
+      "location": "M 5.7 - 31 km NNE of Ruteng, Indonesia",
+      "epicenter": {
+        "lat": -8.3418,
+        "lon": 120.5442
+      },
+      "bounds": {
+        "lon_min": 118.3337494665,
+        "lon_max": 121.4020815725,
+        "lat_min": -11.1244412835,
+        "lat_max": -7.3019428125
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_58_25_km_nne_of_ruteng_indonesia-A010",
+          "name": "Ascending Track 010",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_58_25_km_nne_of_ruteng_indonesia_us6000tm0u/S1-COSEIS_SAR_UR-A-R-010-tops-20260823_20260617-102430-00118E_00011S-PP-99df-v1_0_0/S1-COSEIS_SAR_UR-A-R-010-tops-20260823_20260617-102430-00118E_00011S-PP-99df-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1A",
+          "track": "010",
+          "orbit_direction": "ascending",
+          "date_range": "20260823 - 20260617",
+          "description": "Ascending Track 010",
+          "product": "S1-COSEIS_SAR_UR-A-R-010-tops-20260823_20260617-102430-00118E_00011S-PP-99df-v1_0_0",
+          "orbits": {
+            "pre": "precise",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000tkt2",
+            "dataset_id": "m_78_66_km_nnw_of_ende_indonesia-A010",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_78_66_km_nnw_of_ende_indonesia_us6000tkt2/S1-COSEIS_SAR-A-R-010-tops-20260823_20260617-102444-00118E_00009S-PP-4b25-v1_0_0/S1-COSEIS_SAR-A-R-010-tops-20260823_20260617-102444-00118E_00009S-PP-4b25-v1_0_0.nc",
+            "same_pair": true,
+            "note": "Same dates, precise orbits"
+          },
+          "contains_events": [
+            "us6000tkt2",
+            "us6000tkta",
+            "us6000tkub",
+            "us6000tku7",
+            "us6000tkuc",
+            "us6000tkuf",
+            "us6000tl6a",
+            "us6000tlxq",
+            "us6000tm0u",
+            "us6000tm1j"
+          ]
+        }
+      ],
+      "metadata": {
+        "depth_km": 10,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tm0u",
+        "pager_alert": "green"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_58_25_km_nne_of_ruteng_indonesia_us6000tm0u",
+      "sequence_role": "aftershock",
+      "mainshock_id": "us6000tkt2",
+      "related_events": [
+        {
+          "event_id": "us6000tkt2",
+          "name": "M 7.8 - 66 km NNW of Ende, Indonesia",
+          "magnitude": 7.8,
+          "time": "2026-08-14 21:58:21 UTC",
+          "relation": "mainshock",
+          "hours_from_mainshock": -120.8,
+          "distance_km": 88,
+          "epicenter": {
+            "lat": -8.3358,
+            "lon": 121.3446
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tkt2",
+          "has_own_entry": true
+        },
+        {
+          "event_id": "us6000tkta",
+          "name": "M 5.9 - 40 km NE of Labuan Bajo, Indonesia",
+          "magnitude": 5.9,
+          "time": "2026-08-14 22:13:50 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": -120.5,
+          "distance_km": 45,
+          "epicenter": {
+            "lat": -8.2393,
+            "lon": 120.1488
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tkta",
+          "has_own_entry": true
+        },
+        {
+          "event_id": "us6000tkub",
+          "name": "M 5.5 - 62 km ENE of Ruteng, Indonesia",
+          "magnitude": 5.5,
+          "time": "2026-08-14 22:16:59 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": -120.5,
+          "distance_km": 54,
+          "epicenter": {
+            "lat": -8.4867,
+            "lon": 121.0158
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tkub",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000tku7",
+          "name": "M 5.6 - 49 km NNW of Ende, Indonesia",
+          "magnitude": 5.6,
+          "time": "2026-08-14 22:18:07 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": -120.5,
+          "distance_km": 101,
+          "epicenter": {
+            "lat": -8.4444,
+            "lon": 121.4566
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tku7",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000tkuc",
+          "name": "M 6.1 - 62 km N of Ende, Indonesia",
+          "magnitude": 6.1,
+          "time": "2026-08-14 22:28:37 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": -120.3,
+          "distance_km": 112,
+          "epicenter": {
+            "lat": -8.2904,
+            "lon": 121.5625
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tkuc",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000tkuf",
+          "name": "M 5.5 - 28 km NE of Labuan Bajo, Indonesia",
+          "magnitude": 5.5,
+          "time": "2026-08-14 22:37:17 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": -120.1,
+          "distance_km": 57,
+          "epicenter": {
+            "lat": -8.2816,
+            "lon": 120.0343
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tkuf",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000tl6a",
+          "name": "M 5.5 - 78 km N of Ruteng, Indonesia",
+          "magnitude": 5.5,
+          "time": "2026-08-16 06:51:46 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": -87.9,
+          "distance_km": 48,
+          "epicenter": {
+            "lat": -7.9122,
+            "lon": 120.5641
+          },
+          "depth_km": 11,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tl6a",
+          "has_own_entry": true
+        },
+        {
+          "event_id": "us6000tlxq",
+          "name": "M 5.5 - 48 km N of Ruteng, Indonesia",
+          "magnitude": 5.5,
+          "time": "2026-08-19 16:17:38 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": -6.5,
+          "distance_km": 18,
+          "epicenter": {
+            "lat": -8.1835,
+            "lon": 120.5455
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tlxq",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000tm1j",
+          "name": "M 5.6 - 42 km N of Ruteng, Indonesia",
+          "magnitude": 5.6,
+          "time": "2026-08-20 02:46:58 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 4.0,
+          "distance_km": 12,
+          "epicenter": {
+            "lat": -8.2328,
+            "lon": 120.5308
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tm1j",
+          "has_own_entry": false
+        }
+      ],
+      "production": {
+        "status": "available",
+        "note": "Available in the Archive tab"
+      },
+      "included_in": [
+        {
+          "event_id": "us6000tkt2",
+          "name": "M 7.8 - 66 km NNW of Ende, Indonesia",
+          "relation": "aftershock",
+          "datasets": 2
+        },
+        {
+          "event_id": "us6000tkta",
+          "name": "M 5.9 - 40 km NE of Labuan Bajo, Indonesia",
+          "relation": "aftershock",
+          "datasets": 1
+        },
+        {
+          "event_id": "us6000tl6a",
+          "name": "M 5.5 - 78 km N of Ruteng, Indonesia",
+          "relation": "aftershock",
+          "datasets": 1
+        }
+      ]
+    },
+    {
+      "event_id": "us6000tnbm",
+      "name": "2026 M 5.5 - 114 km NE of Hengchun, Taiwan",
+      "magnitude": 5.5,
+      "date": "2026-08-25",
+      "location": "M 5.5 - 114 km NE of Hengchun, Taiwan",
+      "epicenter": {
+        "lat": 22.6063,
+        "lon": 121.6435
+      },
+      "bounds": {
+        "lon_min": 119.0620829085,
+        "lon_max": 122.6679151995,
+        "lat_min": 21.420518098499997,
+        "lat_max": 24.088017031499998
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_55_108_km_ne_of_hengchun_taiwan-A069",
+          "name": "Ascending Track 069",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_55_108_km_ne_of_hengchun_taiwan_us6000tnbm/S1-COSEIS_SAR_UR-A-R-069-tops-20260827_20260821-100043-00120E_00023N-PP-0dc1-v1_0_0/S1-COSEIS_SAR_UR-A-R-069-tops-20260827_20260821-100043-00120E_00023N-PP-0dc1-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1C",
+          "track": "069",
+          "orbit_direction": "ascending",
+          "date_range": "20260827 - 20260821",
+          "description": "Ascending Track 069",
+          "product": "S1-COSEIS_SAR_UR-A-R-069-tops-20260827_20260821-100043-00120E_00023N-PP-0dc1-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_55_108_km_ne_of_hengchun_taiwan-D105",
+          "name": "Descending Track 105",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_55_108_km_ne_of_hengchun_taiwan_us6000tnbm/S1-COSEIS_SAR_UR-D-R-105-tops-20260904_20260823-215212-00119E_00021N-PP-2487-v1_0_0/S1-COSEIS_SAR_UR-D-R-105-tops-20260904_20260823-215212-00119E_00021N-PP-2487-v1_0_0.nc",
+          "satellite": "Sentinel-1C_Sentinel-1C",
+          "track": "105",
+          "orbit_direction": "descending",
+          "date_range": "20260904 - 20260823",
+          "description": "Descending Track 105",
+          "product": "S1-COSEIS_SAR_UR-D-R-105-tops-20260904_20260823-215212-00119E_00021N-PP-2487-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        }
+      ],
+      "metadata": {
+        "depth_km": 10,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tnbm",
+        "pager_alert": "green"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_55_108_km_ne_of_hengchun_taiwan_us6000tnbm",
+      "production": {
+        "status": "not_planned",
+        "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+      }
+    },
+    {
+      "event_id": "us7000tdmp",
+      "name": "2026 M 5.6 - 104 km WSW of Puerto Madero, Mexico",
+      "magnitude": 5.6,
+      "date": "2026-09-02",
+      "location": "M 5.6 - 104 km WSW of Puerto Madero, Mexico",
+      "epicenter": {
+        "lat": 14.2517,
+        "lon": -93.2663
+      },
+      "bounds": {
+        "lon_min": -94.280238313,
+        "lon_max": -91.408847127,
+        "lat_min": 13.499124977,
+        "lat_max": 16.675793385000002
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_56_71_km_wsw_of_puerto_madero_mexico-A034",
+          "name": "Ascending Track 034",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_56_71_km_wsw_of_puerto_madero_mexico_us7000tdmp/S1-COSEIS_SAR_UR-A-R-034-tops-20260906_20260831-002203-00094W_00014N-PP-1711-v1_0_0/S1-COSEIS_SAR_UR-A-R-034-tops-20260906_20260831-002203-00094W_00014N-PP-1711-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1C",
+          "track": "034",
+          "orbit_direction": "ascending",
+          "date_range": "20260906 - 20260831",
+          "description": "Ascending Track 034",
+          "product": "S1-COSEIS_SAR_UR-A-R-034-tops-20260906_20260831-002203-00094W_00014N-PP-1711-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_56_71_km_wsw_of_puerto_madero_mexico-D099",
+          "name": "Descending Track 099",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_56_71_km_wsw_of_puerto_madero_mexico_us7000tdmp/S1-COSEIS_SAR_UR-D-R-099-tops-20260904_20260823-120145-00094W_00014N-PP-bc5d-v1_0_0/S1-COSEIS_SAR_UR-D-R-099-tops-20260904_20260823-120145-00094W_00014N-PP-bc5d-v1_0_0.nc",
+          "satellite": "Sentinel-1C_Sentinel-1C",
+          "track": "099",
+          "orbit_direction": "descending",
+          "date_range": "20260904 - 20260823",
+          "description": "Descending Track 099",
+          "product": "S1-COSEIS_SAR_UR-D-R-099-tops-20260904_20260823-120145-00094W_00014N-PP-bc5d-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        }
+      ],
+      "metadata": {
+        "depth_km": 11,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tdmp",
+        "pager_alert": "green"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_56_71_km_wsw_of_puerto_madero_mexico_us7000tdmp",
+      "production": {
+        "status": "not_planned",
+        "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+      }
+    },
+    {
+      "event_id": "us6000tymj",
+      "name": "2026 M 5.6 - 91 km SW of Tamarindo, Costa Rica",
+      "magnitude": 5.6,
+      "date": "2026-09-30",
+      "location": "M 5.6 - 91 km SW of Tamarindo, Costa Rica",
+      "epicenter": {
+        "lat": 9.7776,
+        "lon": -86.4861
+      },
+      "bounds": {
+        "lon_min": -87.08246197700001,
+        "lon_max": -84.310793093,
+        "lat_min": 8.068569876999998,
+        "lat_max": 10.489127369
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_56_94_km_sw_of_tamarindo_costa_rica-A165",
+          "name": "Ascending Track 165",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_56_94_km_sw_of_tamarindo_costa_rica_us6000tymj/S1-COSEIS_SAR_UR-A-R-165-tops-20261008_20260926-235600-00087W_00008N-PP-a3fe-v1_0_0/S1-COSEIS_SAR_UR-A-R-165-tops-20261008_20260926-235600-00087W_00008N-PP-a3fe-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "165",
+          "orbit_direction": "ascending",
+          "date_range": "20261008 - 20260926",
+          "description": "Ascending Track 165",
+          "product": "S1-COSEIS_SAR_UR-A-R-165-tops-20261008_20260926-235600-00087W_00008N-PP-a3fe-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_56_94_km_sw_of_tamarindo_costa_rica-D157",
+          "name": "Descending Track 157",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_56_94_km_sw_of_tamarindo_costa_rica_us6000tymj/S1-COSEIS_SAR_UR-D-R-157-tops-20261008_20260926-113042-00087W_00009N-PP-42fe-v1_0_0/S1-COSEIS_SAR_UR-D-R-157-tops-20261008_20260926-113042-00087W_00009N-PP-42fe-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "157",
+          "orbit_direction": "descending",
+          "date_range": "20261008 - 20260926",
+          "description": "Descending Track 157",
+          "product": "S1-COSEIS_SAR_UR-D-R-157-tops-20261008_20260926-113042-00087W_00009N-PP-42fe-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        }
+      ],
+      "metadata": {
+        "depth_km": 8,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tymj",
+        "pager_alert": "green"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_56_94_km_sw_of_tamarindo_costa_rica_us6000tymj",
+      "production": {
+        "status": "not_planned",
+        "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+      }
+    },
+    {
+      "event_id": "us6000u18k",
+      "name": "2026 M 7.7 - 15 km WSW of Pitaloza Arriba, Panama",
+      "magnitude": 7.7,
+      "date": "2026-10-09",
+      "location": "M 7.7 - 15 km WSW of Pitaloza Arriba, Panama",
+      "epicenter": {
+        "lat": 7.5803,
+        "lon": -80.7906
+      },
+      "bounds": {
+        "lon_min": -83.082460377,
+        "lon_max": -77.87079194100001,
+        "lat_min": 6.481110206999999,
+        "lat_max": 10.077182595
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_76_10_km_wsw_of_pitaloza_arriba_panama-A121",
+          "name": "Ascending Track 121",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_76_10_km_wsw_of_pitaloza_arriba_panama_us6000u18k/S1-COSEIS_SAR_UR-A-R-121-tops-20261017_20261005-233056-00081W_00007N-PP-b6e2-v1_0_0/S1-COSEIS_SAR_UR-A-R-121-tops-20261017_20261005-233056-00081W_00007N-PP-b6e2-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "121",
+          "orbit_direction": "ascending",
+          "date_range": "20261017 - 20261005",
+          "description": "Ascending Track 121",
+          "product": "S1-COSEIS_SAR_UR-A-R-121-tops-20261017_20261005-233056-00081W_00007N-PP-b6e2-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000u18k",
+            "dataset_id": "m_77_10_km_wsw_of_pitaloza_arriba_panama-A121",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_77_10_km_wsw_of_pitaloza_arriba_panama_us6000u18k/S1-COSEIS_SAR-A-R-121-tops-20261017_20261005-233056-00081W_00007N-PP-b6e2-v1_0_0/S1-COSEIS_SAR-A-R-121-tops-20261017_20261005-233056-00081W_00007N-PP-b6e2-v1_0_0.nc",
+            "same_pair": true,
+            "note": "Same dates, precise orbits"
+          },
+          "contains_events": [
+            "us6000u18k",
+            "us6000u18t",
+            "us6000u18x",
+            "us6000u1cf"
+          ]
+        },
+        {
+          "dataset_id": "m_76_10_km_wsw_of_pitaloza_arriba_panama-D011",
+          "name": "Descending Track 011",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_76_10_km_wsw_of_pitaloza_arriba_panama_us6000u18k/S1-COSEIS_SAR_UR-D-R-011-tops-20261010_20260904-111422-00083W_00008N-PP-3f06-v1_0_0/S1-COSEIS_SAR_UR-D-R-011-tops-20261010_20260904-111422-00083W_00008N-PP-3f06-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "011",
+          "orbit_direction": "descending",
+          "date_range": "20261010 - 20260904",
+          "description": "Descending Track 011",
+          "product": "S1-COSEIS_SAR_UR-D-R-011-tops-20261010_20260904-111422-00083W_00008N-PP-3f06-v1_0_0",
+          "orbits": {
+            "pre": "precise",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000u18k",
+            "dataset_id": "m_77_10_km_wsw_of_pitaloza_arriba_panama-D011",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_77_10_km_wsw_of_pitaloza_arriba_panama_us6000u18k/S1-COSEIS_SAR-D-R-011-tops-20261016_20260904-111419-00083W_00007N-PP-2674-v1_0_0/S1-COSEIS_SAR-D-R-011-tops-20261016_20260904-111419-00083W_00007N-PP-2674-v1_0_0.nc",
+            "same_pair": false,
+            "note": "Precise orbits, historic-mode pair 20261016 / 20260904"
+          },
+          "contains_events": [
+            "us6000u18k",
+            "us6000u18x",
+            "us6000u19w",
+            "us6000u1cf"
+          ]
+        },
+        {
+          "dataset_id": "m_76_10_km_wsw_of_pitaloza_arriba_panama-D113",
+          "name": "Descending Track 113",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_76_10_km_wsw_of_pitaloza_arriba_panama_us6000u18k/S1-COSEIS_SAR_UR-D-R-113-tops-20261017_20261005-110634-00081W_00006N-PP-0826-v1_0_0/S1-COSEIS_SAR_UR-D-R-113-tops-20261017_20261005-110634-00081W_00006N-PP-0826-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "113",
+          "orbit_direction": "descending",
+          "date_range": "20261017 - 20261005",
+          "description": "Descending Track 113",
+          "product": "S1-COSEIS_SAR_UR-D-R-113-tops-20261017_20261005-110634-00081W_00006N-PP-0826-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000u18k",
+            "dataset_id": "m_77_10_km_wsw_of_pitaloza_arriba_panama-D113",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_77_10_km_wsw_of_pitaloza_arriba_panama_us6000u18k/S1-COSEIS_SAR-D-R-113-tops-20261017_20261005-110634-00081W_00006N-PP-0826-v1_0_0/S1-COSEIS_SAR-D-R-113-tops-20261017_20261005-110634-00081W_00006N-PP-0826-v1_0_0.nc",
+            "same_pair": true,
+            "note": "Same dates, precise orbits"
+          },
+          "contains_events": [
+            "us6000u18k",
+            "us6000u18t",
+            "us6000u18x",
+            "us6000u19w",
+            "us6000u1cf",
+            "us6000u1wn"
+          ]
+        }
+      ],
+      "metadata": {
+        "depth_km": 10,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u18k",
+        "pager_alert": "orange"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_76_10_km_wsw_of_pitaloza_arriba_panama_us6000u18k",
+      "related_events": [
+        {
+          "event_id": "us6000u18t",
+          "name": "M 5.5 - 1 km E of La Miel, Panama",
+          "magnitude": 5.5,
+          "time": "2026-10-09 18:22:15 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 0.4,
+          "distance_km": 52,
+          "epicenter": {
+            "lat": 7.561,
+            "lon": -80.3171
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u18t",
+          "has_own_entry": true
+        },
+        {
+          "event_id": "us6000u18x",
+          "name": "M 5.8 - 4 km W of Flores, Panama",
+          "magnitude": 5.8,
+          "time": "2026-10-09 18:37:45 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 0.7,
+          "distance_km": 39,
+          "epicenter": {
+            "lat": 7.4835,
+            "lon": -80.451
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u18x",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000u19w",
+          "name": "M 6.6 - 13 km WSW of R\u00edo Grande, Panama",
+          "magnitude": 6.6,
+          "time": "2026-10-09 20:25:38 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 2.5,
+          "distance_km": 74,
+          "epicenter": {
+            "lat": 7.676,
+            "lon": -81.4515
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u19w",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000u1cf",
+          "name": "M 6.0 - 7 km NNE of La Tronosa, Panama",
+          "magnitude": 6,
+          "time": "2026-10-10 04:14:01 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 10.3,
+          "distance_km": 28,
+          "epicenter": {
+            "lat": 7.4977,
+            "lon": -80.5552
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u1cf",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000u1wn",
+          "name": "M 6.1 - 15 km W of R\u00edo Grande, Panama",
+          "magnitude": 6.1,
+          "time": "2026-10-12 23:20:36 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 77.4,
+          "distance_km": 76,
+          "epicenter": {
+            "lat": 7.7098,
+            "lon": -81.4715
+          },
+          "depth_km": 11,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u1wn",
+          "has_own_entry": true
+        }
+      ],
+      "production": {
+        "status": "available",
+        "note": "Available in the Archive tab"
+      },
+      "included_in": [
+        {
+          "event_id": "us6000u18t",
+          "name": "M 5.5 - 1 km E of La Miel, Panama",
+          "relation": "mainshock",
+          "datasets": 1
+        },
+        {
+          "event_id": "us6000u1wn",
+          "name": "M 6.1 - 15 km W of R\u00edo Grande, Panama",
+          "relation": "mainshock",
+          "datasets": 1
+        }
+      ]
+    },
+    {
+      "event_id": "us6000u18t",
+      "name": "2026 M 5.5 - 1 km E of La Miel, Panama",
+      "magnitude": 5.5,
+      "date": "2026-10-09",
+      "location": "M 5.5 - 1 km E of La Miel, Panama",
+      "epicenter": {
+        "lat": 7.561,
+        "lon": -80.3171
+      },
+      "bounds": {
+        "lon_min": -83.082460377,
+        "lon_max": -80.39301378100001,
+        "lat_min": 8.042458745,
+        "lat_max": 10.077182595
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_55_3_km_sw_of_bajo_corral_panama-D011",
+          "name": "Descending Track 011",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_55_3_km_sw_of_bajo_corral_panama_us6000u18t/S1-COSEIS_SAR_UR-D-R-011-tops-20261010_20260928-111422-00083W_00008N-PP-c973-v1_0_0/S1-COSEIS_SAR_UR-D-R-011-tops-20261010_20260928-111422-00083W_00008N-PP-c973-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "011",
+          "orbit_direction": "descending",
+          "date_range": "20261010 - 20260928",
+          "description": "Descending Track 011",
+          "product": "S1-COSEIS_SAR_UR-D-R-011-tops-20261010_20260928-111422-00083W_00008N-PP-c973-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000u18k",
+            "dataset_id": "m_77_10_km_wsw_of_pitaloza_arriba_panama-D011",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_77_10_km_wsw_of_pitaloza_arriba_panama_us6000u18k/S1-COSEIS_SAR-D-R-011-tops-20261016_20260904-111419-00083W_00007N-PP-2674-v1_0_0/S1-COSEIS_SAR-D-R-011-tops-20261016_20260904-111419-00083W_00007N-PP-2674-v1_0_0.nc",
+            "same_pair": false,
+            "note": "Precise orbits, historic-mode pair 20261016 / 20260904"
+          },
+          "contains_events": [
+            "us6000u18k",
+            "us6000u18t",
+            "us6000u19w"
+          ]
+        }
+      ],
+      "metadata": {
+        "depth_km": 10,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u18t",
+        "pager_alert": "green"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_55_3_km_sw_of_bajo_corral_panama_us6000u18t",
+      "sequence_role": "aftershock",
+      "mainshock_id": "us6000u18k",
+      "related_events": [
+        {
+          "event_id": "us6000u18k",
+          "name": "M 7.7 - 15 km WSW of Pitaloza Arriba, Panama",
+          "magnitude": 7.7,
+          "time": "2026-10-09 17:56:05 UTC",
+          "relation": "mainshock",
+          "hours_from_mainshock": -0.4,
+          "distance_km": 52,
+          "epicenter": {
+            "lat": 7.5803,
+            "lon": -80.7906
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u18k",
+          "has_own_entry": true
+        },
+        {
+          "event_id": "us6000u19w",
+          "name": "M 6.6 - 13 km WSW of R\u00edo Grande, Panama",
+          "magnitude": 6.6,
+          "time": "2026-10-09 20:25:38 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 2.1,
+          "distance_km": 126,
+          "epicenter": {
+            "lat": 7.676,
+            "lon": -81.4515
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u19w",
+          "has_own_entry": false
+        }
+      ],
+      "production": {
+        "status": "available",
+        "note": "Available in the Archive tab"
+      },
+      "included_in": [
+        {
+          "event_id": "us6000u18k",
+          "name": "M 7.7 - 15 km WSW of Pitaloza Arriba, Panama",
+          "relation": "aftershock",
+          "datasets": 2
+        },
+        {
+          "event_id": "us6000u1wn",
+          "name": "M 6.1 - 15 km W of R\u00edo Grande, Panama",
+          "relation": "aftershock",
+          "datasets": 1
+        }
+      ]
+    },
+    {
+      "event_id": "us6000u1wn",
+      "name": "2026 M 6.1 - 15 km W of R\u00edo Grande, Panama",
+      "magnitude": 6.1,
+      "date": "2026-10-12",
+      "location": "M 6.1 - 15 km W of R\u00edo Grande, Panama",
+      "epicenter": {
+        "lat": 7.7098,
+        "lon": -81.4715
+      },
+      "bounds": {
+        "lon_min": -83.283016093,
+        "lon_max": -80.461902725,
+        "lat_min": 7.0410690549999995,
+        "lat_max": 9.743571217
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_61_18_km_w_of_rio_grande_panama-D011",
+          "name": "Descending Track 011",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_61_18_km_w_of_rio_grande_panama_us6000u1wn/S1-COSEIS_SAR_UR-D-R-011-tops-20261016_20260904-111419-00083W_00007N-PP-2674-v1_0_0/S1-COSEIS_SAR_UR-D-R-011-tops-20261016_20260904-111419-00083W_00007N-PP-2674-v1_0_0.nc",
+          "satellite": "Sentinel-1C_Sentinel-1D",
+          "track": "011",
+          "orbit_direction": "descending",
+          "date_range": "20261016 - 20260904",
+          "description": "Descending Track 011",
+          "product": "S1-COSEIS_SAR_UR-D-R-011-tops-20261016_20260904-111419-00083W_00007N-PP-2674-v1_0_0",
+          "orbits": {
+            "post": "restituted",
+            "pre": "precise"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000u18k",
+            "dataset_id": "m_77_10_km_wsw_of_pitaloza_arriba_panama-D011",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_77_10_km_wsw_of_pitaloza_arriba_panama_us6000u18k/S1-COSEIS_SAR-D-R-011-tops-20261016_20260904-111419-00083W_00007N-PP-2674-v1_0_0/S1-COSEIS_SAR-D-R-011-tops-20261016_20260904-111419-00083W_00007N-PP-2674-v1_0_0.nc",
+            "same_pair": true,
+            "note": "Same dates, precise orbits"
+          },
+          "contains_events": [
+            "us6000u18k",
+            "us6000u18t",
+            "us6000u18x",
+            "us6000u19w",
+            "us6000u1cf",
+            "us6000u1wn"
+          ]
+        }
+      ],
+      "metadata": {
+        "depth_km": 11,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u1wn",
+        "pager_alert": "yellow"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_61_18_km_w_of_rio_grande_panama_us6000u1wn",
+      "sequence_role": "aftershock",
+      "mainshock_id": "us6000u18k",
+      "related_events": [
+        {
+          "event_id": "us6000u18k",
+          "name": "M 7.7 - 15 km WSW of Pitaloza Arriba, Panama",
+          "magnitude": 7.7,
+          "time": "2026-10-09 17:56:05 UTC",
+          "relation": "mainshock",
+          "hours_from_mainshock": -77.4,
+          "distance_km": 76,
+          "epicenter": {
+            "lat": 7.5803,
+            "lon": -80.7906
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u18k",
+          "has_own_entry": true
+        },
+        {
+          "event_id": "us6000u18t",
+          "name": "M 5.5 - 1 km E of La Miel, Panama",
+          "magnitude": 5.5,
+          "time": "2026-10-09 18:22:15 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": -77.0,
+          "distance_km": 128,
+          "epicenter": {
+            "lat": 7.561,
+            "lon": -80.3171
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u18t",
+          "has_own_entry": true
+        },
+        {
+          "event_id": "us6000u18x",
+          "name": "M 5.8 - 4 km W of Flores, Panama",
+          "magnitude": 5.8,
+          "time": "2026-10-09 18:37:45 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": -76.7,
+          "distance_km": 115,
+          "epicenter": {
+            "lat": 7.4835,
+            "lon": -80.451
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u18x",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000u19w",
+          "name": "M 6.6 - 13 km WSW of R\u00edo Grande, Panama",
+          "magnitude": 6.6,
+          "time": "2026-10-09 20:25:38 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": -74.9,
+          "distance_km": 4,
+          "epicenter": {
+            "lat": 7.676,
+            "lon": -81.4515
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u19w",
+          "has_own_entry": false
+        },
+        {
+          "event_id": "us6000u1cf",
+          "name": "M 6.0 - 7 km NNE of La Tronosa, Panama",
+          "magnitude": 6,
+          "time": "2026-10-10 04:14:01 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": -67.1,
+          "distance_km": 104,
+          "epicenter": {
+            "lat": 7.4977,
+            "lon": -80.5552
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u1cf",
+          "has_own_entry": false
+        }
+      ],
+      "production": {
+        "status": "available",
+        "note": "Available in the Archive tab"
+      },
+      "included_in": [
+        {
+          "event_id": "us6000u18k",
+          "name": "M 7.7 - 15 km WSW of Pitaloza Arriba, Panama",
+          "relation": "aftershock",
+          "datasets": 1
+        }
+      ]
+    },
+    {
+      "event_id": "us6000u24c",
+      "name": "2026 M 6.0 - 127 km S of Kokopo, Papua New Guinea",
+      "magnitude": 6,
+      "date": "2026-10-13",
+      "location": "M 6.0 - 127 km S of Kokopo, Papua New Guinea",
+      "epicenter": {
+        "lat": -5.4887,
+        "lon": 152.1707
+      },
+      "bounds": {
+        "lon_min": 150.228750983,
+        "lon_max": 153.292363745,
+        "lat_min": -7.526945355,
+        "lat_max": -4.459721479
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_60_126_km_s_of_kokopo_papua_new_guinea-A067",
+          "name": "Ascending Track 067",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_60_126_km_s_of_kokopo_papua_new_guinea_us6000u24c/S1-COSEIS_SAR_UR-A-R-067-tops-20261014_20261002-081352-00151E_00007S-PP-7c50-v1_0_0/S1-COSEIS_SAR_UR-A-R-067-tops-20261014_20261002-081352-00151E_00007S-PP-7c50-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "067",
+          "orbit_direction": "ascending",
+          "date_range": "20261014 - 20261002",
+          "description": "Ascending Track 067",
+          "product": "S1-COSEIS_SAR_UR-A-R-067-tops-20261014_20261002-081352-00151E_00007S-PP-7c50-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000u24c",
+            "dataset_id": "m_60_127_km_s_of_kokopo_papua_new_guinea-A067",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_60_127_km_s_of_kokopo_papua_new_guinea_us6000u24c/S1-COSEIS_SAR-A-R-067-tops-20261014_20261002-081352-00151E_00007S-PP-7c50-v1_0_0/S1-COSEIS_SAR-A-R-067-tops-20261014_20261002-081352-00151E_00007S-PP-7c50-v1_0_0.nc",
+            "same_pair": true,
+            "note": "Same dates, precise orbits"
+          }
+        },
+        {
+          "dataset_id": "m_60_126_km_s_of_kokopo_papua_new_guinea-D016",
+          "name": "Descending Track 016",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_60_126_km_s_of_kokopo_papua_new_guinea_us6000u24c/S1-COSEIS_SAR_UR-D-R-016-tops-20261022_20261010-193221-00150E_00008S-PP-85c3-v1_0_0/S1-COSEIS_SAR_UR-D-R-016-tops-20261022_20261010-193221-00150E_00008S-PP-85c3-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "016",
+          "orbit_direction": "descending",
+          "date_range": "20261022 - 20261010",
+          "description": "Descending Track 016",
+          "product": "S1-COSEIS_SAR_UR-D-R-016-tops-20261022_20261010-193221-00150E_00008S-PP-85c3-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000u24c",
+            "dataset_id": "m_60_127_km_s_of_kokopo_papua_new_guinea-D016",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_60_127_km_s_of_kokopo_papua_new_guinea_us6000u24c/S1-COSEIS_SAR-D-R-016-tops-20261022_20261010-193209-00150E_00008S-PP-df01-v1_0_0/S1-COSEIS_SAR-D-R-016-tops-20261022_20261010-193209-00150E_00008S-PP-df01-v1_0_0.nc",
+            "same_pair": true,
+            "note": "Same dates, precise orbits"
+          }
+        }
+      ],
+      "metadata": {
+        "depth_km": 20,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u24c",
+        "pager_alert": "green"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_60_126_km_s_of_kokopo_papua_new_guinea_us6000u24c",
+      "production": {
+        "status": "available",
+        "note": "Available in the Archive tab"
+      }
+    },
+    {
+      "event_id": "aka2026ukynnb",
+      "name": "2026 M 5.6 - 43 km NNW of Lake Minchumina, Alaska",
+      "magnitude": 5.6,
+      "date": "2026-10-15",
+      "location": "M 5.6 - 43 km NNW of Lake Minchumina, Alaska",
+      "epicenter": {
+        "lat": 64.22,
+        "lon": -152.746
+      },
+      "bounds": {
+        "lon_min": -158.449305115,
+        "lon_max": -147.47402255699998,
+        "lat_min": 61.972458689,
+        "lat_max": 65.921626915
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_56_43_km_nnw_of_lake_minchumina_alaska-A036",
+          "name": "Ascending Track 036",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_56_43_km_nnw_of_lake_minchumina_alaska_aka2026ukynnb/S1-COSEIS_SAR_UR-A-R-036-tops-20261018_20261006-035313-00158W_00062N-PP-09b1-v1_0_0/S1-COSEIS_SAR_UR-A-R-036-tops-20261018_20261006-035313-00158W_00062N-PP-09b1-v1_0_0.nc",
+          "satellite": "Sentinel-1C_Sentinel-1C",
+          "track": "036",
+          "orbit_direction": "ascending",
+          "date_range": "20261018 - 20261006",
+          "description": "Ascending Track 036",
+          "product": "S1-COSEIS_SAR_UR-A-R-036-tops-20261018_20261006-035313-00158W_00062N-PP-09b1-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_56_43_km_nnw_of_lake_minchumina_alaska-A065",
+          "name": "Ascending Track 065",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_56_43_km_nnw_of_lake_minchumina_alaska_aka2026ukynnb/S1-COSEIS_SAR_UR-A-R-065-tops-20261207_20260902-033625-00153W_00062N-PP-b9bf-v1_0_0/S1-COSEIS_SAR_UR-A-R-065-tops-20261207_20260902-033625-00153W_00062N-PP-b9bf-v1_0_0.nc",
+          "satellite": "Sentinel-1C_Sentinel-1C",
+          "track": "065",
+          "orbit_direction": "ascending",
+          "date_range": "20261207 - 20260902",
+          "description": "Ascending Track 065",
+          "product": "S1-COSEIS_SAR_UR-A-R-065-tops-20261207_20260902-033625-00153W_00062N-PP-b9bf-v1_0_0",
+          "orbits": {
+            "pre": "precise",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_56_43_km_nnw_of_lake_minchumina_alaska-D131",
+          "name": "Descending Track 131",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_56_43_km_nnw_of_lake_minchumina_alaska_aka2026ukynnb/S1-COSEIS_SAR_UR-D-R-131-tops-20261018_20261006-162830-00153W_00062N-PP-dba4-v1_0_0/S1-COSEIS_SAR_UR-D-R-131-tops-20261018_20261006-162830-00153W_00062N-PP-dba4-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "131",
+          "orbit_direction": "descending",
+          "date_range": "20261018 - 20261006",
+          "description": "Descending Track 131",
+          "product": "S1-COSEIS_SAR_UR-D-R-131-tops-20261018_20261006-162830-00153W_00062N-PP-dba4-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        }
+      ],
+      "metadata": {
+        "depth_km": 4,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ukynnb",
+        "pager_alert": null
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_56_43_km_nnw_of_lake_minchumina_alaska_aka2026ukynnb",
+      "production": {
+        "status": "not_planned",
+        "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+      }
+    },
+    {
+      "event_id": "us6000u2y1",
+      "name": "2026 M 5.7 - 47 km WNW of Khuzdar, Pakistan",
+      "magnitude": 5.7,
+      "date": "2026-10-17",
+      "location": "M 5.7 - 47 km WNW of Khuzdar, Pakistan",
+      "epicenter": {
+        "lat": 28.0196,
+        "lon": 66.1855
+      },
+      "bounds": {
+        "lon_min": 63.320873279,
+        "lon_max": 68.354763795,
+        "lat_min": 25.806068867,
+        "lat_max": 29.853293527
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_57_48_km_wnw_of_khuzdar_pakistan-A042",
+          "name": "Ascending Track 042",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_57_48_km_wnw_of_khuzdar_pakistan_us6000u2y1/S1-COSEIS_SAR_UR-A-R-042-tops-20261024_20261012-133551-00065E_00027N-PP-5cd6-v1_0_0/S1-COSEIS_SAR_UR-A-R-042-tops-20261024_20261012-133551-00065E_00027N-PP-5cd6-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "042",
+          "orbit_direction": "ascending",
+          "date_range": "20261024 - 20261012",
+          "description": "Ascending Track 042",
+          "product": "S1-COSEIS_SAR_UR-A-R-042-tops-20261024_20261012-133551-00065E_00027N-PP-5cd6-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_57_48_km_wnw_of_khuzdar_pakistan-A115",
+          "name": "Ascending Track 115",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_57_48_km_wnw_of_khuzdar_pakistan_us6000u2y1/S1-COSEIS_SAR_UR-A-R-115-tops-20261017_20261005-134354-00063E_00026N-PP-3a42-v1_0_0/S1-COSEIS_SAR_UR-A-R-115-tops-20261017_20261005-134354-00063E_00026N-PP-3a42-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "115",
+          "orbit_direction": "ascending",
+          "date_range": "20261017 - 20261005",
+          "description": "Ascending Track 115",
+          "product": "S1-COSEIS_SAR_UR-A-R-115-tops-20261017_20261005-134354-00063E_00026N-PP-3a42-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_57_48_km_wnw_of_khuzdar_pakistan-D151",
+          "name": "Descending Track 151",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_57_48_km_wnw_of_khuzdar_pakistan_us6000u2y1/S1-COSEIS_SAR_UR-D-R-151-tops-20261020_20261008-013305-00065E_00026N-PP-28c6-v1_0_0/S1-COSEIS_SAR_UR-D-R-151-tops-20261020_20261008-013305-00065E_00026N-PP-28c6-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "151",
+          "orbit_direction": "descending",
+          "date_range": "20261020 - 20261008",
+          "description": "Descending Track 151",
+          "product": "S1-COSEIS_SAR_UR-D-R-151-tops-20261020_20261008-013305-00065E_00026N-PP-28c6-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        }
+      ],
+      "metadata": {
+        "depth_km": 10,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u2y1",
+        "pager_alert": "yellow"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_57_48_km_wnw_of_khuzdar_pakistan_us6000u2y1",
+      "production": {
+        "status": "not_planned",
+        "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+      }
+    },
+    {
+      "event_id": "us6000u43g",
+      "name": "2026 M 7.0 - 192 km ENE of Nagqu, China",
+      "magnitude": 7,
+      "date": "2026-10-22",
+      "location": "M 7.0 - 192 km ENE of Nagqu, China",
+      "epicenter": {
+        "lat": 32.3547,
+        "lon": 93.8178
+      },
+      "bounds": {
+        "lon_min": 91.173650939,
+        "lon_max": 96.308931225,
+        "lat_min": 29.967180107,
+        "lat_max": 34.388293955
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_70_183_km_ene_of_nagqu_china-A070",
+          "name": "Ascending Track 070",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_70_183_km_ene_of_nagqu_china_us6000u43g/S1-COSEIS_SAR_UR-A-R-070-tops-20261107_20261014-114151-00093E_00032N-PP-502f-v1_0_0/S1-COSEIS_SAR_UR-A-R-070-tops-20261107_20261014-114151-00093E_00032N-PP-502f-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "070",
+          "orbit_direction": "ascending",
+          "date_range": "20261107 - 20261014",
+          "description": "Ascending Track 070",
+          "product": "S1-COSEIS_SAR_UR-A-R-070-tops-20261107_20261014-114151-00093E_00032N-PP-502f-v1_0_0",
+          "orbits": {
+            "pre": "precise",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000u43g",
+            "dataset_id": "m_70_189_km_ene_of_nagqu_china-A070",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_70_189_km_ene_of_nagqu_china_us6000u43g/S1-COSEIS_SAR-A-R-070-tops-20261107_20261014-114151-00093E_00032N-PP-502f-v1_0_0/S1-COSEIS_SAR-A-R-070-tops-20261107_20261014-114151-00093E_00032N-PP-502f-v1_0_0.nc",
+            "same_pair": true,
+            "note": "Same dates, precise orbits"
+          },
+          "contains_events": [
+            "us6000u43g",
+            "us6000u4ty"
+          ]
+        },
+        {
+          "dataset_id": "m_70_183_km_ene_of_nagqu_china-A143",
+          "name": "Ascending Track 143",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_70_183_km_ene_of_nagqu_china_us6000u43g/S1-COSEIS_SAR_UR-A-R-143-tops-20261031_20261019-114951-00091E_00030N-PP-dc55-v1_0_0/S1-COSEIS_SAR_UR-A-R-143-tops-20261031_20261019-114951-00091E_00030N-PP-dc55-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "143",
+          "orbit_direction": "ascending",
+          "date_range": "20261031 - 20261019",
+          "description": "Ascending Track 143",
+          "product": "S1-COSEIS_SAR_UR-A-R-143-tops-20261031_20261019-114951-00091E_00030N-PP-dc55-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000u43g",
+            "dataset_id": "m_70_189_km_ene_of_nagqu_china-A143",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_70_189_km_ene_of_nagqu_china_us6000u43g/S1-COSEIS_SAR-A-R-143-tops-20261031_20261019-115004-00091E_00031N-PP-c607-v1_0_0/S1-COSEIS_SAR-A-R-143-tops-20261031_20261019-115004-00091E_00031N-PP-c607-v1_0_0.nc",
+            "same_pair": true,
+            "note": "Same dates, precise orbits"
+          },
+          "contains_events": [
+            "us6000u43g",
+            "us6000u4ty"
+          ]
+        },
+        {
+          "dataset_id": "m_70_183_km_ene_of_nagqu_china-D077",
+          "name": "Descending Track 077",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_70_183_km_ene_of_nagqu_china_us6000u43g/S1-COSEIS_SAR_UR-D-R-077-tops-20261107_20261014-234452-00092E_00031N-PP-0a56-v1_0_0/S1-COSEIS_SAR_UR-D-R-077-tops-20261107_20261014-234452-00092E_00031N-PP-0a56-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "077",
+          "orbit_direction": "descending",
+          "date_range": "20261107 - 20261014",
+          "description": "Descending Track 077",
+          "product": "S1-COSEIS_SAR_UR-D-R-077-tops-20261107_20261014-234452-00092E_00031N-PP-0a56-v1_0_0",
+          "orbits": {
+            "pre": "precise",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000u43g",
+            "dataset_id": "m_70_189_km_ene_of_nagqu_china-D077",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_70_189_km_ene_of_nagqu_china_us6000u43g/S1-COSEIS_SAR-D-R-077-tops-20261107_20261014-234452-00092E_00031N-PP-0a56-v1_0_0/S1-COSEIS_SAR-D-R-077-tops-20261107_20261014-234452-00092E_00031N-PP-0a56-v1_0_0.nc",
+            "same_pair": true,
+            "note": "Same dates, precise orbits"
+          },
+          "contains_events": [
+            "us6000u43g",
+            "us6000u4ty"
+          ]
+        }
+      ],
+      "metadata": {
+        "depth_km": 18,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u43g",
+        "pager_alert": "orange"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_70_183_km_ene_of_nagqu_china_us6000u43g",
+      "related_events": [
+        {
+          "event_id": "us6000u4ty",
+          "name": "M 5.9 - 214 km ENE of Nagqu, China",
+          "magnitude": 5.9,
+          "time": "2026-10-25 11:25:57 UTC",
+          "relation": "aftershock",
+          "hours_from_mainshock": 68.9,
+          "distance_km": 22,
+          "epicenter": {
+            "lat": 32.4675,
+            "lon": 94.0105
+          },
+          "depth_km": 7,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4ty",
+          "has_own_entry": true
+        }
+      ],
+      "production": {
+        "status": "available",
+        "note": "Available in the Archive tab"
+      },
+      "included_in": [
+        {
+          "event_id": "us6000u4ty",
+          "name": "M 5.9 - 214 km ENE of Nagqu, China",
+          "relation": "mainshock",
+          "datasets": 1
+        }
+      ]
+    },
+    {
+      "event_id": "us6000u4bk",
+      "name": "2026 M 5.7 - 62 km WNW of Leni, Italy",
+      "magnitude": 5.7,
+      "date": "2026-10-23",
+      "location": "M 5.7 - 62 km WNW of Leni, Italy",
+      "epicenter": {
+        "lat": 38.7172,
+        "lon": 14.1404
+      },
+      "bounds": {
+        "lon_min": 10.929999633,
+        "lon_max": 17.061153249,
+        "lat_min": 36.493013061,
+        "lat_max": 40.66801560100001
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_57_61_km_wnw_of_leni_italy-A044",
+          "name": "Ascending Track 044",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_57_61_km_wnw_of_leni_italy_us6000u4bk/S1-COSEIS_SAR_UR-A-R-044-tops-20261024_20261018-165609-00013E_00037N-PP-3412-v1_0_0/S1-COSEIS_SAR_UR-A-R-044-tops-20261024_20261018-165609-00013E_00037N-PP-3412-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1C",
+          "track": "044",
+          "orbit_direction": "ascending",
+          "date_range": "20261024 - 20261018",
+          "description": "Ascending Track 044",
+          "product": "S1-COSEIS_SAR_UR-A-R-044-tops-20261024_20261018-165609-00013E_00037N-PP-3412-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_57_61_km_wnw_of_leni_italy-A117",
+          "name": "Ascending Track 117",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_57_61_km_wnw_of_leni_italy_us6000u4bk/S1-COSEIS_SAR_UR-A-R-117-tops-20261023_20261017-170431-00011E_00039N-PP-36b6-v1_0_0/S1-COSEIS_SAR_UR-A-R-117-tops-20261023_20261017-170431-00011E_00039N-PP-36b6-v1_0_0.nc",
+          "satellite": "Sentinel-1C_Sentinel-1D",
+          "track": "117",
+          "orbit_direction": "ascending",
+          "date_range": "20261023 - 20261017",
+          "description": "Ascending Track 117",
+          "product": "S1-COSEIS_SAR_UR-A-R-117-tops-20261023_20261017-170431-00011E_00039N-PP-36b6-v1_0_0",
+          "orbits": {
+            "post": "restituted",
+            "pre": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_57_61_km_wnw_of_leni_italy-D022",
+          "name": "Descending Track 022",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_57_61_km_wnw_of_leni_italy_us6000u4bk/S1-COSEIS_SAR_UR-D-R-022-tops-20261029_20261017-051224-00011E_00037N-PP-66f0-v1_0_0/S1-COSEIS_SAR_UR-D-R-022-tops-20261029_20261017-051224-00011E_00037N-PP-66f0-v1_0_0.nc",
+          "satellite": "Sentinel-1C_Sentinel-1C",
+          "track": "022",
+          "orbit_direction": "descending",
+          "date_range": "20261029 - 20261017",
+          "description": "Descending Track 022",
+          "product": "S1-COSEIS_SAR_UR-D-R-022-tops-20261029_20261017-051224-00011E_00037N-PP-66f0-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_57_61_km_wnw_of_leni_italy-D124",
+          "name": "Descending Track 124",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_57_61_km_wnw_of_leni_italy_us6000u4bk/S1-COSEIS_SAR_UR-D-R-124-tops-20261024_20261018-050401-00013E_00036N-PP-ad16-v1_0_0/S1-COSEIS_SAR_UR-D-R-124-tops-20261024_20261018-050401-00013E_00036N-PP-ad16-v1_0_0.nc",
+          "satellite": "Sentinel-1C_Sentinel-1D",
+          "track": "124",
+          "orbit_direction": "descending",
+          "date_range": "20261024 - 20261018",
+          "description": "Descending Track 124",
+          "product": "S1-COSEIS_SAR_UR-D-R-124-tops-20261024_20261018-050401-00013E_00036N-PP-ad16-v1_0_0",
+          "orbits": {
+            "post": "restituted",
+            "pre": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        }
+      ],
+      "metadata": {
+        "depth_km": 10,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4bk",
+        "pager_alert": "green"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_57_61_km_wnw_of_leni_italy_us6000u4bk",
+      "production": {
+        "status": "not_planned",
+        "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+      }
+    },
+    {
+      "event_id": "us6000u4jb",
+      "name": "2026 M 6.1 - 163 km NW of Port-Olry, Vanuatu",
+      "magnitude": 6.1,
+      "date": "2026-10-24",
+      "location": "M 6.1 - 163 km NW of Port-Olry, Vanuatu",
+      "epicenter": {
+        "lat": -14.1107,
+        "lon": 165.8938
+      },
+      "bounds": {
+        "lon_min": 165.194860467,
+        "lon_max": 167.940695997,
+        "lat_min": -16.209208123,
+        "lat_max": -14.032539715
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_63_170_km_nw_of_portolry_vanuatu-A154",
+          "name": "Ascending Track 154",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_63_170_km_nw_of_portolry_vanuatu_us6000u4jb/S1-COSEIS_SAR_UR-A-R-154-tops-20261101_20261020-072149-00165E_00016S-PP-0e2f-v1_0_0/S1-COSEIS_SAR_UR-A-R-154-tops-20261101_20261020-072149-00165E_00016S-PP-0e2f-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "154",
+          "orbit_direction": "ascending",
+          "date_range": "20261101 - 20261020",
+          "description": "Ascending Track 154",
+          "product": "S1-COSEIS_SAR_UR-A-R-154-tops-20261101_20261020-072149-00165E_00016S-PP-0e2f-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us6000u4jb",
+            "dataset_id": "m_61_163_km_nw_of_portolry_vanuatu-A154",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_61_163_km_nw_of_portolry_vanuatu_us6000u4jb/S1-COSEIS_SAR-A-R-154-tops-20261101_20261020-072149-00165E_00016S-PP-0e2f-v1_0_0/S1-COSEIS_SAR-A-R-154-tops-20261101_20261020-072149-00165E_00016S-PP-0e2f-v1_0_0.nc",
+            "same_pair": true,
+            "note": "Same dates, precise orbits"
+          }
+        }
+      ],
+      "metadata": {
+        "depth_km": 10,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4jb",
+        "pager_alert": "green"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_63_170_km_nw_of_portolry_vanuatu_us6000u4jb",
+      "production": {
+        "status": "available",
+        "note": "Available in the Archive tab"
+      },
+      "included_in": [
+        {
+          "event_id": "us7000tupl",
+          "name": "M 6.0 - 164 km NW of Port-Olry, Vanuatu",
+          "relation": "mainshock",
+          "datasets": 1
+        }
+      ]
+    },
+    {
+      "event_id": "us6000u4ty",
+      "name": "2026 M 5.9 - 214 km ENE of Nagqu, China",
+      "magnitude": 5.9,
+      "date": "2026-10-25",
+      "location": "M 5.9 - 214 km ENE of Nagqu, China",
+      "epicenter": {
+        "lat": 32.4675,
+        "lon": 94.0105
+      },
+      "bounds": {
+        "lon_min": 94.411150329,
+        "lon_max": 97.512819477,
+        "lat_min": 32.117736583,
+        "lat_max": 34.100515947000005
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_58_209_km_ene_of_nagqu_china-D004",
+          "name": "Descending Track 004",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_58_209_km_ene_of_nagqu_china_us6000u4ty/S1-COSEIS_SAR_UR-D-R-004-tops-20261102_20260927-233630-00094E_00032N-PP-3081-v1_0_0/S1-COSEIS_SAR_UR-D-R-004-tops-20261102_20260927-233630-00094E_00032N-PP-3081-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "004",
+          "orbit_direction": "descending",
+          "date_range": "20261102 - 20260927",
+          "description": "Descending Track 004",
+          "product": "S1-COSEIS_SAR_UR-D-R-004-tops-20261102_20260927-233630-00094E_00032N-PP-3081-v1_0_0",
+          "orbits": {
+            "pre": "precise",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: no historic-mode pair on this track"
+          },
+          "contains_events": [
+            "us6000u43g",
+            "us6000u4ty"
+          ]
+        }
+      ],
+      "metadata": {
+        "depth_km": 7,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4ty",
+        "pager_alert": "green"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_58_209_km_ene_of_nagqu_china_us6000u4ty",
+      "sequence_role": "aftershock",
+      "mainshock_id": "us6000u43g",
+      "related_events": [
+        {
+          "event_id": "us6000u43g",
+          "name": "M 7.0 - 192 km ENE of Nagqu, China",
+          "magnitude": 7,
+          "time": "2026-10-22 14:33:40 UTC",
+          "relation": "mainshock",
+          "hours_from_mainshock": -68.9,
+          "distance_km": 22,
+          "epicenter": {
+            "lat": 32.3547,
+            "lon": 93.8178
+          },
+          "depth_km": 18,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u43g",
+          "has_own_entry": true
+        }
+      ],
+      "production": {
+        "status": "not_planned",
+        "note": "Not planned: no historic-mode pair on this track"
+      },
+      "included_in": [
+        {
+          "event_id": "us6000u43g",
+          "name": "M 7.0 - 192 km ENE of Nagqu, China",
+          "relation": "aftershock",
+          "datasets": 3
+        }
+      ]
+    },
+    {
+      "event_id": "us7000ttw5",
+      "name": "2026 M 5.7 - 91 km NE of Kiunga, Papua New Guinea",
+      "magnitude": 5.7,
+      "date": "2026-10-29",
+      "location": "M 5.7 - 91 km NE of Kiunga, Papua New Guinea",
+      "epicenter": {
+        "lat": -5.6555,
+        "lon": 141.9767
+      },
+      "bounds": {
+        "lon_min": 140.21486208299999,
+        "lon_max": 144.837086403,
+        "lat_min": -8.100279946999999,
+        "lat_max": -4.122499787
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_57_82_km_ne_of_kiunga_papua_new_guinea-A082",
+          "name": "Ascending Track 082",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_57_82_km_ne_of_kiunga_papua_new_guinea_us7000ttw5/S1-COSEIS_SAR_UR-A-R-082-tops-20261108_20261015-085449-00140E_00008S-PP-1240-v1_0_0/S1-COSEIS_SAR_UR-A-R-082-tops-20261108_20261015-085449-00140E_00008S-PP-1240-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "082",
+          "orbit_direction": "ascending",
+          "date_range": "20261108 - 20261015",
+          "description": "Ascending Track 082",
+          "product": "S1-COSEIS_SAR_UR-A-R-082-tops-20261108_20261015-085449-00140E_00008S-PP-1240-v1_0_0",
+          "orbits": {
+            "pre": "precise",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_57_82_km_ne_of_kiunga_papua_new_guinea-D031",
+          "name": "Descending Track 031",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_57_82_km_ne_of_kiunga_papua_new_guinea_us7000ttw5/S1-COSEIS_SAR_UR-D-R-031-tops-20261104_20261023-201308-00140E_00006S-PP-6afc-v1_0_0/S1-COSEIS_SAR_UR-D-R-031-tops-20261104_20261023-201308-00140E_00006S-PP-6afc-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "031",
+          "orbit_direction": "descending",
+          "date_range": "20261104 - 20261023",
+          "description": "Descending Track 031",
+          "product": "S1-COSEIS_SAR_UR-D-R-031-tops-20261104_20261023-201308-00140E_00006S-PP-6afc-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_57_82_km_ne_of_kiunga_papua_new_guinea-D133",
+          "name": "Descending Track 133",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_57_82_km_ne_of_kiunga_papua_new_guinea_us7000ttw5/S1-COSEIS_SAR_UR-D-R-133-tops-20261030_20261018-200513-00142E_00008S-PP-d6cb-v1_0_0/S1-COSEIS_SAR_UR-D-R-133-tops-20261030_20261018-200513-00142E_00008S-PP-d6cb-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "133",
+          "orbit_direction": "descending",
+          "date_range": "20261030 - 20261018",
+          "description": "Descending Track 133",
+          "product": "S1-COSEIS_SAR_UR-D-R-133-tops-20261030_20261018-200513-00142E_00008S-PP-d6cb-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        }
+      ],
+      "metadata": {
+        "depth_km": 10,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ttw5",
+        "pager_alert": "green"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_57_82_km_ne_of_kiunga_papua_new_guinea_us7000ttw5",
+      "production": {
+        "status": "not_planned",
+        "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+      }
+    },
+    {
+      "event_id": "us7000tupl",
+      "name": "2026 M 6.0 - 164 km NW of Port-Olry, Vanuatu",
+      "magnitude": 6,
+      "date": "2026-11-01",
+      "location": "M 6.0 - 164 km NW of Port-Olry, Vanuatu",
+      "epicenter": {
+        "lat": -14.1881,
+        "lon": 165.8237
+      },
+      "bounds": {
+        "lon_min": 165.194860467,
+        "lon_max": 167.940695997,
+        "lat_min": -16.209485901,
+        "lat_max": -14.032539715
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_60_165_km_nw_of_portolry_vanuatu-A154",
+          "name": "Ascending Track 154",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_60_165_km_nw_of_portolry_vanuatu_us7000tupl/S1-COSEIS_SAR_UR-A-R-154-tops-20261113_20261020-072148-00165E_00016S-PP-b3be-v1_0_0/S1-COSEIS_SAR_UR-A-R-154-tops-20261113_20261020-072148-00165E_00016S-PP-b3be-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "154",
+          "orbit_direction": "ascending",
+          "date_range": "20261113 - 20261020",
+          "description": "Ascending Track 154",
+          "product": "S1-COSEIS_SAR_UR-A-R-154-tops-20261113_20261020-072148-00165E_00016S-PP-b3be-v1_0_0",
+          "orbits": {
+            "pre": "precise",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "available",
+            "event_id": "us7000tupl",
+            "dataset_id": "m_60_165_km_nw_of_portolry_vanuatu-A154",
+            "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_60_164_km_nw_of_portolry_vanuatu_us7000tupl/S1-COSEIS_SAR-A-R-154-tops-20261113_20261101-072148-00165E_00016S-PP-0719-v1_0_0/S1-COSEIS_SAR-A-R-154-tops-20261113_20261101-072148-00165E_00016S-PP-0719-v1_0_0.nc",
+            "same_pair": false,
+            "note": "Precise orbits, historic-mode pair 20261113 / 20261101"
+          },
+          "contains_events": [
+            "us6000u4jb",
+            "us7000tupl"
+          ]
+        }
+      ],
+      "metadata": {
+        "depth_km": 12,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tupl",
+        "pager_alert": "green"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_60_165_km_nw_of_portolry_vanuatu_us7000tupl",
+      "sequence_role": "doublet partner",
+      "mainshock_id": "us6000u4jb",
+      "related_events": [
+        {
+          "event_id": "us6000u4jb",
+          "name": "M 6.1 - 163 km NW of Port-Olry, Vanuatu",
+          "magnitude": 6.1,
+          "time": "2026-10-24 02:35:57 UTC",
+          "relation": "mainshock",
+          "hours_from_mainshock": -201.2,
+          "distance_km": 11,
+          "epicenter": {
+            "lat": -14.1107,
+            "lon": 165.8938
+          },
+          "depth_km": 10,
+          "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4jb",
+          "has_own_entry": true
+        }
+      ],
+      "production": {
+        "status": "available",
+        "note": "Available in the Archive tab"
+      }
+    },
+    {
+      "event_id": "us7000ty1a",
+      "name": "2026 M 5.8 - 87 km WSW of Changuillo, Peru",
+      "magnitude": 5.8,
+      "date": "2026-11-13",
+      "location": "M 5.8 - 87 km WSW of Changuillo, Peru",
+      "epicenter": {
+        "lat": -15.016,
+        "lon": -75.9527
+      },
+      "bounds": {
+        "lon_min": -77.867461805,
+        "lon_max": -72.890235601,
+        "lat_min": -16.333651867,
+        "lat_max": -13.611428267
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_58_79_km_wsw_of_changuillo_peru-A018",
+          "name": "Ascending Track 018",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_58_79_km_wsw_of_changuillo_peru_us7000ty1a/S1-COSEIS_SAR_UR-A-R-018-tops-20261115_20261109-233255-00078W_00016S-PP-0c87-v1_0_0/S1-COSEIS_SAR_UR-A-R-018-tops-20261115_20261109-233255-00078W_00016S-PP-0c87-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1C",
+          "track": "018",
+          "orbit_direction": "ascending",
+          "date_range": "20261115 - 20261109",
+          "description": "Ascending Track 018",
+          "product": "S1-COSEIS_SAR_UR-A-R-018-tops-20261115_20261109-233255-00078W_00016S-PP-0c87-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_58_79_km_wsw_of_changuillo_peru-A120",
+          "name": "Ascending Track 120",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_58_79_km_wsw_of_changuillo_peru_us7000ty1a/S1-COSEIS_SAR_UR-A-R-120-tops-20261116_20261110-232429-00076W_00016S-PP-fb11-v1_0_0/S1-COSEIS_SAR_UR-A-R-120-tops-20261116_20261110-232429-00076W_00016S-PP-fb11-v1_0_0.nc",
+          "satellite": "Sentinel-1C_Sentinel-1D",
+          "track": "120",
+          "orbit_direction": "ascending",
+          "date_range": "20261116 - 20261110",
+          "description": "Ascending Track 120",
+          "product": "S1-COSEIS_SAR_UR-A-R-120-tops-20261116_20261110-232429-00076W_00016S-PP-fb11-v1_0_0",
+          "orbits": {
+            "post": "restituted",
+            "pre": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_58_79_km_wsw_of_changuillo_peru-D098",
+          "name": "Descending Track 098",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_58_79_km_wsw_of_changuillo_peru_us7000ty1a/S1-COSEIS_SAR_UR-D-R-098-tops-20261115_20261103-103135-00076W_00016S-PP-1a06-v1_0_0/S1-COSEIS_SAR_UR-D-R-098-tops-20261115_20261103-103135-00076W_00016S-PP-1a06-v1_0_0.nc",
+          "satellite": "Sentinel-1C_Sentinel-1C",
+          "track": "098",
+          "orbit_direction": "descending",
+          "date_range": "20261115 - 20261103",
+          "description": "Descending Track 098",
+          "product": "S1-COSEIS_SAR_UR-D-R-098-tops-20261115_20261103-103135-00076W_00016S-PP-1a06-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_58_79_km_wsw_of_changuillo_peru-D171",
+          "name": "Descending Track 171",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_58_79_km_wsw_of_changuillo_peru_us7000ty1a/S1-COSEIS_SAR_UR-D-R-171-tops-20261120_20261108-103929-00078W_00015S-PP-57d9-v1_0_0/S1-COSEIS_SAR_UR-D-R-171-tops-20261120_20261108-103929-00078W_00015S-PP-57d9-v1_0_0.nc",
+          "satellite": "Sentinel-1C_Sentinel-1C",
+          "track": "171",
+          "orbit_direction": "descending",
+          "date_range": "20261120 - 20261108",
+          "description": "Descending Track 171",
+          "product": "S1-COSEIS_SAR_UR-D-R-171-tops-20261120_20261108-103929-00078W_00015S-PP-57d9-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        }
+      ],
+      "metadata": {
+        "depth_km": 14,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty1a",
+        "pager_alert": "green"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_58_79_km_wsw_of_changuillo_peru_us7000ty1a",
+      "production": {
+        "status": "not_planned",
+        "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+      }
+    },
+    {
+      "event_id": "us7000tyek",
+      "name": "2026 M 5.5 - 17 km E of Pilar, Philippines",
+      "magnitude": 5.5,
+      "date": "2026-11-15",
+      "location": "M 5.5 - 17 km E of Pilar, Philippines",
+      "epicenter": {
+        "lat": 9.8669,
+        "lon": 126.2599
+      },
+      "bounds": {
+        "lon_min": 124.773750619,
+        "lon_max": 127.822364169,
+        "lat_min": 7.4741241569999985,
+        "lat_max": 12.248571621
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_55_9_km_e_of_union_philippines-A171",
+          "name": "Ascending Track 171",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_55_9_km_e_of_union_philippines_us7000tyek/S1-COSEIS_SAR_UR-A-R-171-tops-20261120_20261108-094812-00125E_00007N-PP-5a82-v1_0_0/S1-COSEIS_SAR_UR-A-R-171-tops-20261120_20261108-094812-00125E_00007N-PP-5a82-v1_0_0.nc",
+          "satellite": "Sentinel-1C_Sentinel-1C",
+          "track": "171",
+          "orbit_direction": "ascending",
+          "date_range": "20261120 - 20261108",
+          "description": "Ascending Track 171",
+          "product": "S1-COSEIS_SAR_UR-A-R-171-tops-20261120_20261108-094812-00125E_00007N-PP-5a82-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_55_9_km_e_of_union_philippines-D163",
+          "name": "Descending Track 163",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_55_9_km_e_of_union_philippines_us7000tyek/S1-COSEIS_SAR_UR-D-R-163-tops-20261119_20261113-212239-00125E_00009N-PP-5c75-v1_0_0/S1-COSEIS_SAR_UR-D-R-163-tops-20261119_20261113-212239-00125E_00009N-PP-5c75-v1_0_0.nc",
+          "satellite": "Sentinel-1C_Sentinel-1D",
+          "track": "163",
+          "orbit_direction": "descending",
+          "date_range": "20261119 - 20261113",
+          "description": "Descending Track 163",
+          "product": "S1-COSEIS_SAR_UR-D-R-163-tops-20261119_20261113-212239-00125E_00009N-PP-5c75-v1_0_0",
+          "orbits": {
+            "post": "restituted",
+            "pre": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        }
+      ],
+      "metadata": {
+        "depth_km": 35,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyek",
+        "pager_alert": "green"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_55_9_km_e_of_union_philippines_us7000tyek",
+      "production": {
+        "status": "not_planned",
+        "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+      }
+    },
+    {
+      "event_id": "us7000tyxi",
+      "name": "2026 M 5.8 - 42 km NNE of Ruteng, Indonesia",
+      "magnitude": 5.8,
+      "date": "2026-11-18",
+      "location": "M 5.8 - 42 km NNE of Ruteng, Indonesia",
+      "epicenter": {
+        "lat": -8.2391,
+        "lon": 120.5408
+      },
+      "bounds": {
+        "lon_min": 120.23236209699999,
+        "lon_max": 122.90847534899999,
+        "lat_min": -8.567500942999999,
+        "lat_max": -6.577777128999999
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_58_40_km_n_of_ruteng_indonesia-A112",
+          "name": "Ascending Track 112",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_58_40_km_n_of_ruteng_indonesia_us7000tyxi/S1-COSEIS_SAR_UR-A-R-112-tops-20261122_20261110-101642-00120E_00009S-PP-f24c-v1_0_0/S1-COSEIS_SAR_UR-A-R-112-tops-20261122_20261110-101642-00120E_00009S-PP-f24c-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "112",
+          "orbit_direction": "ascending",
+          "date_range": "20261122 - 20261110",
+          "description": "Ascending Track 112",
+          "product": "S1-COSEIS_SAR_UR-A-R-112-tops-20261122_20261110-101642-00120E_00009S-PP-f24c-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        }
+      ],
+      "metadata": {
+        "depth_km": 10,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyxi",
+        "pager_alert": "green"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_58_40_km_n_of_ruteng_indonesia_us7000tyxi",
+      "production": {
+        "status": "not_planned",
+        "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+      }
+    },
+    {
+      "event_id": "us6000ucly",
+      "name": "2026 M 5.9 - 238 km SW of Yanglong, China",
+      "magnitude": 5.9,
+      "date": "2026-11-21",
+      "location": "M 5.9 - 238 km SW of Yanglong, China",
+      "epicenter": {
+        "lat": 37.1958,
+        "lon": 96.6398
+      },
+      "bounds": {
+        "lon_min": 93.005039693,
+        "lon_max": 99.598098123,
+        "lat_min": 34.799680773000006,
+        "lat_max": 39.118849295000004
+      },
+      "datasets": [
+        {
+          "dataset_id": "m_59_238_km_sw_of_yanglong_china-A099",
+          "name": "Ascending Track 099",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_59_238_km_sw_of_yanglong_china_us6000ucly/S1-COSEIS_SAR_UR-A-R-099-tops-20261121_20261109-112644-00096E_00036N-PP-b388-v1_0_0/S1-COSEIS_SAR_UR-A-R-099-tops-20261121_20261109-112644-00096E_00036N-PP-b388-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "099",
+          "orbit_direction": "ascending",
+          "date_range": "20261121 - 20261109",
+          "description": "Ascending Track 099",
+          "product": "S1-COSEIS_SAR_UR-A-R-099-tops-20261121_20261109-112644-00096E_00036N-PP-b388-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_59_238_km_sw_of_yanglong_china-A172",
+          "name": "Ascending Track 172",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_59_238_km_sw_of_yanglong_china_us6000ucly/S1-COSEIS_SAR_UR-A-R-172-tops-20261126_20261114-113431-00095E_00035N-PP-98f7-v1_0_0/S1-COSEIS_SAR_UR-A-R-172-tops-20261126_20261114-113431-00095E_00035N-PP-98f7-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "172",
+          "orbit_direction": "ascending",
+          "date_range": "20261126 - 20261114",
+          "description": "Ascending Track 172",
+          "product": "S1-COSEIS_SAR_UR-A-R-172-tops-20261126_20261114-113431-00095E_00035N-PP-98f7-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_59_238_km_sw_of_yanglong_china-D004",
+          "name": "Descending Track 004",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_59_238_km_sw_of_yanglong_china_us6000ucly/S1-COSEIS_SAR_UR-D-R-004-tops-20261208_20261114-233527-00095E_00035N-PP-c106-v1_0_0/S1-COSEIS_SAR_UR-D-R-004-tops-20261208_20261114-233527-00095E_00035N-PP-c106-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "004",
+          "orbit_direction": "descending",
+          "date_range": "20261208 - 20261114",
+          "description": "Descending Track 004",
+          "product": "S1-COSEIS_SAR_UR-D-R-004-tops-20261208_20261114-233527-00095E_00035N-PP-c106-v1_0_0",
+          "orbits": {
+            "pre": "precise",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        },
+        {
+          "dataset_id": "m_59_238_km_sw_of_yanglong_china-D077",
+          "name": "Descending Track 077",
+          "url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_59_238_km_sw_of_yanglong_china_us6000ucly/S1-COSEIS_SAR_UR-D-R-077-tops-20261201_20261119-234336-00093E_00035N-PP-6f16-v1_0_0/S1-COSEIS_SAR_UR-D-R-077-tops-20261201_20261119-234336-00093E_00035N-PP-6f16-v1_0_0.nc",
+          "satellite": "Sentinel-1D_Sentinel-1D",
+          "track": "077",
+          "orbit_direction": "descending",
+          "date_range": "20261201 - 20261119",
+          "description": "Descending Track 077",
+          "product": "S1-COSEIS_SAR_UR-D-R-077-tops-20261201_20261119-234336-00093E_00035N-PP-6f16-v1_0_0",
+          "orbits": {
+            "pre": "restituted",
+            "post": "restituted"
+          },
+          "production": {
+            "status": "not_planned",
+            "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+          }
+        }
+      ],
+      "metadata": {
+        "depth_km": 10,
+        "usgs_event_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucly",
+        "pager_alert": "yellow"
+      },
+      "has_model": false,
+      "folder": "URGENT_RESPONSE/2026/m_59_238_km_sw_of_yanglong_china_us6000ucly",
+      "production": {
+        "status": "not_planned",
+        "note": "Not planned: below the archive's criteria (M 6.0 or larger)"
+      }
+    }
+  ],
+  "total_events": 27,
+  "total_datasets": 63,
+  "production_counts": {
+    "pending": 0,
+    "available": 23,
+    "not_planned": 40
+  }
+}

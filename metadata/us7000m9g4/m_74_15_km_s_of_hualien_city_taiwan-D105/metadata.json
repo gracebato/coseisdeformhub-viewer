@@ -2,7 +2,7 @@
   "event_id": "us7000m9g4",
   "job_id": "m_74_15_km_s_of_hualien_city_taiwan-D105",
   "event_title": "M 7.4 - 15 km S of Hualien City, Taiwan",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -2.6852,

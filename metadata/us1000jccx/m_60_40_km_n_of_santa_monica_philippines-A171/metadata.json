@@ -2,7 +2,7 @@
   "event_id": "us1000jccx",
   "job_id": "m_60_40_km_n_of_santa_monica_philippines-A171",
   "event_title": "M 6.0 - 40 km N of Santa Monica, Philippines",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.1684,

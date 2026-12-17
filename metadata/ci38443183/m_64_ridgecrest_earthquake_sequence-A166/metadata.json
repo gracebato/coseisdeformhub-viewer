@@ -2,7 +2,7 @@
   "event_id": "ci38443183",
   "job_id": "m_64_ridgecrest_earthquake_sequence-A166",
   "event_title": "M 6.4 - Ridgecrest Earthquake Sequence",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.0388,

@@ -2,7 +2,7 @@
   "event_id": "us7000stbz",
   "job_id": "m_63_262_km_sse_of_dunhuang_china-A070",
   "event_title": "M 6.3 - 262 km SSE of Dunhuang, China",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.0612,

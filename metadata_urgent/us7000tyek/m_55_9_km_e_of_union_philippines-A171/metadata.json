@@ -1,0 +1,35 @@
+{
+  "event_id": "us7000tyek",
+  "job_id": "m_55_9_km_e_of_union_philippines-A171",
+  "event_title": "M 5.5 - 17 km E of Pilar, Philippines",
+  "png_version": 3,
+  "color_limits": {
+    "los": [
+      -0.1481,
+      0.1481
+    ],
+    "range": [
+      -1.1284,
+      1.1284
+    ],
+    "azimuth": [
+      -2.8507,
+      2.8507
+    ]
+  },
+  "orbit": "ascending",
+  "track": "171",
+  "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_55_9_km_e_of_union_philippines_us7000tyek/S1-COSEIS_SAR_UR-A-R-171-tops-20261120_20261108-094812-00125E_00007N-PP-5a82-v1_0_0/S1-COSEIS_SAR_UR-A-R-171-tops-20261120_20261108-094812-00125E_00007N-PP-5a82-v1_0_0.nc",
+  "stats": {
+    "min": -0.2311120182275772,
+    "max": 0.10787423700094223,
+    "mean": -0.04007226973772049,
+    "std": 0.04312171787023544
+  },
+  "bounds": {
+    "lon_min": 124.773750619,
+    "lon_max": 127.723752979,
+    "lat_min": 7.4741241569999985,
+    "lat_max": 10.909126904999999
+  }
+}

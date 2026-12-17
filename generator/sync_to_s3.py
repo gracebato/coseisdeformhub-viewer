@@ -22,7 +22,8 @@ Uploads:
     data/pngs/<event_id>/<dataset_id>/*.png,
               <event_id>/<dataset_id>/metadata.json
         -> s3://bucket/COSEIS-ONE_STOP_SHOP/deformhub-viewer/pngs/<event_id>/<dataset_id>/...
-    (this must match DEFORMHUB_CONFIG.imageBaseUrl in the viewer HTML)
+    (this must match imageBaseUrl in the viewer HTML; --source data/pngs_urgent
+    --prefix pngs_urgent uploads the urgent-response tab's images)
 """
 
 import subprocess
@@ -42,11 +43,16 @@ def main():
     parser.add_argument('--bucket', required=True, help='S3 bucket name')
     parser.add_argument('--profile', default=None, help='AWS CLI profile to use (e.g. an SSO profile)')
     parser.add_argument('--dry-run', action='store_true', help='Pass --dryrun to aws s3 sync')
+    parser.add_argument('--source', default=str(PNG_DIR),
+                        help='Local folder to upload (default: data/pngs)')
+    parser.add_argument('--prefix', default='pngs',
+                        help='Folder under deformhub-viewer/ to upload to (default: pngs; '
+                             'pngs_urgent for the urgent-response tab)')
     args = parser.parse_args()
 
     sync_cmd = [
-        'aws', 's3', 'sync', str(PNG_DIR),
-        f's3://{args.bucket}/COSEIS-ONE_STOP_SHOP/deformhub-viewer/pngs/',
+        'aws', 's3', 'sync', args.source,
+        f's3://{args.bucket}/COSEIS-ONE_STOP_SHOP/deformhub-viewer/{args.prefix}/',
         '--exclude', 'catalog.json',
         '--exclude', '_*',  # internal log files: _generation_log.jsonl, _run_full.log, etc.
         '--exclude', '.DS_Store',

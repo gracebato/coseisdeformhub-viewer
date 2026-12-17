@@ -2,7 +2,7 @@
   "event_id": "us10007mf5",
   "job_id": "m_60_175_km_se_of_kokopo_papua_new_guinea-A169",
   "event_title": "M 6.0 - 175 km SE of Kokopo, Papua New Guinea",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.7733,

@@ -2,7 +2,7 @@
   "event_id": "us7000maxr",
   "job_id": "m_64_150_km_nw_of_tobelo_indonesia-D090",
   "event_title": "M 6.4 - 150 km NW of Tobelo, Indonesia",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -2.4772,

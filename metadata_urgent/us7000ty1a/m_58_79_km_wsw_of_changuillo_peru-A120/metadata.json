@@ -1,0 +1,35 @@
+{
+  "event_id": "us7000ty1a",
+  "job_id": "m_58_79_km_wsw_of_changuillo_peru-A120",
+  "event_title": "M 5.8 - 87 km WSW of Changuillo, Peru",
+  "png_version": 3,
+  "color_limits": {
+    "los": [
+      -0.1268,
+      0.1268
+    ],
+    "range": [
+      -0.3276,
+      0.3276
+    ],
+    "azimuth": [
+      -1.0952,
+      1.0952
+    ]
+  },
+  "orbit": "ascending",
+  "track": "120",
+  "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_58_79_km_wsw_of_changuillo_peru_us7000ty1a/S1-COSEIS_SAR_UR-A-R-120-tops-20261116_20261110-232429-00076W_00016S-PP-fb11-v1_0_0/S1-COSEIS_SAR_UR-A-R-120-tops-20261116_20261110-232429-00076W_00016S-PP-fb11-v1_0_0.nc",
+  "stats": {
+    "min": -0.004775563720613718,
+    "max": 0.20435075461864471,
+    "mean": 0.07655224949121475,
+    "std": 0.019349630922079086
+  },
+  "bounds": {
+    "lon_min": -75.673015605,
+    "lon_max": -72.890235601,
+    "lat_min": -15.630318771,
+    "lat_max": -13.611428267
+  }
+}

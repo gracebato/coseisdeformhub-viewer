@@ -2,7 +2,7 @@
   "event_id": "us7000pmem",
   "job_id": "m_67_170_km_wsw_of_riverton_new_zealand-A169",
   "event_title": "M 6.7 - 170 km WSW of Riverton, New Zealand",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.3776,

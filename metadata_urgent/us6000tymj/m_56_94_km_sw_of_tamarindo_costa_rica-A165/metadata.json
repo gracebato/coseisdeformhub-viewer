@@ -1,0 +1,35 @@
+{
+  "event_id": "us6000tymj",
+  "job_id": "m_56_94_km_sw_of_tamarindo_costa_rica-A165",
+  "event_title": "M 5.6 - 91 km SW of Tamarindo, Costa Rica",
+  "png_version": 3,
+  "color_limits": {
+    "los": [
+      -0.2868,
+      0.2868
+    ],
+    "range": [
+      -1.092,
+      1.092
+    ],
+    "azimuth": [
+      -3.07,
+      3.07
+    ]
+  },
+  "orbit": "ascending",
+  "track": "165",
+  "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_56_94_km_sw_of_tamarindo_costa_rica_us6000tymj/S1-COSEIS_SAR_UR-A-R-165-tops-20261008_20260926-235600-00087W_00008N-PP-a3fe-v1_0_0/S1-COSEIS_SAR_UR-A-R-165-tops-20261008_20260926-235600-00087W_00008N-PP-a3fe-v1_0_0.nc",
+  "stats": {
+    "min": 0.1560940146446228,
+    "max": 0.3130210041999817,
+    "mean": 0.2363734245300293,
+    "std": 0.02201392501592636
+  },
+  "bounds": {
+    "lon_min": -86.992184127,
+    "lon_max": -84.310793093,
+    "lat_min": 8.068569876999998,
+    "lat_max": 10.336627247
+  }
+}

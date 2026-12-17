@@ -2,7 +2,7 @@
   "event_id": "us7000qx2g",
   "job_id": "m_78_140_km_e_of_petropavlovskkamchatsky_russia-A111",
   "event_title": "M 7.8 - 140 km E of Petropavlovsk-Kamchatsky, Russia",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.1117,

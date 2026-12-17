@@ -1,0 +1,35 @@
+{
+  "event_id": "us6000u43g",
+  "job_id": "m_70_189_km_ene_of_nagqu_china-A143",
+  "event_title": "M 7.0 - 189 km ENE of Nagqu, China",
+  "png_version": 3,
+  "color_limits": {
+    "los": [
+      -0.1214,
+      0.1214
+    ],
+    "range": [
+      -1.7836,
+      1.7836
+    ],
+    "azimuth": [
+      -5.7017,
+      5.7017
+    ]
+  },
+  "orbit": "ascending",
+  "track": "143",
+  "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_70_189_km_ene_of_nagqu_china_us6000u43g/S1-COSEIS_SAR-A-R-143-tops-20261031_20261019-115004-00091E_00031N-PP-c607-v1_0_0/S1-COSEIS_SAR-A-R-143-tops-20261031_20261019-115004-00091E_00031N-PP-c607-v1_0_0.nc",
+  "stats": {
+    "min": -0.4138793349266052,
+    "max": 0.4699252247810364,
+    "mean": 0.03551331162452698,
+    "std": 0.039513565599918365
+  },
+  "bounds": {
+    "lon_min": 91.173650939,
+    "lon_max": 94.241708949,
+    "lat_min": 31.463292415,
+    "lat_max": 33.511905165
+  }
+}

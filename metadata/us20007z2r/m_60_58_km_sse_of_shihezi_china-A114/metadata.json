@@ -2,7 +2,7 @@
   "event_id": "us20007z2r",
   "job_id": "m_60_58_km_sse_of_shihezi_china-A114",
   "event_title": "M 6.0 - 58 km SSE of Shihezi, China",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.0204,

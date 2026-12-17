@@ -2,7 +2,7 @@
   "event_id": "us6000r3at",
   "job_id": "m_60_81_km_sw_of_acajutla_el_salvador-D128",
   "event_title": "M 6.0 - 88 km SW of Acajutla, El Salvador",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.0701,

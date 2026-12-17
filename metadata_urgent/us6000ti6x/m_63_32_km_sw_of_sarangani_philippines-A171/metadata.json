@@ -1,0 +1,35 @@
+{
+  "event_id": "us6000ti6x",
+  "job_id": "m_63_32_km_sw_of_sarangani_philippines-A171",
+  "event_title": "M 6.3 - 32 km SW of Sarangani, Philippines",
+  "png_version": 3,
+  "color_limits": {
+    "los": [
+      -0.1271,
+      0.1271
+    ],
+    "range": [
+      -1.0192,
+      1.0192
+    ],
+    "azimuth": [
+      -2.8506,
+      2.8506
+    ]
+  },
+  "orbit": "ascending",
+  "track": "171",
+  "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_63_32_km_sw_of_sarangani_philippines_us6000ti6x/S1-COSEIS_SAR_UR-A-R-171-tops-20260816_20260623-094733-00125E_00006N-PP-9f57-v1_0_0/S1-COSEIS_SAR_UR-A-R-171-tops-20260816_20260623-094733-00125E_00006N-PP-9f57-v1_0_0.nc",
+  "stats": {
+    "min": -0.013036049902439117,
+    "max": 0.1681542992591858,
+    "mean": 0.08194565773010254,
+    "std": 0.01856539584696293
+  },
+  "bounds": {
+    "lon_min": 125.3912494435,
+    "lon_max": 128.0595817095,
+    "lat_min": 5.6380580115,
+    "lat_max": 7.913057101500001
+  }
+}

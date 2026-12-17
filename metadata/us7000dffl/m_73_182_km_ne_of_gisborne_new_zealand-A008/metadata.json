@@ -2,7 +2,7 @@
   "event_id": "us7000dffl",
   "job_id": "m_73_182_km_ne_of_gisborne_new_zealand-A008",
   "event_title": "M 7.3 - 182 km NE of Gisborne, New Zealand",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.0406,
