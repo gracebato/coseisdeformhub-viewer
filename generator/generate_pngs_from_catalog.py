@@ -4,7 +4,8 @@ Generate cached PNGs (los, wrapped_phase, range_offset, azimuth_offset) for ever
 job in the earthquake job catalog JSON, using each job's product_nc_url.
 
 The source NetCDF files (~3-4GB each) are read in place from --local-root
-($DEFORMHUB_NC_ROOT); PNGs + metadata.json go to data/pngs/<event_id>/<job_id>/.
+($DEFORMHUB_NC_ROOT); PNGs + metadata.json go to <--output-dir>/<event_id>/<job_id>/
+(default data/pngs).
 Files missing locally are skipped unless --allow-download is given (downloads cost
 S3 egress). Already-completed jobs are skipped, so the script is safe to interrupt
 and re-run.
@@ -42,7 +43,9 @@ EXCLUDED_JOBS_PATH = HERE / 'excluded_jobs.json'
 # Bump when the rendering changes so already-generated jobs get redone.
 # 2: azimuth offsets signed + = along flight direction for both orbits; range and
 #    azimuth offsets get their own color scale instead of borrowing the LOS one.
-PNG_VERSION = 2
+# 3: azimuth offsets shown with the sign stored in the .nc (no flip); the archive's
+#    .nc files now store + = along flight direction on both orbits.
+PNG_VERSION = 3
 OFFSET_CLIP_PERCENTILE = 98  # offsets are quantized (~0.2 m azimuth steps) with
                              # multi-meter decorrelated patches (p99 hit ±5 m on Ridgecrest D144)
 OFFSET_MIN_STEPS = 3  # ...but never narrower than 3 quantization steps
@@ -302,17 +305,28 @@ def compute_watermask(reference_da):
         mask_tif.unlink(missing_ok=True)
 
 
-def resolve_nc_source(nc_url, local_root, allow_download=False):
+# Archive folders a product URL can point into; local_root is HISTORIC_EVENTS and the
+# others are its siblings (e.g. URGENT_RESPONSE for the viewer's urgent-response tab).
+ARCHIVE_FOLDERS = ('HISTORIC_EVENTS', 'URGENT_RESPONSE')
+
+
+def resolve_nc_source(nc_url: str, local_root: str | None,
+                      allow_download: bool = False) -> str | None:
     """Map an aria-share product_nc_url onto local_root (the server's
-    HISTORIC_EVENTS directory) so the .nc is read in place instead of downloaded.
-    If the file isn't there, return the URL only with allow_download (downloads
-    cost S3 egress); otherwise return None and the job fails."""
-    marker = '/HISTORIC_EVENTS/'
+    HISTORIC_EVENTS directory, or its URGENT_RESPONSE sibling) so the .nc is read in
+    place instead of downloaded. If the file isn't there, return the URL only with
+    allow_download (downloads cost S3 egress); otherwise return None and the job fails."""
     local_path = None
-    if local_root and marker in nc_url:
-        local_path = Path(local_root) / nc_url.split(marker, 1)[1]
-        if local_path.exists():
-            return str(local_path)
+    for folder in ARCHIVE_FOLDERS:
+        marker = f'/{folder}/'
+        if local_root and marker in nc_url:
+            base = Path(local_root)
+            if folder != 'HISTORIC_EVENTS':
+                base = base.parent / folder
+            local_path = base / nc_url.split(marker, 1)[1]
+            if local_path.exists():
+                return str(local_path)
+            break
     if allow_download:
         print(f"  (not found locally: {local_path}, downloading instead)")
         return nc_url
@@ -390,12 +404,11 @@ def process_job(loader, job, job_dir, keep_nc=False, local_root=None, allow_down
             print(f"    (range offsets unavailable: {e})")
 
         try:
-            # Raw ARIA COSEIS azimuthPixelOffsets are positive opposite to the flight
-            # direction on both ascending and descending tracks (checked on Ridgecrest
-            # 2019 A064/D071 against the known right-lateral slip), so negate for all
-            # orbits to make + = motion along the flight direction. Range offsets
-            # already share losDisplacement's convention (+ = toward satellite).
-            az_off = -mask_fill_value(loader.load_azimuth_offsets(nc_source)).where(watermask)
+            # Shown with the sign stored in the .nc, as for range offsets: the PNG
+            # matches the product a user downloads. The archive's azimuthPixelOffsets
+            # are + along the flight direction on both orbits (topsApp's raw output is
+            # + against it; the archive flips it, see the layer's description).
+            az_off = mask_fill_value(loader.load_azimuth_offsets(nc_source)).where(watermask)
             az_lim = symmetric_limits(az_off.values, OFFSET_CLIP_PERCENTILE, min_steps=OFFSET_MIN_STEPS)
             color_limits['azimuth'] = az_lim
             plot_scalar_map(
@@ -457,6 +470,10 @@ def main():
     parser.add_argument('--local-root', default=os.environ.get('DEFORMHUB_NC_ROOT'),
                         help='Local HISTORIC_EVENTS directory to read .nc files from instead of '
                              'downloading (default: $DEFORMHUB_NC_ROOT)')
+    parser.add_argument('--output-dir', default=str(OUTPUT_DIR),
+                        help='Where PNGs and metadata.json go, as <event_id>/<job_id>/ '
+                             '(default: data/pngs; e.g. data/pngs_urgent with '
+                             '--catalog ../catalog_urgent.json)')
     parser.add_argument('--allow-download', action='store_true',
                         help='Download .nc files missing from --local-root from aria-share '
                              '(off by default: downloads cost S3 egress)')
@@ -482,13 +499,14 @@ def main():
             if skipped:
                 print(f"Skipping {skipped} permanently-excluded job(s) (see {EXCLUDED_JOBS_PATH.name})")
 
-    log_path = LOG_PATH
+    output_dir = Path(args.output_dir)
+    log_path = output_dir / LOG_PATH.name
     if args.shard:
         i, n = (int(x) for x in args.shard.split('/'))
         if not 0 <= i < n:
             parser.error('--shard must be I/N with 0 <= I < N')
         jobs = jobs[i::n]
-        log_path = OUTPUT_DIR / f'_generation_log_shard{i}of{n}.jsonl'
+        log_path = output_dir / f'_generation_log_shard{i}of{n}.jsonl'
         print(f"Shard {i}/{n}: {len(jobs)} jobs")
 
     jobs = jobs[args.start:]
@@ -503,7 +521,7 @@ def main():
     done = skipped = failed = 0
 
     for i, job in enumerate(jobs, 1):
-        job_dir = OUTPUT_DIR / job['event_id'] / job['job_id']
+        job_dir = output_dir / job['event_id'] / job['job_id']
 
         if already_done(job_dir):
             skipped += 1

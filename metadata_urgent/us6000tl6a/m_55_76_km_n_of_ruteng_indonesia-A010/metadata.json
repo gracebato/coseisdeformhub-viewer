@@ -1,0 +1,35 @@
+{
+  "event_id": "us6000tl6a",
+  "job_id": "m_55_76_km_n_of_ruteng_indonesia-A010",
+  "event_title": "M 5.5 - 78 km N of Ruteng, Indonesia",
+  "png_version": 3,
+  "color_limits": {
+    "los": [
+      -0.1517,
+      0.1517
+    ],
+    "range": [
+      -1.2012,
+      1.2012
+    ],
+    "azimuth": [
+      -3.2869,
+      3.2869
+    ]
+  },
+  "orbit": "ascending",
+  "track": "010",
+  "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_55_76_km_n_of_ruteng_indonesia_us6000tl6a/S1-COSEIS_SAR_UR-A-R-010-tops-20260823_20260617-102456-00118E_00009S-PP-5d11-v1_0_0/S1-COSEIS_SAR_UR-A-R-010-tops-20260823_20260617-102456-00118E_00009S-PP-5d11-v1_0_0.nc",
+  "stats": {
+    "min": -0.19915425777435303,
+    "max": 0.02996271662414074,
+    "mean": -0.08459135890007019,
+    "std": 0.025649184361100197
+  },
+  "bounds": {
+    "lon_min": 118.3337494665,
+    "lon_max": 121.0170817265,
+    "lat_min": -9.2936086825,
+    "lat_max": -7.1361095455
+  }
+}

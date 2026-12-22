@@ -1,0 +1,35 @@
+{
+  "event_id": "us6000u2y1",
+  "job_id": "m_57_48_km_wnw_of_khuzdar_pakistan-A042",
+  "event_title": "M 5.7 - 47 km WNW of Khuzdar, Pakistan",
+  "png_version": 3,
+  "color_limits": {
+    "los": [
+      -0.2386,
+      0.2386
+    ],
+    "range": [
+      -0.5824,
+      0.5824
+    ],
+    "azimuth": [
+      -1.5344,
+      1.5344
+    ]
+  },
+  "orbit": "ascending",
+  "track": "042",
+  "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_57_48_km_wnw_of_khuzdar_pakistan_us6000u2y1/S1-COSEIS_SAR_UR-A-R-042-tops-20261024_20261012-133551-00065E_00027N-PP-5cd6-v1_0_0/S1-COSEIS_SAR_UR-A-R-042-tops-20261024_20261012-133551-00065E_00027N-PP-5cd6-v1_0_0.nc",
+  "stats": {
+    "min": -0.11406009644269943,
+    "max": 0.27542349696159363,
+    "mean": 0.06486070156097412,
+    "std": 0.07673879712820053
+  },
+  "bounds": {
+    "lon_min": 65.38865031099999,
+    "lon_max": 68.354763795,
+    "lat_min": 27.259958919,
+    "lat_max": 29.150793765
+  }
+}

@@ -2,7 +2,7 @@
   "event_id": "us6000qh1r",
   "job_id": "m_60_78_km_s_of_kushiro_japan-D148",
   "event_title": "M 6.0 - 78 km S of Kushiro, Japan",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.0499,

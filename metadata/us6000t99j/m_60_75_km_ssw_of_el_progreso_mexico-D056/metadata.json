@@ -2,7 +2,7 @@
   "event_id": "us6000t99j",
   "job_id": "m_60_75_km_ssw_of_el_progreso_mexico-D056",
   "event_title": "M 6.0 - 75 km SSW of El Progreso, Mexico",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.3176,

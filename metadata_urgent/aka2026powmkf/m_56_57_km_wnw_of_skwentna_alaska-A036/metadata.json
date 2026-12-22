@@ -1,0 +1,35 @@
+{
+  "event_id": "aka2026powmkf",
+  "job_id": "m_56_57_km_wnw_of_skwentna_alaska-A036",
+  "event_title": "M 5.6 - 57 km WNW of Skwentna, Alaska",
+  "png_version": 3,
+  "color_limits": {
+    "los": [
+      -0.0313,
+      0.0313
+    ],
+    "range": [
+      -0.728,
+      0.728
+    ],
+    "azimuth": [
+      -2.8433,
+      2.8433
+    ]
+  },
+  "orbit": "ascending",
+  "track": "036",
+  "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_56_57_km_wnw_of_skwentna_alaska_aka2026powmkf/S1-COSEIS_SAR_UR-A-R-036-tops-20260819_20260807-035234-00157W_00061N-PP-56f7-v1_0_0/S1-COSEIS_SAR_UR-A-R-036-tops-20260819_20260807-035234-00157W_00061N-PP-56f7-v1_0_0.nc",
+  "stats": {
+    "min": -0.08349552005529404,
+    "max": 0.0455663725733757,
+    "mean": -0.012213731184601784,
+    "std": 0.008746342733502388
+  },
+  "bounds": {
+    "lon_min": -156.8012504795,
+    "lon_max": -151.2120860485,
+    "lat_min": 61.0771845025,
+    "lat_max": 62.967183746500005
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "event_id": "us7000ttw5",
+  "job_id": "m_57_82_km_ne_of_kiunga_papua_new_guinea-D031",
+  "event_title": "M 5.7 - 91 km NE of Kiunga, Papua New Guinea",
+  "png_version": 3,
+  "color_limits": {
+    "los": [
+      -0.1949,
+      0.1949
+    ],
+    "range": [
+      -1.2376,
+      1.2376
+    ],
+    "azimuth": [
+      -2.8496,
+      2.8496
+    ]
+  },
+  "orbit": "descending",
+  "track": "031",
+  "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_57_82_km_ne_of_kiunga_papua_new_guinea_us7000ttw5/S1-COSEIS_SAR_UR-D-R-031-tops-20261104_20261023-201308-00140E_00006S-PP-6afc-v1_0_0/S1-COSEIS_SAR_UR-D-R-031-tops-20261104_20261023-201308-00140E_00006S-PP-6afc-v1_0_0.nc",
+  "stats": {
+    "min": -0.0022021066397428513,
+    "max": 0.22974847257137299,
+    "mean": 0.1154240295290947,
+    "std": 0.04273822903633118
+  },
+  "bounds": {
+    "lon_min": 140.21486208299999,
+    "lon_max": 142.86708642699998,
+    "lat_min": -6.208057010999999,
+    "lat_max": -4.122499787
+  }
+}

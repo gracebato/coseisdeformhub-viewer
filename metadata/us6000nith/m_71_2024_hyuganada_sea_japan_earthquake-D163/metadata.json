@@ -2,7 +2,7 @@
   "event_id": "us6000nith",
   "job_id": "m_71_2024_hyuganada_sea_japan_earthquake-D163",
   "event_title": "M 7.1 - 2024 Hyuganada Sea, Japan Earthquake",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.2959,

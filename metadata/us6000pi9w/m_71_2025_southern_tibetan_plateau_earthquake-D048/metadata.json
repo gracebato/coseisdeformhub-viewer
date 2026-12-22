@@ -2,7 +2,7 @@
   "event_id": "us6000pi9w",
   "job_id": "m_71_2025_southern_tibetan_plateau_earthquake-D048",
   "event_title": "M 7.1 - 2025 Southern Tibetan Plateau Earthquake",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.197,

@@ -2,7 +2,7 @@
   "event_id": "us1000ghda",
   "job_id": "m_60_32_km_sw_of_javnrd_iran-A072",
   "event_title": "M 6.0 - 32 km SW of Jav\u0101nr\u016bd, Iran",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.0518,

@@ -2,7 +2,7 @@
   "event_id": "us600042fx",
   "job_id": "m_64_31_km_wsw_of_tsuruoka_japan-D046",
   "event_title": "M 6.4 - 31 km WSW of Tsuruoka, Japan",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.0774,

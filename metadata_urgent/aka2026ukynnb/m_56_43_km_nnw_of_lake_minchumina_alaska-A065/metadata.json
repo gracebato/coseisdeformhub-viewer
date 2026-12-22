@@ -1,0 +1,35 @@
+{
+  "event_id": "aka2026ukynnb",
+  "job_id": "m_56_43_km_nnw_of_lake_minchumina_alaska-A065",
+  "event_title": "M 5.6 - 43 km NNW of Lake Minchumina, Alaska",
+  "png_version": 3,
+  "color_limits": {
+    "los": [
+      -0.3563,
+      0.3563
+    ],
+    "range": [
+      -18.6729,
+      18.6729
+    ],
+    "azimuth": [
+      -94.4718,
+      94.4718
+    ]
+  },
+  "orbit": "ascending",
+  "track": "065",
+  "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_56_43_km_nnw_of_lake_minchumina_alaska_aka2026ukynnb/S1-COSEIS_SAR_UR-A-R-065-tops-20261207_20260902-033625-00153W_00062N-PP-b9bf-v1_0_0/S1-COSEIS_SAR_UR-A-R-065-tops-20261207_20260902-033625-00153W_00062N-PP-b9bf-v1_0_0.nc",
+  "stats": {
+    "min": -0.46136242151260376,
+    "max": 0.3169304132461548,
+    "mean": -0.08361390233039856,
+    "std": 0.18055716156959534
+  },
+  "bounds": {
+    "lon_min": -153.285416095,
+    "lon_max": -147.47402255699998,
+    "lat_min": 62.23690334500001,
+    "lat_max": 64.13190486100001
+  }
+}

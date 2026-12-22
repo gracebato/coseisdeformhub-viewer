@@ -2,7 +2,7 @@
   "event_id": "us6000m0xl",
   "job_id": "m_75_2024_noto_peninsula_japan_earthquake-D119",
   "event_title": "M 7.5 - 2024 Noto Peninsula, Japan Earthquake",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.1397,

@@ -2,7 +2,7 @@
   "event_id": "us20005iis",
   "job_id": "m_70_6_km_ese_of_kumamoto_japan-A156",
   "event_title": "M 7.0 - 6 km ESE of Kumamoto, Japan",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.2136,

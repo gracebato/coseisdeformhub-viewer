@@ -1,0 +1,35 @@
+{
+  "event_id": "us6000ucly",
+  "job_id": "m_59_238_km_sw_of_yanglong_china-D077",
+  "event_title": "M 5.9 - 238 km SW of Yanglong, China",
+  "png_version": 3,
+  "color_limits": {
+    "los": [
+      -0.0199,
+      0.0199
+    ],
+    "range": [
+      -0.1092,
+      0.1092
+    ],
+    "azimuth": [
+      -0.6575,
+      0.6575
+    ]
+  },
+  "orbit": "descending",
+  "track": "077",
+  "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_59_238_km_sw_of_yanglong_china_us6000ucly/S1-COSEIS_SAR_UR-D-R-077-tops-20261201_20261119-234336-00093E_00035N-PP-6f16-v1_0_0/S1-COSEIS_SAR_UR-D-R-077-tops-20261201_20261119-234336-00093E_00035N-PP-6f16-v1_0_0.nc",
+  "stats": {
+    "min": -0.10558990389108658,
+    "max": 0.11927729845046997,
+    "mean": 0.004316902253776789,
+    "std": 0.007419907487928867
+  },
+  "bounds": {
+    "lon_min": 93.005039693,
+    "lon_max": 96.598931457,
+    "lat_min": 35.395235205000006,
+    "lat_max": 38.863293535000004
+  }
+}

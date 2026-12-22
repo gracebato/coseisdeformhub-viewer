@@ -1,0 +1,35 @@
+{
+  "event_id": "us6000u4bk",
+  "job_id": "m_57_61_km_wnw_of_leni_italy-A044",
+  "event_title": "M 5.7 - 62 km WNW of Leni, Italy",
+  "png_version": 3,
+  "color_limits": {
+    "los": [
+      -0.1709,
+      0.1709
+    ],
+    "range": [
+      -0.5824,
+      0.5824
+    ],
+    "azimuth": [
+      -1.9716,
+      1.9716
+    ]
+  },
+  "orbit": "ascending",
+  "track": "044",
+  "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_57_61_km_wnw_of_leni_italy_us6000u4bk/S1-COSEIS_SAR_UR-A-R-044-tops-20261024_20261018-165609-00013E_00037N-PP-3412-v1_0_0/S1-COSEIS_SAR_UR-A-R-044-tops-20261024_20261018-165609-00013E_00037N-PP-3412-v1_0_0.nc",
+  "stats": {
+    "min": -0.357963502407074,
+    "max": 0.1250612735748291,
+    "mean": -0.060288213193416595,
+    "std": 0.06677848100662231
+  },
+  "bounds": {
+    "lon_min": 13.480594829000001,
+    "lon_max": 17.061153249,
+    "lat_min": 37.087735759000005,
+    "lat_max": 39.961071391000004
+  }
+}

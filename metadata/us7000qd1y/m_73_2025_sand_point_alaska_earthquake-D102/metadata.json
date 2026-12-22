@@ -2,7 +2,7 @@
   "event_id": "us7000qd1y",
   "job_id": "m_73_2025_sand_point_alaska_earthquake-D102",
   "event_title": "M 7.3 - 2025 Sand Point, Alaska Earthquake",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.7786,

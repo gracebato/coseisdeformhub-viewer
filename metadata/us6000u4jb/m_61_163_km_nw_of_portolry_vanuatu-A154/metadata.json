@@ -1,0 +1,35 @@
+{
+  "event_id": "us6000u4jb",
+  "job_id": "m_61_163_km_nw_of_portolry_vanuatu-A154",
+  "event_title": "M 6.1 - 163 km NW of Port-Olry, Vanuatu",
+  "png_version": 3,
+  "color_limits": {
+    "los": [
+      -0.0836,
+      0.0836
+    ],
+    "range": [
+      -0.8372,
+      0.8372
+    ],
+    "azimuth": [
+      -2.4091,
+      2.4091
+    ]
+  },
+  "orbit": "ascending",
+  "track": "154",
+  "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/HISTORIC_EVENTS/2026/m_61_163_km_nw_of_portolry_vanuatu_us6000u4jb/S1-COSEIS_SAR-A-R-154-tops-20261101_20261020-072149-00165E_00016S-PP-0e2f-v1_0_0/S1-COSEIS_SAR-A-R-154-tops-20261101_20261020-072149-00165E_00016S-PP-0e2f-v1_0_0.nc",
+  "stats": {
+    "min": -0.03156011551618576,
+    "max": 0.12056669592857361,
+    "mean": 0.05783828720450401,
+    "std": 0.014203694649040699
+  },
+  "bounds": {
+    "lon_min": 165.194860467,
+    "lon_max": 167.940695997,
+    "lat_min": -16.209208123,
+    "lat_max": -14.032539715
+  }
+}

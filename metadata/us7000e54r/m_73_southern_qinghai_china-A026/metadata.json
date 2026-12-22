@@ -2,7 +2,7 @@
   "event_id": "us7000e54r",
   "job_id": "m_73_southern_qinghai_china-A026",
   "event_title": "M 7.3 - Southern Qinghai, China",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.1398,

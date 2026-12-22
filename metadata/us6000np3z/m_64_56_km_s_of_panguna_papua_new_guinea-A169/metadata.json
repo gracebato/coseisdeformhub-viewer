@@ -2,7 +2,7 @@
   "event_id": "us6000np3z",
   "job_id": "m_64_56_km_s_of_panguna_papua_new_guinea-A169",
   "event_title": "M 6.4 - 56 km S of Panguna, Papua New Guinea",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -0.251,

@@ -1,10 +1,24 @@
-# PNG generator
+# Viewer data tools
 
-Renders the images the viewer shows for every dataset in `../catalog.json`:
-`los.png`, `wrapped.png`, `wrapped_overlay.png` (the map overlay), `range.png`,
-`azimuth.png`, plus a `metadata.json` (bounds, stats, color limits). Output goes to
-`data/pngs/<event_id>/<dataset_id>/`, which is then synced to the S3 folder the
-viewer loads images from (`imageBaseUrl` in `assets/coseisdeformhub_viewer.html`).
+Everything the viewer loads besides its page is built here from the COSEIS archive:
+
+| Tool | Writes |
+|---|---|
+| `build_catalog.py` | `../catalog.json`, `../metadata/<event_id>/<dataset_id>/metadata.json` |
+| `build_urgent_catalog.py` | `../catalog_urgent.json`, `../metadata_urgent/...` (urgent-response tab) |
+| `generate_stac_catalog.py` | `../stac/` |
+| `build_layer_index.py` | `layers.json` next to each `metadata.json` (single-layer downloads) |
+| `generate_pngs_from_catalog.py` | the PNGs and their `metadata.json`, in `data/` |
+| `sync_to_s3.py` | uploads the PNGs to the folder the page loads them from |
+
+`archive_urls.py` holds the archive's public address, `sequence_rules.py` the rule for which
+earthquakes a product contains, and `excluded_jobs.json` the datasets left out of the viewer.
+
+The PNGs render every dataset in `../catalog.json`: `los.png`, `wrapped.png`,
+`wrapped_overlay.png` (the map overlay), `range.png`, `azimuth.png`, plus a `metadata.json`
+(bounds, stats, color limits). Output goes to `data/pngs/<event_id>/<dataset_id>/`, which is then
+synced to the S3 folder the viewer loads images from (`imageBaseUrl` in
+`assets/coseisdeformhub_viewer.html`).
 
 ## Setup
 
@@ -13,6 +27,47 @@ Install [pixi](https://pixi.sh), then from this folder:
 ```bash
 pixi install
 ```
+
+## Inputs
+
+- **A local copy of the archive** (`ARCHIVE_ROOT`), laid out like `COSEIS-ONE_STOP_SHOP/` on
+  aria-share: `HISTORIC_EVENTS/`, `ARCHIVED_EVENTS/`, `URGENT_RESPONSE/` and
+  `MANIFESTS/precise_queue/`. Its files must be identical to the hosted ones (the layer indexes
+  record byte offsets). Set the path in your shell, never in a tracked file.
+- **The COSEIS SAR catalogue** (`earthquake_info_*.json`, from coseis-sar): one entry per event,
+  with its products (jobs) and the other earthquakes inside them.
+- **USGS** event details for the urgent tab, fetched once and cached in `data/usgs_cache.json`.
+  Behind a TLS-inspecting proxy, set `SSL_CERT_FILE` to the system CA bundle.
+
+## Updating the viewer
+
+After products are added to or replaced in the archive, from this folder:
+
+```bash
+export ARCHIVE_ROOT=/path/to/archive
+export DEFORMHUB_NC_ROOT=$ARCHIVE_ROOT/HISTORIC_EVENTS
+
+# 1. catalogs (the urgent one reads ../catalog.json, so build it second)
+pixi run python build_catalog.py --catalogue /path/to/earthquake_info_<...>.json --mirror $ARCHIVE_ROOT
+pixi run python build_urgent_catalog.py --archive $ARCHIVE_ROOT
+pixi run python generate_stac_catalog.py
+
+# 2. single-layer indexes, for new datasets and for any product file replaced under the same name
+pixi run python build_layer_index.py --mirror $ARCHIVE_ROOT [--only DATASET_ID ...]
+pixi run python build_layer_index.py --mirror $ARCHIVE_ROOT --catalog ../catalog_urgent.json \
+    --out ../metadata_urgent [--only DATASET_ID ...]
+
+# 3. PNGs (see Run below; finished datasets are skipped), then upload them (see Upload)
+
+# 4. copy the rendered metadata.json files into the repo
+rsync -am --include='*/' --include='metadata.json' --exclude='*' data/pngs/ ../metadata/
+rsync -am --include='*/' --include='metadata.json' --exclude='*' data/pngs_urgent/ ../metadata_urgent/
+```
+
+If images of existing datasets changed, bump `imageVersion` in
+`../assets/coseisdeformhub_viewer.html` (see Upload). Then commit `../catalog*.json`,
+`../metadata*/`, `../stac/` and the page in one PR, and merge it only after the PNGs and any
+replaced products are on aria-share.
 
 ## Point it at the .nc files
 
@@ -55,7 +110,18 @@ tail -f data/pngs/_run_shard*of6.log
 ```
 
 Useful options: `--event-id ID` (repeatable), `--shard I/N`, `--only-job-id DATASET_ID`,
-`--start N` / `--limit N`, `--catalog PATH`.
+`--start N` / `--limit N`, `--catalog PATH`, `--output-dir DIR`.
+
+### Urgent-response tab
+
+The urgent tab has its own catalog and image folder. Its `.nc` files are in
+`URGENT_RESPONSE/`, next to `HISTORIC_EVENTS/`, and are found from the same
+`DEFORMHUB_NC_ROOT`:
+
+```bash
+pixi run python generate_pngs_from_catalog.py \
+    --catalog ../catalog_urgent.json --output-dir data/pngs_urgent
+```
 
 Afterwards:
 - `grep -c "not found locally" data/pngs/_run_*.log` should be 0 when
@@ -70,6 +136,9 @@ Needs AWS credentials with write access to the bucket:
 ```bash
 pixi run python sync_to_s3.py --bucket <bucket> --profile <profile> --dry-run
 pixi run python sync_to_s3.py --bucket <bucket> --profile <profile>
+# urgent-response tab
+pixi run python sync_to_s3.py --bucket <bucket> --profile <profile> \
+    --source data/pngs_urgent --prefix pngs_urgent
 ```
 
 Log files (`_*`) are never uploaded; they contain local paths.
@@ -94,11 +163,11 @@ aws s3 cp s3://<bucket>/COSEIS-ONE_STOP_SHOP/deformhub-viewer/pngs/ \
 
 - **LOS displacement and range offsets:** positive = ground motion toward the
   satellite. Raw values from the `.nc`.
-- **Azimuth offsets:** positive = ground motion along the satellite's flight
-  direction. The raw `azimuthPixelOffsets` in the `.nc` are positive *opposite*
-  to the flight direction on both ascending and descending tracks (checked on
-  Ridgecrest 2019 against its known right-lateral slip), so the generator negates
-  them for every orbit.
+- **Azimuth offsets:** values from the `.nc`, with the sign stored in the
+  product (no flip), so the PNG matches what a user downloads. The archive's
+  `azimuthPixelOffsets` are positive *along* the flight direction on both
+  ascending and descending tracks (topsApp writes them positive against it; the
+  archive flips the layer and says so in its description).
 - **Offset color scales:** each offset map gets its own symmetric scale at the
   98th percentile of |offset|, but never narrower than 3 quantization steps
   (~0.66 m azimuth). LOS uses the 2-98th percentile.
@@ -113,9 +182,9 @@ aws s3 cp s3://<bucket>/COSEIS-ONE_STOP_SHOP/deformhub-viewer/pngs/ \
   `metadata.json`; bump it when rendering changes and the next run redoes every
   dataset rendered by an older version.
 - A dataset's `metadata.json` also lives in this repo under
-  `../metadata/<event_id>/<dataset_id>/`; when PNGs for a new or changed dataset
+  `../metadata/<event_id>/<dataset_id>/` (`../metadata_urgent/` for the urgent tab); when PNGs for a new or changed dataset
   are uploaded, copy its new `metadata.json` there too, so the overlay bounds
   match the image.
-- `../metadata/<event_id>/<dataset_id>/layers.json` (single-layer downloads) is
-  not made here; it comes from `ops/viewer/build_layer_index.py` in
-  `cmspeed/coseis-sar`.
+- `layers.json` (single-layer downloads) comes from `build_layer_index.py`;
+  rebuild it whenever a product file changes, even under the same name, or the
+  viewer falls back to the full netCDF.

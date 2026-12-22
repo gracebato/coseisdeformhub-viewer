@@ -2,7 +2,7 @@
   "event_id": "us2000cnnl",
   "job_id": "m_63_99_km_ene_of_misawa_japan-D046",
   "event_title": "M 6.3 - 99 km ENE of Misawa, Japan",
-  "png_version": 2,
+  "png_version": 3,
   "color_limits": {
     "los": [
       -1.2504,

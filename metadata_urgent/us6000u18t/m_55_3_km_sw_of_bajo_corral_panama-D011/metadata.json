@@ -1,0 +1,35 @@
+{
+  "event_id": "us6000u18t",
+  "job_id": "m_55_3_km_sw_of_bajo_corral_panama-D011",
+  "event_title": "M 5.5 - 1 km E of La Miel, Panama",
+  "png_version": 3,
+  "color_limits": {
+    "los": [
+      -0.2414,
+      0.2414
+    ],
+    "range": [
+      -0.8736,
+      0.8736
+    ],
+    "azimuth": [
+      -2.4122,
+      2.4122
+    ]
+  },
+  "orbit": "descending",
+  "track": "011",
+  "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_55_3_km_sw_of_bajo_corral_panama_us6000u18t/S1-COSEIS_SAR_UR-D-R-011-tops-20261010_20260928-111422-00083W_00008N-PP-c973-v1_0_0/S1-COSEIS_SAR_UR-D-R-011-tops-20261010_20260928-111422-00083W_00008N-PP-c973-v1_0_0.nc",
+  "stats": {
+    "min": -0.2866082489490509,
+    "max": -0.05130401998758316,
+    "mean": -0.18059846758842468,
+    "std": 0.029393447563052177
+  },
+  "bounds": {
+    "lon_min": -83.082460377,
+    "lon_max": -80.39301378100001,
+    "lat_min": 8.042458745,
+    "lat_max": 10.077182595
+  }
+}

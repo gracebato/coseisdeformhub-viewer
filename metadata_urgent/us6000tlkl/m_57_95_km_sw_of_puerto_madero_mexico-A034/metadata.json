@@ -1,0 +1,35 @@
+{
+  "event_id": "us6000tlkl",
+  "job_id": "m_57_95_km_sw_of_puerto_madero_mexico-A034",
+  "event_title": "M 5.8 - 102 km SW of Puerto Madero, Mexico",
+  "png_version": 3,
+  "color_limits": {
+    "los": [
+      -0.1801,
+      0.1801
+    ],
+    "range": [
+      -1.274,
+      1.274
+    ],
+    "azimuth": [
+      -3.5086,
+      3.5086
+    ]
+  },
+  "orbit": "ascending",
+  "track": "034",
+  "nc_url": "https://aria-share.jpl.nasa.gov/COSEIS-ONE_STOP_SHOP/URGENT_RESPONSE/2026/m_57_95_km_sw_of_puerto_madero_mexico_us6000tlkl/S1-COSEIS_SAR_UR-A-R-034-tops-20260819_20260813-002156-00094W_00014N-PP-9890-v1_0_0/S1-COSEIS_SAR_UR-A-R-034-tops-20260819_20260813-002156-00094W_00014N-PP-9890-v1_0_0.nc",
+  "stats": {
+    "min": -0.04068468138575554,
+    "max": 0.20936989784240723,
+    "mean": 0.12248603254556656,
+    "std": 0.036221325397491455
+  },
+  "bounds": {
+    "lon_min": -94.2805169545,
+    "lon_max": -91.5530180455,
+    "lat_min": 13.4988514005,
+    "lat_max": 15.7521838325
+  }
+}
